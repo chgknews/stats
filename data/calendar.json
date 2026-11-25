@@ -1,40 +1,6 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-11-25",
   "events": [
-    {
-      "date": "21–22 ноября",
-      "date_start": "2026-11-21",
-      "date_end": "2026-11-22",
-      "place": "Жодино",
-      "name": "[Zhodino Major](https://t.me/chgknews/1584)",
-      "place_html": "Жодино",
-      "name_html": "<a href=\"https://t.me/chgknews/1584\">Zhodino Major</a>",
-      "geography": [
-        "russia_belarus"
-      ],
-      "age": [],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
-    {
-      "date": "21–22 ноября",
-      "date_start": "2026-11-21",
-      "date_end": "2026-11-22",
-      "place": "Барселона",
-      "name": "[Открытый чемпионат Барселоны](https://telegram.me/chgknews/1499)",
-      "place_html": "Барселона",
-      "name_html": "<a href=\"https://telegram.me/chgknews/1499\">Открытый чемпионат Барселоны</a>",
-      "geography": [
-        "europe"
-      ],
-      "age": [],
-      "game": [
-        "kvrm"
-      ],
-      "champ": false
-    },
     {
       "date": "28–29 ноября",
       "date_start": "2026-11-28",
@@ -174,13 +140,30 @@
       "champ": false
     },
     {
+      "date": "8 декабря",
+      "date_start": "2026-12-08",
+      "date_end": "2026-12-08",
+      "place": "Рига",
+      "name": "[Чемпионат Латвии по ССИ](https://t.me/intellect_riga/1637)",
+      "place_html": "Рига",
+      "name_html": "<a href=\"https://t.me/intellect_riga/1637\">Чемпионат Латвии по ССИ</a>",
+      "geography": [
+        "europe"
+      ],
+      "age": [],
+      "game": [
+        "ssi"
+      ],
+      "champ": true
+    },
+    {
       "date": "12–13 декабря",
       "date_start": "2026-12-12",
       "date_end": "2026-12-13",
       "place": "Минск",
-      "name": "[ТрЭК](https://rating.chgk.info/tournaments/14404) (школьные чемпионаты Беларуси по ЭК и «Тройке»)",
+      "name": "[ТрЭК](https://t.me/tr_ek18/117) (школьные чемпионаты Беларуси по ЭК и «Тройке»)",
       "place_html": "Минск",
-      "name_html": "<a href=\"https://rating.chgk.info/tournaments/14404\">ТрЭК</a> (школьные чемпионаты Беларуси по ЭК и «Тройке»)",
+      "name_html": "<a href=\"https://t.me/tr_ek18/117\">ТрЭК</a> (школьные чемпионаты Беларуси по ЭК и «Тройке»)",
       "geography": [
         "russia_belarus"
       ],
@@ -206,6 +189,23 @@
       "age": [],
       "game": [
         "kvrm"
+      ],
+      "champ": false
+    },
+    {
+      "date": "20 декабря",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "place": "Гюмри",
+      "name": "[Всеармянский фестиваль](https://www.facebook.com/khoranard/posts/pfbid0nTfRGDHGHumJXzkJYKCzfsxB7zbpbEAsTTP3EHXDWvczq53HCFhorx1ZUuchE6etl?__cft__[0]=AZgCJDsJGYQoyG-sne7gNyShzn6TazB43aDPD1W08rkTuqp2MXG-22TV0neWyNIqJZIJMaqssb6WtH0aUPDWm_EBpNadVVdRrTUT2-VkaridLWrhNZRHxwihg_oIxmTTRrjG0MT8zIGNnFVBxDTqGJ7dp_LdBmiFWtVOAPU1TR0lcwonFY5D&__tn__=%2CO%2CP-R) (на армянском языке)",
+      "place_html": "Гюмри",
+      "name_html": "<a href=\"https://www.facebook.com/khoranard/posts/pfbid0nTfRGDHGHumJXzkJYKCzfsxB7zbpbEAsTTP3EHXDWvczq53HCFhorx1ZUuchE6etl?__cft__[0]=AZgCJDsJGYQoyG-sne7gNyShzn6TazB43aDPD1W08rkTuqp2MXG-22TV0neWyNIqJZIJMaqssb6WtH0aUPDWm_EBpNadVVdRrTUT2-VkaridLWrhNZRHxwihg_oIxmTTRrjG0MT8zIGNnFVBxDTqGJ7dp_LdBmiFWtVOAPU1TR0lcwonFY5D&amp;__tn__=%2CO%2CP-R\">Всеармянский фестиваль</a> (на армянском языке)",
+      "geography": [
+        "caucasus"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
       ],
       "champ": false
     },
@@ -447,6 +447,25 @@
       "name": "[Открытый школьный кубок Кубани](https://t.me/KubanCup2027/105)",
       "place_html": "Армавир",
       "name_html": "<a href=\"https://t.me/KubanCup2027/105\">Открытый школьный кубок Кубани</a>",
+      "geography": [
+        "russia_belarus"
+      ],
+      "age": [
+        "school"
+      ],
+      "game": [
+        "kvrm"
+      ],
+      "champ": false
+    },
+    {
+      "date": "21–22 февраля 2027 года",
+      "date_start": "2027-02-21",
+      "date_end": "2027-02-22",
+      "place": "Ульяновск",
+      "name": "[Симбирск Open Junior](https://t.me/SimbirskOpenJunior/99)",
+      "place_html": "Ульяновск",
+      "name_html": "<a href=\"https://t.me/SimbirskOpenJunior/99\">Симбирск Open Junior</a>",
       "geography": [
         "russia_belarus"
       ],
