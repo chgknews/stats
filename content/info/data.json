@@ -1,4 +1,1026 @@
 {
+  "uzbekiston_uz": {
+    "metadata": {
+      "country": "uzbekiston_uz",
+      "numbers_champ": {},
+      "intro": "На этой странице собрана информация о чемпионатах Узбекистана, проводящихся с 2022 года на узбекском языке.",
+      "age": "adult",
+      "generated_at": "2026-12-01T00:08:33.676194",
+      "team_count": 10,
+      "player_count": 12,
+      "tournament_count": 14
+    },
+    "tournaments": [
+      {
+        "id": "476",
+        "number": "4",
+        "subnumber": "",
+        "game": "ek",
+        "start_date": "2026-11-29",
+        "end_date": "2026-11-29",
+        "city": "Ташкенте",
+        "year": "2026",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "475",
+        "number": "3",
+        "subnumber": "",
+        "game": "ek",
+        "start_date": "2025-11-16",
+        "end_date": "2025-11-16",
+        "city": "Ташкенте",
+        "year": "2025",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "474",
+        "number": "2",
+        "subnumber": "",
+        "game": "ek",
+        "start_date": "2024-08-09",
+        "end_date": "2024-08-09",
+        "city": "Ташкенте",
+        "year": "2024",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "473",
+        "number": "1",
+        "subnumber": "",
+        "game": "ek",
+        "start_date": "2024-01-14",
+        "end_date": "2024-01-14",
+        "city": "Ташкенте",
+        "year": "2023",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "467",
+        "number": "5",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2026-11-28",
+        "end_date": "2026-11-28",
+        "city": "Ташкенте",
+        "year": "2026",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "466",
+        "number": "4",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2025-11-15",
+        "end_date": "2025-11-15",
+        "city": "Ташкенте",
+        "year": "2025",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "465",
+        "number": "3",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2024-08-09",
+        "end_date": "2024-08-09",
+        "city": "Ташкенте",
+        "year": "2024",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "464",
+        "number": "2",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2024-01-14",
+        "end_date": "2024-01-14",
+        "city": "Ташкенте",
+        "year": "2023",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "463",
+        "number": "1",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2022-12-25",
+        "end_date": "2022-12-25",
+        "city": "Ташкенте",
+        "year": "2022",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "472",
+        "number": "5",
+        "subnumber": "",
+        "game": "zakovat",
+        "start_date": "2026-11-29",
+        "end_date": "2026-11-29",
+        "city": "Ташкенте",
+        "year": "2026",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "471",
+        "number": "4",
+        "subnumber": "",
+        "game": "zakovat",
+        "start_date": "2025-11-15",
+        "end_date": "2025-11-15",
+        "city": "Ташкенте",
+        "year": "2025",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "470",
+        "number": "3",
+        "subnumber": "",
+        "game": "zakovat",
+        "start_date": "2024-08-09",
+        "end_date": "2024-08-09",
+        "city": "Ташкенте",
+        "year": "2024",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "469",
+        "number": "2",
+        "subnumber": "",
+        "game": "zakovat",
+        "start_date": "2024-01-14",
+        "end_date": "2024-01-14",
+        "city": "Ташкенте",
+        "year": "2023",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "468",
+        "number": "1",
+        "subnumber": "",
+        "game": "zakovat",
+        "start_date": "2022-12-24",
+        "end_date": "2022-12-24",
+        "city": "Ташкенте",
+        "year": "2022",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      }
+    ],
+    "links": [
+      {
+        "id": "476",
+        "results": "https://docs.google.com/spreadsheets/d/1ryM_lI30f5up3U2FHiPrpzX4jN0F5VtrpXpOPpZQ5G0/edit?gid=849886385#gid=849886385",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/21929",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/1640",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "467",
+        "results": "https://docs.google.com/spreadsheets/d/1htT7H1PI6LZ0GvdIUMBXsPwwvA4aURcY_GyYrGWbb_o/edit?gid=1154406653#gid=1154406653",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/21922",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/1640",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "463",
+        "results": "https://t.me/zakovat/8187",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "472",
+        "results": "https://turnirlar.uz/tournament/2352#tur/1",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/21926",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/1640",
+        "letopis": "",
+        "photos": "",
+        "questions": "https://turnirlar.uz/savollar/paket/7801"
+      }
+    ],
+    "podium": [
+      {
+        "id": "476",
+        "place": "0",
+        "team id": "327",
+        "team name": "Espero",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "476",
+        "place": "1",
+        "team id": "334",
+        "team name": "Magnum",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "476",
+        "place": "2",
+        "team id": "328",
+        "team name": "Benom",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "475",
+        "place": "0",
+        "team id": "328",
+        "team name": "Benom",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "475",
+        "place": "1",
+        "team id": "336",
+        "team name": "Sodiq school",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "475",
+        "place": "2",
+        "team id": "333",
+        "team name": "Metaverse",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "474",
+        "place": "0",
+        "team id": "333",
+        "team name": "Metaverse",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "474",
+        "place": "1",
+        "team id": "331",
+        "team name": "Команда Джобира Ахмедова",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "474",
+        "place": "2",
+        "team id": "328",
+        "team name": "Benom",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "473",
+        "place": "0",
+        "team id": "334",
+        "team name": "Magnum",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "473",
+        "place": "1",
+        "team id": "331",
+        "team name": "Команда Джобира Ахмедова",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "473",
+        "place": "2",
+        "team id": "335",
+        "team name": "Maestro",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "472",
+        "place": "0",
+        "team id": "333",
+        "team name": "Metaverse",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "472",
+        "place": "1",
+        "team id": "334",
+        "team name": "Magnum",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "472",
+        "place": "2",
+        "team id": "331",
+        "team name": "Команда Джобира Ахмедова",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "471",
+        "place": "0",
+        "team id": "331",
+        "team name": "Команда Джобира Ахмедова",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "471",
+        "place": "1",
+        "team id": "333",
+        "team name": "Metaverse",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "471",
+        "place": "2",
+        "team id": "334",
+        "team name": "Magnum",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "470",
+        "place": "0",
+        "team id": "327",
+        "team name": "Espero",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "470",
+        "place": "1",
+        "team id": "331",
+        "team name": "Команда Джобира Ахмедова",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "470",
+        "place": "2",
+        "team id": "332",
+        "team name": "Idrok",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "469",
+        "place": "0",
+        "team id": "327",
+        "team name": "Espero",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "469",
+        "place": "1",
+        "team id": "330",
+        "team name": "Ilm-u ziyo",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "469",
+        "place": "2",
+        "team id": "328",
+        "team name": "Benom",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "468",
+        "place": "0",
+        "team id": "327",
+        "team name": "Espero",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "468",
+        "place": "1",
+        "team id": "328",
+        "team name": "Benom",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      },
+      {
+        "id": "468",
+        "place": "2",
+        "team id": "329",
+        "team name": "Bingo",
+        "old name": "",
+        "team city": "Ташкент",
+        "roster_complete": "no"
+      }
+    ],
+    "rosters": [],
+    "individuals": [
+      {
+        "id": "467",
+        "place": "0",
+        "player id": "533",
+        "player name": "Абдулазиз",
+        "player surname": "Султонов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "467",
+        "place": "1",
+        "player id": "528",
+        "player name": "Сардор",
+        "player surname": "Ахмедов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "467",
+        "place": "2",
+        "player id": "1953",
+        "player name": "Боходир",
+        "player surname": "Аноров",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "466",
+        "place": "0",
+        "player id": "532",
+        "player name": "Умархон",
+        "player surname": "Шариф",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "466",
+        "place": "1",
+        "player id": "531",
+        "player name": "Азиз",
+        "player surname": "Ханназаров",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "466",
+        "place": "2",
+        "player id": "1952",
+        "player name": "Фирдавс",
+        "player surname": "Бозоров",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "465",
+        "place": "0",
+        "player id": "1948",
+        "player name": "Сардорбек",
+        "player surname": "Абдусодиков",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "465",
+        "place": "1",
+        "player id": "532",
+        "player name": "Умархон",
+        "player surname": "Шариф",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "465",
+        "place": "2",
+        "player id": "533",
+        "player name": "Абдулазиз",
+        "player surname": "Султонов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "464",
+        "place": "0",
+        "player id": "1945",
+        "player name": "Навруз",
+        "player surname": "Худжаев",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "464",
+        "place": "1",
+        "player id": "1946",
+        "player name": "Авазхон",
+        "player surname": "Нумонов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "464",
+        "place": "2",
+        "player id": "1947",
+        "player name": "Искандар",
+        "player surname": "Сулаймонов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "463",
+        "place": "0",
+        "player id": "1943",
+        "player name": "Саидакром",
+        "player surname": "Расулев",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "463",
+        "place": "1",
+        "player id": "1944",
+        "player name": "Миршод",
+        "player surname": "Очилов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "463",
+        "place": "2",
+        "player id": "1945",
+        "player name": "Навруз",
+        "player surname": "Худжаев",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      }
+    ],
+    "languages": [
+      {
+        "id": "476",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "475",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "474",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "473",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "467",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "466",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "465",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "464",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "463",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "472",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "471",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "470",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "469",
+        "language": "uz",
+        "name": "Узбекский"
+      },
+      {
+        "id": "468",
+        "language": "uz",
+        "name": "Узбекский"
+      }
+    ],
+    "names": [],
+    "sources": {
+      "description": "",
+      "items": []
+    },
+    "videos": [],
+    "teams": [
+      {
+        "id": "327",
+        "name": "Espero",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "4618",
+        "ua_id": ""
+      },
+      {
+        "id": "328",
+        "name": "Benom",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "4",
+        "ua_id": ""
+      },
+      {
+        "id": "329",
+        "name": "Bingo",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "330",
+        "name": "Ilm-u ziyo",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "331",
+        "name": "Команда Джобира Ахмедова",
+        "non_russian_name": "Jobir Ahmedov",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "332",
+        "name": "Idrok",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "333",
+        "name": "Metaverse",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "334",
+        "name": "Magnum",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "335",
+        "name": "Maestro",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "336",
+        "name": "Sodiq school",
+        "non_russian_name": "",
+        "city": "Ташкент",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      }
+    ],
+    "players": [
+      {
+        "id": "528",
+        "name": "Сардор",
+        "surname": "Ахмедов",
+        "non_russian_name": "Sardor",
+        "non_russian_surname": "Axmedov",
+        "ts_id": "75099",
+        "uz_id": "284925",
+        "ua_id": ""
+      },
+      {
+        "id": "531",
+        "name": "Азиз",
+        "surname": "Ханназаров",
+        "non_russian_name": "Aziz",
+        "non_russian_surname": "Xannazarov",
+        "ts_id": "236592",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "532",
+        "name": "Умархон",
+        "surname": "Шариф",
+        "non_russian_name": "Umarxon",
+        "non_russian_surname": "Sharif",
+        "ts_id": "199137",
+        "uz_id": "291935",
+        "ua_id": ""
+      },
+      {
+        "id": "533",
+        "name": "Абдулазиз",
+        "surname": "Султонов",
+        "non_russian_name": "Abdulaziz",
+        "non_russian_surname": "Sultonov",
+        "ts_id": "160062",
+        "uz_id": "77402",
+        "ua_id": ""
+      },
+      {
+        "id": "1943",
+        "name": "Саидакром",
+        "surname": "Расулев",
+        "non_russian_name": "Saidakrom",
+        "non_russian_surname": "Rasulev",
+        "ts_id": "26661",
+        "uz_id": "229986",
+        "ua_id": ""
+      },
+      {
+        "id": "1944",
+        "name": "Миршод",
+        "surname": "Очилов",
+        "non_russian_name": "Mirshod",
+        "non_russian_surname": "Ochilov",
+        "ts_id": "",
+        "uz_id": "123235",
+        "ua_id": ""
+      },
+      {
+        "id": "1945",
+        "name": "Навруз",
+        "surname": "Худжаев",
+        "non_russian_name": "Navröz",
+        "non_russian_surname": "Xöjayev",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1946",
+        "name": "Авазхон",
+        "surname": "Нумонов",
+        "non_russian_name": "Avazxon",
+        "non_russian_surname": "Nömonov",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1947",
+        "name": "Искандар",
+        "surname": "Сулаймонов",
+        "non_russian_name": "Iskandar",
+        "non_russian_surname": "Sulaymonov",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1948",
+        "name": "Сардорбек",
+        "surname": "Абдусодиков",
+        "non_russian_name": "Sardorbek",
+        "non_russian_surname": "Abdusodiqov",
+        "ts_id": "",
+        "uz_id": "291016",
+        "ua_id": ""
+      },
+      {
+        "id": "1952",
+        "name": "Фирдавс",
+        "surname": "Бозоров",
+        "non_russian_name": "Firdavs",
+        "non_russian_surname": "Bozorov",
+        "ts_id": "",
+        "uz_id": "291422",
+        "ua_id": ""
+      },
+      {
+        "id": "1953",
+        "name": "Боходир",
+        "surname": "Аноров",
+        "non_russian_name": "Bohodir",
+        "non_russian_surname": "Anorov",
+        "ts_id": "",
+        "uz_id": "303492",
+        "ua_id": ""
+      }
+    ],
+    "errors": {
+      "description": "",
+      "items": [
+        {
+          "id": 468,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 469,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 470,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 471,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 472,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 473,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 474,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 475,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 476,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        }
+      ]
+    }
+  },
   "germany": {
     "metadata": {
       "country": "germany",
@@ -97468,15 +98490,15 @@
       ]
     }
   },
-  "uzbekiston": {
+  "uzbekiston_ru": {
     "metadata": {
-      "country": "uzbekiston",
+      "country": "uzbekiston_ru",
       "numbers_champ": {
         "chgk": 20
       },
       "intro": "Чемпионаты Узбекистана проводятся с 2004 года. До 2019 года они проводились по спортивному «Что? Где? Когда?», с 2022-го — уже по «Заковату». Ниже можно увидеть статистику по всем призёрам — как командам, так и игрокам. Также в отдельных вкладках можно найти информацию о чемпионатах страны по той или иной дисциплине. Сейчас не хватает информации о самом первом чемпионате Узбекистана, а также о ряде других турниров, часть списка — на вкладке «Проблемы». Если вы что-то знаете о призёрах или их составах, напишите, пожалуйста, по любому из [контактов](https://chgknews.github.io/stats/contacts/).",
       "age": "adult",
-      "generated_at": "2026-09-05T13:25:12.863614",
+      "generated_at": "2026-12-01T00:12:11.425846",
       "team_count": 18,
       "player_count": 151,
       "tournament_count": 39
