@@ -3105,7 +3105,7 @@ else wrapTabs();
 
 Второе место заняла команда [«Сцилла»](https://rating.chgk.info/teams/68786) (Берлин), третье — [«Йота Киля»](https://rating.chgk.info/teams/54151) (Дрезден).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/12839). Больше информации о турнире — [в этом телеграм-канале](https://t.me/ChampWasWoWann/313) и [здесь](https://t.me/chgknews/1298).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/12839), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/7425). Больше информации о турнире — [в этом телеграм-канале](https://t.me/ChampWasWoWann/313) и [здесь](https://t.me/chgknews/1298).
 
 *[К оглавлению](#chgk_contents)*
 

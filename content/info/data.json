@@ -7,7 +7,7 @@
       },
       "intro": "Чемпионаты Германии проводятся с 1997 года. Статистика ещё неполна, подробнее о недостающих данных — на вкладке «Проблемы».",
       "age": "adult",
-      "generated_at": "2026-11-09T10:45:29.134169",
+      "generated_at": "2026-11-30T13:10:20.659425",
       "team_count": 27,
       "player_count": 158,
       "tournament_count": 36
@@ -581,7 +581,7 @@
         "recap": "https://t.me/chgknews/1298",
         "letopis": "",
         "photos": "",
-        "questions": ""
+        "questions": "https://gotquestions.online/pack/7425"
       },
       {
         "id": "426",
