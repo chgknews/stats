@@ -5,7 +5,7 @@
       "numbers_champ": {},
       "intro": "На этой странице собрана информация о чемпионатах Узбекистана, проводящихся с 2022 года на узбекском языке.",
       "age": "adult",
-      "generated_at": "2026-12-01T00:08:33.676194",
+      "generated_at": "2026-12-01T00:31:24.853158",
       "team_count": 10,
       "player_count": 12,
       "tournament_count": 14
@@ -678,78 +678,7 @@
         "sex": "male"
       }
     ],
-    "languages": [
-      {
-        "id": "476",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "475",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "474",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "473",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "467",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "466",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "465",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "464",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "463",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "472",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "471",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "470",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "469",
-        "language": "uz",
-        "name": "Узбекский"
-      },
-      {
-        "id": "468",
-        "language": "uz",
-        "name": "Узбекский"
-      }
-    ],
+    "languages": [],
     "names": [],
     "sources": {
       "description": "",
