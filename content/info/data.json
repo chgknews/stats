@@ -43032,14 +43032,14 @@
     "metadata": {
       "country": "azerbaijan_az",
       "numbers_champ": {
-        "chgk": 2
+        "chgk": 4
       },
       "intro": "Статистика по чемпионатам страны на азербайджанском языке ещё собирается. Если у вас есть информация о ней, напишите, пожалуйста, по адресу <chgknews.info@gmail.com>.",
       "age": "adult",
-      "generated_at": "2026-12-01T10:58:43.103604",
-      "team_count": 5,
-      "player_count": 22,
-      "tournament_count": 2
+      "generated_at": "2026-12-01T12:13:49.987638",
+      "team_count": 9,
+      "player_count": 50,
+      "tournament_count": 6
     },
     "tournaments": [
       {
@@ -43071,6 +43071,66 @@
         "uz_id": "",
         "ua_id": "",
         "comment": ""
+      },
+      {
+        "id": "482",
+        "number": "4",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2014-03-15",
+        "end_date": "2014-03-16",
+        "city": "Баку",
+        "year": "2014",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "480",
+        "number": "3",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2012-12-21",
+        "end_date": "2012-12-21",
+        "city": "Баку",
+        "year": "2012",
+        "countable": "yes",
+        "ts_id": "2242",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "481",
+        "number": "2",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2010-05-21",
+        "end_date": "2010-05-21",
+        "city": "Баку",
+        "year": "2010",
+        "countable": "yes",
+        "ts_id": "659",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "477",
+        "number": "1",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2008-10-25",
+        "end_date": "2008-10-25",
+        "city": "Баку",
+        "year": "2008",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
       }
     ],
     "links": [
@@ -43099,6 +43159,62 @@
         "lj": "",
         "recap": "https://t.me/chgknews/943",
         "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "482",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "http://letopis.chgk.info/201403Baku.html",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "480",
+        "results": "https://rating.chgk.info/tournament/2242",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "http://letopis.chgk.info/201212Baku.html",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "481",
+        "results": "https://rating.chgk.info/tournament/659",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "477",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "http://letopis.chgk.info/200810Baku.html",
         "photos": "",
         "questions": ""
       }
@@ -43154,6 +43270,60 @@
         "place": "2",
         "team id": "339",
         "team name": "Prestij",
+        "old name": "",
+        "team city": "Баку",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "team name": "Дипломат",
+        "old name": "",
+        "team city": "Баку",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "team name": "Команда Гусейнова",
+        "old name": "",
+        "team city": "Баку",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "team name": "Vendetta",
+        "old name": "",
+        "team city": "Баку",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "team name": "Команда Гусейнова",
+        "old name": "",
+        "team city": "Баку",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "team name": "Слон в удаве",
+        "old name": "",
+        "team city": "Баку",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "team name": "Огуз",
         "old name": "",
         "team city": "Баку",
         "roster_complete": "yes"
@@ -43439,6 +43609,366 @@
         "player surname": "Гасымзаде",
         "old_name": "",
         "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "player id": "57",
+        "player name": "Илькин",
+        "player surname": "Халилов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "player id": "46",
+        "player name": "Турал",
+        "player surname": "Султанов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "player id": "1972",
+        "player name": "Эльмидар",
+        "player surname": "Сулейманов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "player id": "1737",
+        "player name": "Турьян",
+        "player surname": "Рафаэли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "player id": "1973",
+        "player name": "Русиф",
+        "player surname": "Гусейнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "0",
+        "team id": "342",
+        "player id": "58",
+        "player name": "Джавид",
+        "player surname": "Бадалбейли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "player id": "15",
+        "player name": "Джамиль",
+        "player surname": "Салманов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "player id": "36",
+        "player name": "Эмиль",
+        "player surname": "Мадатов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "player id": "38",
+        "player name": "Фаик",
+        "player surname": "Гусейнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "player id": "40",
+        "player name": "Джамиля",
+        "player surname": "Азизова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "player id": "18",
+        "player name": "Заур",
+        "player surname": "Агаев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "5",
+        "player id": "12",
+        "player name": "Руфат",
+        "player surname": "Абдулла",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "player id": "1974",
+        "player name": "Асим",
+        "player surname": "Джалалов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "player id": "1975",
+        "player name": "Эльвин",
+        "player surname": "Ибрагимов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "player id": "1958",
+        "player name": "Ульви",
+        "player surname": "Мехралиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "player id": "1976",
+        "player name": "Руслан",
+        "player surname": "Мамедов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "player id": "1977",
+        "player name": "Эльшан",
+        "player surname": "Кулиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "480",
+        "place": "1",
+        "team id": "337",
+        "player id": "1971",
+        "player name": "Азер",
+        "player surname": "Абасалиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "player id": "9",
+        "player name": "Роман",
+        "player surname": "Оркодашвили",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "player id": "36",
+        "player name": "Эмиль",
+        "player surname": "Мадатов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "player id": "38",
+        "player name": "Фаик",
+        "player surname": "Гусейнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "player id": "40",
+        "player name": "Джамиля",
+        "player surname": "Азизова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "player id": "18",
+        "player name": "Заур",
+        "player surname": "Агаев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "0",
+        "team id": "5",
+        "player id": "12",
+        "player name": "Руфат",
+        "player surname": "Абдулла",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "player id": "60",
+        "player name": "Олег",
+        "player surname": "Шибаев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "player id": "71",
+        "player name": "Анар",
+        "player surname": "Наджафли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "player id": "31",
+        "player name": "Азиз",
+        "player surname": "Муршудли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "player id": "61",
+        "player name": "Ибрагим",
+        "player surname": "Мирзоев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "player id": "51",
+        "player name": "Нигяр",
+        "player surname": "Ибрагимова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "1",
+        "team id": "8",
+        "player id": "63",
+        "player name": "Фариз",
+        "player surname": "Аликишибеков",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "player id": "32",
+        "player name": "Джахангир",
+        "player surname": "Фараджуллаев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "player id": "41",
+        "player name": "Алексей",
+        "player surname": "Уланов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "player id": "75",
+        "player name": "Эргюн",
+        "player surname": "Тагиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "player id": "93",
+        "player name": "Илькин",
+        "player surname": "Етирмишли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "player id": "1978",
+        "player name": "Ниджат",
+        "player surname": "Гусейнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "481",
+        "place": "2",
+        "team id": "18",
+        "player id": "90",
+        "player name": "Эльдар",
+        "player surname": "Адильзаде",
+        "old_name": "",
+        "old_surname": ""
       }
     ],
     "individuals": [],
@@ -43450,6 +43980,33 @@
     },
     "videos": [],
     "teams": [
+      {
+        "id": "5",
+        "name": "Команда Гусейнова",
+        "non_russian_name": "",
+        "city": "Баку",
+        "ts_id": "299",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "8",
+        "name": "Слон в удаве",
+        "non_russian_name": "",
+        "city": "Баку",
+        "ts_id": "6075",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "18",
+        "name": "Огуз",
+        "non_russian_name": "",
+        "city": "Баку",
+        "ts_id": "487",
+        "uz_id": "",
+        "ua_id": ""
+      },
       {
         "id": "337",
         "name": "Vendetta",
@@ -43494,9 +44051,38 @@
         "ts_id": "45190",
         "uz_id": "",
         "ua_id": ""
+      },
+      {
+        "id": "342",
+        "name": "Дипломат",
+        "non_russian_name": "",
+        "city": "Баку",
+        "ts_id": "8379",
+        "uz_id": "",
+        "ua_id": ""
       }
     ],
     "players": [
+      {
+        "id": "9",
+        "name": "Роман",
+        "surname": "Оркодашвили",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "23537",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "12",
+        "name": "Руфат",
+        "surname": "Абдулла",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "59",
+        "uz_id": "",
+        "ua_id": ""
+      },
       {
         "id": "15",
         "name": "Джамиль",
@@ -43504,6 +44090,16 @@
         "non_russian_name": "",
         "non_russian_surname": "",
         "ts_id": "27998",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "18",
+        "name": "Заур",
+        "surname": "Агаев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "323",
         "uz_id": "",
         "ua_id": ""
       },
@@ -43534,6 +44130,186 @@
         "non_russian_name": "",
         "non_russian_surname": "",
         "ts_id": "1871",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "31",
+        "name": "Азиз",
+        "surname": "Муршудли",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "21889",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "32",
+        "name": "Джахангир",
+        "surname": "Фараджуллаев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "32886",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "36",
+        "name": "Эмиль",
+        "surname": "Мадатов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "19170",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "38",
+        "name": "Фаик",
+        "surname": "Гусейнов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8610",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "40",
+        "name": "Джамиля",
+        "surname": "Азизова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "475",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "41",
+        "name": "Алексей",
+        "surname": "Уланов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "32579",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "46",
+        "name": "Турал",
+        "surname": "Султанов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "30851",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "51",
+        "name": "Нигяр",
+        "surname": "Ибрагимова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "12033",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "57",
+        "name": "Илькин",
+        "surname": "Халилов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "33672",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "58",
+        "name": "Джавид",
+        "surname": "Бадалбейли",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "2054",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "60",
+        "name": "Олег",
+        "surname": "Шибаев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "36115",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "61",
+        "name": "Ибрагим",
+        "surname": "Мирзоев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "20959",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "63",
+        "name": "Фариз",
+        "surname": "Аликишибеков",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "878",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "71",
+        "name": "Анар",
+        "surname": "Наджафли",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "22132",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "75",
+        "name": "Эргюн",
+        "surname": "Тагиев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "31140",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "90",
+        "name": "Эльдар",
+        "surname": "Адильзаде",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "441",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "93",
+        "name": "Илькин",
+        "surname": "Етирмишли",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "10631",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1737",
+        "name": "Турьян",
+        "surname": "Рафаэли",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "19720",
         "uz_id": "",
         "ua_id": ""
       },
@@ -43716,6 +44492,76 @@
         "ts_id": "16",
         "uz_id": "",
         "ua_id": ""
+      },
+      {
+        "id": "1972",
+        "name": "Эльмидар",
+        "surname": "Сулейманов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "30830",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1973",
+        "name": "Русиф",
+        "surname": "Гусейнов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8606",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1974",
+        "name": "Асим",
+        "surname": "Джалалов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "48558",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1975",
+        "name": "Эльвин",
+        "surname": "Ибрагимов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "47507",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1976",
+        "name": "Руслан",
+        "surname": "Мамедов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "19712",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1977",
+        "name": "Эльшан",
+        "surname": "Кулиев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "17210",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1978",
+        "name": "Ниджат",
+        "surname": "Гусейнов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8604",
+        "uz_id": "",
+        "ua_id": ""
       }
     ],
     "errors": {
@@ -43724,6 +44570,21 @@
         {
           "id": 479,
           "description": "неизвестны составы обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 480,
+          "description": "неизвестен состав обладателей третьего места.",
+          "critical": "yes"
+        },
+        {
+          "id": 477,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 482,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
           "critical": "yes"
         }
       ]

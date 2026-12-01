@@ -122,9 +122,25 @@ else wrapTabs();
 <td><a href="https://rating.chgk.info/teams/6515">Vendetta</a></td>
 <td>Баку</td>
 <td>2</td>
+<td>1</td>
 <td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/299">Команда Гусейнова</a></td>
+<td>Баку</td>
+<td>1</td>
+<td>1</td>
 <td>0</td>
 <td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/8379">Дипломат</a></td>
+<td>Баку</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/100369">Jägermeister</a></td>
@@ -136,6 +152,14 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/65136">Revolver</a></td>
+<td>Баку</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/6075">Слон в удаве</a></td>
 <td>Баку</td>
 <td>0</td>
 <td>1</td>
@@ -158,6 +182,14 @@ else wrapTabs();
 <td>1</td>
 <td>1</td>
 </tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/487">Огуз</a></td>
+<td>Баку</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
 </tbody>
 </table>
 
@@ -171,6 +203,20 @@ else wrapTabs();
 <tr><th>Игрок</th><th>I</th><th>II</th><th>III</th><th>∑</th></tr>
 </thead>
 <tbody>
+<tr>
+<td><a href="https://rating.chgk.info/player/27998">Джамиль Салманов</a></td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/20760">Ульви Мехралиев</a></td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+</tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/1871">Аббас Ахундов</a></td>
 <td>2</td>
@@ -186,21 +232,7 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/27998">Джамиль Салманов</a></td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-</tr>
-<tr>
 <td><a href="https://rating.chgk.info/player/48671">Тогрул Гурбанов</a></td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/20760">Ульви Мехралиев</a></td>
 <td>2</td>
 <td>0</td>
 <td>0</td>
@@ -215,6 +247,55 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/16">Азер Абасалиев</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/475">Джамиля Азизова</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/323">Заур Агаев</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/59">Руфат Абдулла</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8610">Фаик Гусейнов</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/19170">Эмиль Мадатов</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/2054">Джавид Бадалбейли</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/33672">Илькин Халилов</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -235,6 +316,48 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/23537">Роман Оркодашвили</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8606">Русиф Гусейнов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/30851">Турал Султанов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/19720">Турьян Рафаэли</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/30830">Эльмидар Сулейманов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/21889">Азиз Муршудли</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/311529">Али Казимов</a></td>
 <td>0</td>
 <td>1</td>
@@ -242,7 +365,21 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/22132">Анар Наджафли</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/19702">Анвар Мамедов</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/48558">Асим Джалалов</a></td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
@@ -263,6 +400,27 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/20959">Ибрагим Мирзоев</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/12033">Нигяр Ибрагимова</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/36115">Олег Шибаев</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/9242">Орхан Джалилов</a></td>
 <td>0</td>
 <td>1</td>
@@ -270,7 +428,35 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/19712">Руслан Мамедов</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/878">Фариз Аликишибеков</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/311531">Шафаг Алиева</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/47507">Эльвин Ибрагимов</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/17210">Эльшан Кулиев</a></td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
@@ -291,7 +477,35 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/32579">Алексей Уланов</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/83692">Бабек Гасымзаде</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/32886">Джахангир Фараджуллаев</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/10631">Илькин Етирмишли</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8604">Ниджат Гусейнов</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -319,6 +533,20 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/441">Эльдар Адильзаде</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/31140">Эргюн Тагиев</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/95875">Эшгин Ибрагимов</a></td>
 <td>0</td>
 <td>0</td>
@@ -335,6 +563,10 @@ else wrapTabs();
 
 - [VIII чемпионат Азербайджан по спортивному ЧГК (2025)](#chgk_2025)
 - [VII чемпионат Азербайджан по спортивному ЧГК (2024)](#chgk_2024)
+- [IV чемпионат Азербайджан по спортивному ЧГК (2014)](#chgk_2014)
+- [III чемпионат Азербайджан по спортивному ЧГК (2012)](#chgk_2012)
+- [II чемпионат Азербайджан по спортивному ЧГК (2010)](#chgk_2010)
+- [I чемпионат Азербайджан по спортивному ЧГК (2008)](#chgk_2008)
 
 
 **VIII чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 14 декабря 2025 года в Баку. <a id="chgk_2025"></a>
@@ -376,6 +608,58 @@ else wrapTabs();
 
 ---
 
+**IV чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 15–16 марта 2014 года в Баку. 
+
+Результаты пока не учтены в статистике. <a id="chgk_2014"></a> Больше информации о турнире — [в Летописи](http://letopis.chgk.info/201403Baku.html).
+
+*[К оглавлению](#contents)*
+
+---
+
+**III чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 21 декабря 2012 года в Баку. <a id="chgk_2012"></a>
+
+Победитель: **[«Дипломат» (Баку)](https://rating.chgk.info/teams/8379)**
+- Илькин Халилов
+- Турал Султанов
+- Эльмидар Сулейманов
+- Турьян Рафаэли
+- Русиф Гусейнов
+- Джавид Бадалбейли
+
+Второе место разделили команды [«Команда Гусейнова»](https://rating.chgk.info/teams/299) (Баку) и [Vendetta](https://rating.chgk.info/teams/6515) (Баку).
+
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/2242). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/201212Baku.html).
+
+*[К оглавлению](#contents)*
+
+---
+
+**II чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 21 мая 2010 года в Баку. <a id="chgk_2010"></a>
+
+Победитель: **[«Команда Гусейнова» (Баку)](https://rating.chgk.info/teams/299)**
+- Роман Оркодашвили
+- Эмиль Мадатов
+- Фаик Гусейнов
+- Джамиля Азизова
+- Заур Агаев
+- Руфат Абдулла
+
+Второе место заняла команда [«Слон в удаве»](https://rating.chgk.info/teams/6075) (Баку), третье — [«Огуз»](https://rating.chgk.info/teams/487) (Баку).
+
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/659).
+
+*[К оглавлению](#contents)*
+
+---
+
+**I чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 25 октября 2008 года в Баку. 
+
+Результаты пока не учтены в статистике. <a id="chgk_2008"></a> Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200810Baku.html).
+
+*[К оглавлению](#contents)*
+
+---
+
 <div class="country-tab-end"></div>
 <div class="country-tab-start" data-tab="missing-data"></div>
 
@@ -389,6 +673,9 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr><td>2025</td><td><a href="https://rating.chgk.info/tournament/12783">VIII чемпионат Азербайджан по ЧГК</a></td><td>неизвестны составы обладателей второго и третьего мест.</td></tr>
+<tr><td>2014</td><td>IV чемпионат Азербайджан по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
+<tr><td>2012</td><td><a href="https://rating.chgk.info/tournament/2242">III чемпионат Азербайджан по ЧГК</a></td><td>неизвестен состав обладателей третьего места.</td></tr>
+<tr><td>2008</td><td>I чемпионат Азербайджан по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 </tbody>
 </table>
 
