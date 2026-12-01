@@ -10,7 +10,20 @@ COUNTRY_REGISTRY: dict[str, dict[str, str]] = {
     "poland": {"nominative": "Польша", "genitive": "Польши", "title": "Польша", "header": "Польша"},
     "russia": {"nominative": "Россия", "genitive": "России"},
     "armenia": {"nominative": "Армения", "genitive": "Армении", "title": "Армения", "header": "Армения"},
-    "azerbaijan": {"nominative": "Азербайджан", "genitive": "Азербайджана", "title": "Азербайджан", "header": "Азербайджан"},
+    "azerbaijan_ru": {
+        "nominative": "Азербайджан", 
+        "genitive": "Азербайджана", 
+        "title": "На русском", 
+        "header": "Азербайджан (русскоязычные турниры)", 
+        "output_subdir": "azerbaijan"
+    },
+    "azerbaijan_az": {
+        "nominative": "Азербайджан", 
+        "genitive": "Азербайджан", 
+        "title": "На азербайджанском", 
+        "header": "Азербайджан (азербайджаноязычные турниры)", 
+        "output_subdir": "azerbaijan"
+    },
     "russia_01_19": {
         "nominative": "Россия",
         "genitive": "России",
@@ -50,8 +63,20 @@ COUNTRY_REGISTRY: dict[str, dict[str, str]] = {
     "srbija": {"nominative": "Сербия", "genitive": "Сербии", "title": "Сербия", "header": "Сербия"},
     "kyrgyzstan": {"nominative": "Кыргызстан", "genitive": "Кыргызстана", "title": "Кыргызстан", "header": "Кыргызстан"},
     "turkey": {"nominative": "Турция", "genitive": "Турции", "title": "Турция", "header": "Турция"},
-    "uzbekiston_ru": {"nominative": "Узбекистан", "genitive": "Узбекистана", "title": "На русском", "header": "Узбекистан (русскоязычные турниры)", "output_subdir": "uzbekiston"},
-    "uzbekiston_uz": {"nominative": "Узбекистан", "genitive": "Узбекистана", "title": "На узбекском", "header": "Узбекистан (узбекоязычные турниры)", "output_subdir": "uzbekiston"},
+    "uzbekiston_ru": {
+        "nominative": "Узбекистан", 
+        "genitive": "Узбекистана", 
+        "title": "На русском", 
+        "header": "Узбекистан (русскоязычные турниры)", 
+        "output_subdir": "uzbekiston"
+    },
+    "uzbekiston_uz": {
+        "nominative": "Узбекистан", 
+        "genitive": "Узбекистана", 
+        "title": "На узбекском", 
+        "header": "Узбекистан (узбекоязычные турниры)", 
+        "output_subdir": "uzbekiston"
+    },
     "tojikiston": {"nominative": "Таджикистан", "genitive": "Таджикистана", "title": "Таджикистан", "header": "Таджикистан"},
     "turkmaniston": {"nominative": "Туркменистан", "genitive": "Туркменистана", "title": "Туркменистан", "header": "Туркменистан"},
     "cyprus": {"nominative": "Кипр", "genitive": "Кипра", "title": "Кипр", "header": "Кипр"},
