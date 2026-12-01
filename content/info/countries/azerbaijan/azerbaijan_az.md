@@ -107,7 +107,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 else wrapTabs();
 })();
 </script>
-<nav class="country-tab-bar" role="tablist"><button type="button" role="tab" class="is-active" data-tab="teams" aria-selected="true">Команды</button><button type="button" role="tab" data-tab="players" aria-selected="false">Игроки</button><button type="button" role="tab" data-tab="game-chgk" aria-selected="false">Чемпионаты</button><button type="button" role="tab" data-tab="missing-data" aria-selected="false">Проблемы</button></nav>
+<nav class="country-tab-bar" role="tablist"><button type="button" role="tab" class="is-active" data-tab="teams" aria-selected="true">Команды</button><button type="button" role="tab" data-tab="players" aria-selected="false">Игроки</button><button type="button" role="tab" data-tab="game-chgk" aria-selected="false">Чемпионаты</button><button type="button" role="tab" data-tab="missing-data" aria-selected="false">Проблемы</button><button type="button" role="tab" data-tab="sources" aria-selected="false">Источники и благодарности</button></nav>
 <div class="country-tab-hide-until-ready"></div>
 <div class="country-tab-start" data-tab="teams"></div>
 
@@ -119,12 +119,20 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr>
+<td><a href="https://rating.chgk.info/teams/8379">Дипломат</a></td>
+<td>Баку</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/teams/6515">Vendetta</a></td>
 <td>Баку</td>
 <td>2</td>
-<td>1</td>
-<td>0</td>
 <td>3</td>
+<td>1</td>
+<td>6</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/299">Команда Гусейнова</a></td>
@@ -135,12 +143,20 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/teams/8379">Дипломат</a></td>
+<td><a href="https://rating.chgk.info/teams/41998">Авангард</a></td>
 <td>Баку</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/65136">Revolver</a></td>
+<td>Баку</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/100369">Jägermeister</a></td>
@@ -151,7 +167,7 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/teams/65136">Revolver</a></td>
+<td><a href="https://rating.chgk.info/teams/28531">Land of Fire</a></td>
 <td>Баку</td>
 <td>0</td>
 <td>1</td>
@@ -204,6 +220,13 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr>
+<td><a href="https://rating.chgk.info/player/48671">Тогрул Гурбанов</a></td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/27998">Джамиль Салманов</a></td>
 <td>2</td>
 <td>1</td>
@@ -232,7 +255,14 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/48671">Тогрул Гурбанов</a></td>
+<td><a href="https://rating.chgk.info/player/2054">Джавид Бадалбейли</a></td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8606">Русиф Гусейнов</a></td>
 <td>2</td>
 <td>0</td>
 <td>0</td>
@@ -288,13 +318,6 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/2054">Джавид Бадалбейли</a></td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
 <td><a href="https://rating.chgk.info/player/33672">Илькин Халилов</a></td>
 <td>1</td>
 <td>0</td>
@@ -316,6 +339,20 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/21830">Мурад Мурадов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/9265">Орхан Джафаров</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/23537">Роман Оркодашвили</a></td>
 <td>1</td>
 <td>0</td>
@@ -323,7 +360,7 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/8606">Русиф Гусейнов</a></td>
+<td><a href="https://rating.chgk.info/player/31396">Сеймур Теймуров</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -345,6 +382,13 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/30830">Эльмидар Сулейманов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/12731">Эмиль Исмаилов</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -563,6 +607,8 @@ else wrapTabs();
 
 - [VIII чемпионат Азербайджан по спортивному ЧГК (2025)](#chgk_2025)
 - [VII чемпионат Азербайджан по спортивному ЧГК (2024)](#chgk_2024)
+- [VI чемпионат Азербайджан по спортивному ЧГК (2017)](#chgk_2017)
+- [V чемпионат Азербайджан по спортивному ЧГК (2016)](#chgk_2016)
 - [IV чемпионат Азербайджан по спортивному ЧГК (2014)](#chgk_2014)
 - [III чемпионат Азербайджан по спортивному ЧГК (2012)](#chgk_2012)
 - [II чемпионат Азербайджан по спортивному ЧГК (2010)](#chgk_2010)
@@ -602,15 +648,54 @@ else wrapTabs();
 
 Второе место заняла команда [Revolver](https://rating.chgk.info/teams/65136) (Баку), третье — [Prestij](https://rating.chgk.info/teams/100367) (Баку).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/11174). Больше информации о турнире — [в Facebook](https://www.facebook.com/share/g/zpAu88bMsr6rRokK/) и [здесь](https://t.me/chgknews/943).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/11174), вопросы турнира можно почитать [здесь](https://3sual.az/packages/1727). Больше информации о турнире — [в Facebook](https://www.facebook.com/share/g/zpAu88bMsr6rRokK/) и [здесь](https://t.me/chgknews/943).
 
 *[К оглавлению](#contents)*
 
 ---
 
-**IV чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 15–16 марта 2014 года в Баку. 
+**VI чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 3 декабря 2017 года в Баку. <a id="chgk_2017"></a>
 
-Результаты пока не учтены в статистике. <a id="chgk_2014"></a> Больше информации о турнире — [в Летописи](http://letopis.chgk.info/201403Baku.html).
+Победитель: **[«Дипломат» (Баку)](https://rating.chgk.info/teams/8379)**
+
+*Состав команды [«Дипломат»](https://rating.chgk.info/teams/8379) (Баку) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+
+Второе место заняла команда [Vendetta](https://rating.chgk.info/teams/6515) (Баку), третье — [Revolver](https://rating.chgk.info/teams/65136) (Баку).
+
+Вопросы турнира можно почитать [здесь](https://3sual.az/packages/44). Фотографии с турнира можно посмотреть по [этой ссылке](https://oxu.az/cemiyyet/ne-harada-ne-zaman-uzre-vi-azerbaycan-cempionati-kecirildi-foto).
+
+*[К оглавлению](#contents)*
+
+---
+
+**V чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 18 декабря 2016 года в Баку. <a id="chgk_2016"></a>
+
+Победитель: **[«Авангард» (Баку)](https://rating.chgk.info/teams/41998)**
+- Мурад Мурадов
+- Джавид Бадалбейли
+- Тогрул Гурбанов
+- Орхан Джафаров
+- Сеймур Теймуров
+- Русиф Гусейнов
+- Эмиль Исмаилов
+
+Второе место заняла команда [Vendetta](https://rating.chgk.info/teams/6515) (Баку), третье — [«Дипломат»](https://rating.chgk.info/teams/8379) (Баку).
+
+Вопросы турнира можно почитать [здесь](https://3sual.az/packages/34).
+
+*[К оглавлению](#contents)*
+
+---
+
+**IV чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 15–16 марта 2014 года в Баку. <a id="chgk_2014"></a>
+
+Победитель: **[«Дипломат» (Баку)](https://rating.chgk.info/teams/8379)**
+
+*Состав команды [«Дипломат»](https://rating.chgk.info/teams/8379) (Баку) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+
+Второе место заняла команда [Land of Fire](https://rating.chgk.info/teams/28531) (Баку), третье — [Vendetta](https://rating.chgk.info/teams/6515) (Баку). Обладатели второго и третьего мест определились по результатам перестрелки.
+
+Вопросы турнира можно почитать [здесь](https://3sual.az/packages/27). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/201403Baku.html).
 
 *[К оглавлению](#contents)*
 
@@ -628,7 +713,7 @@ else wrapTabs();
 
 Второе место разделили команды [«Команда Гусейнова»](https://rating.chgk.info/teams/299) (Баку) и [Vendetta](https://rating.chgk.info/teams/6515) (Баку).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/2242). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/201212Baku.html).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/2242), вопросы турнира можно почитать [здесь](https://3sual.az/packages/22). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/201212Baku.html).
 
 *[К оглавлению](#contents)*
 
@@ -646,7 +731,7 @@ else wrapTabs();
 
 Второе место заняла команда [«Слон в удаве»](https://rating.chgk.info/teams/6075) (Баку), третье — [«Огуз»](https://rating.chgk.info/teams/487) (Баку).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/659).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/659), вопросы турнира можно почитать [здесь](https://3sual.az/packages/21).
 
 *[К оглавлению](#contents)*
 
@@ -673,9 +758,29 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr><td>2025</td><td><a href="https://rating.chgk.info/tournament/12783">VIII чемпионат Азербайджан по ЧГК</a></td><td>неизвестны составы обладателей второго и третьего мест.</td></tr>
+<tr><td>2017</td><td>VI чемпионат Азербайджан по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
+<tr><td>2016</td><td>V чемпионат Азербайджан по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2014</td><td>IV чемпионат Азербайджан по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2012</td><td><a href="https://rating.chgk.info/tournament/2242">III чемпионат Азербайджан по ЧГК</a></td><td>неизвестен состав обладателей третьего места.</td></tr>
 <tr><td>2008</td><td>I чемпионат Азербайджан по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
+</tbody>
+</table>
+
+<div class="country-tab-end"></div>
+<div class="country-tab-start" data-tab="sources"></div>
+
+<a id="sources"></a>
+
+Здесь указан список источников, откуда взята та или иная информация на этой странице. Спасибо за помощь в сборе информации Орхану Джафарову и Эльману Талыбову.
+
+<table>
+<thead>
+<tr><th>Турнир</th><th>Год</th><th>Источник</th></tr>
+</thead>
+<tbody>
+<tr><td>VI чемпионат Азербайджан по ЧГК</td><td>2017</td><td><a href="https://oxu.az/cemiyyet/ne-harada-ne-zaman-uzre-vi-azerbaycan-cempionati-kecirildi-foto">Новость на сайте Oxu.Az</a> (Тройка призёров)</td></tr>
+<tr><td>V чемпионат Азербайджан по ЧГК</td><td>2016</td><td><a href="https://oxu.az/cemiyyet/ne-harada-ne-zaman-uzre-v-azerbaycan-cempionati-kecirildi">Новость на сайте Oxu.Az</a> (Тройка призёров и состав победителей)</td></tr>
+<tr><td>IV чемпионат Азербайджан по ЧГК</td><td>2014</td><td><a href="https://www.financetime.az/news/news-view.php?id=7567">Новость на сайте FInance.Az</a> (Тройка призёров)</td></tr>
 </tbody>
 </table>
 
