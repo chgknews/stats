@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "events": [
     {
       "date": "5 декабря",
@@ -68,6 +68,23 @@
         "ssi"
       ],
       "champ": true
+    },
+    {
+      "date": "12 декабря",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "place": "Тель-Авив",
+      "name": "[Кубок Тель-Авива](https://www.facebook.com/groups/309438939151833/?multi_permalinks=29176906555311687&hoisted_section_header_type=recently_seen&__cft__[0]=AZj2dih_4jkzNroyvBxp0JJr-9F7QDvghw18issLCDucvCWRoe7WPWLPuH4LL0nxbTh4JgRg9S2iFvwcQzI3gum62BGCmPo_ImOY9EKJsPibkJhlh9VBC7lzzRDg7MxK8JnT7PSu05Fh52hxHFBSC_40kQN9Ly1XJcNWN3aPr88ou6OuotnYTYw8OIJ5GkuYgEeM&__tn__=%2CO%2CP-R)",
+      "place_html": "Тель-Авив",
+      "name_html": "<a href=\"https://www.facebook.com/groups/309438939151833/?multi_permalinks=29176906555311687&amp;hoisted_section_header_type=recently_seen&amp;__cft__[0]=AZj2dih_4jkzNroyvBxp0JJr-9F7QDvghw18issLCDucvCWRoe7WPWLPuH4LL0nxbTh4JgRg9S2iFvwcQzI3gum62BGCmPo_ImOY9EKJsPibkJhlh9VBC7lzzRDg7MxK8JnT7PSu05Fh52hxHFBSC_40kQN9Ly1XJcNWN3aPr88ou6OuotnYTYw8OIJ5GkuYgEeM&amp;__tn__=%2CO%2CP-R\">Кубок Тель-Авива</a>",
+      "geography": [
+        "near_east"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
     },
     {
       "date": "12–13 декабря",
