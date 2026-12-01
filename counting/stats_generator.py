@@ -1961,7 +1961,7 @@ class StatsGenerator:
             language_note = f"Вопросы {lang_verb} {phrase}. "
         file.write(language_note)
         if not is_in_future and not tournament.awardees:
-            file.write(f"{constants.RESULTS_NOT_COUNTED} ")
+            file.write(f"\n\n{constants.RESULTS_NOT_COUNTED} ")
         file.write(f'<a id="{anchor}"></a>')
         if tournament.awardees:
             file.write("\n")
