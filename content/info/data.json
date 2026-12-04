@@ -65080,6 +65080,7550 @@
       ]
     }
   },
+  "latvija": {
+    "metadata": {
+      "country": "latvija",
+      "numbers_champ": {
+        "chgk": 22
+      },
+      "intro": "Чемпионаты Латвии проводятся с 2004 года.",
+      "age": "adult",
+      "generated_at": "2026-12-04T18:52:14.725613",
+      "team_count": 21,
+      "player_count": 145,
+      "tournament_count": 29
+    },
+    "tournaments": [
+      {
+        "id": "485",
+        "number": "22",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2026-04-25",
+        "end_date": "2026-04-25",
+        "city": "Риге",
+        "year": "2026",
+        "countable": "yes",
+        "ts_id": "13599",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "486",
+        "number": "21",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2025-04-27",
+        "end_date": "2025-04-27",
+        "city": "Даугавпилсе",
+        "year": "2025",
+        "countable": "yes",
+        "ts_id": "12019",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "487",
+        "number": "20",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2024-04-20",
+        "end_date": "2024-04-20",
+        "city": "Риге",
+        "year": "2024",
+        "countable": "yes",
+        "ts_id": "10506",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "488",
+        "number": "19",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2023-04-22",
+        "end_date": "2023-04-22",
+        "city": "Даугавпилсе",
+        "year": "2023",
+        "countable": "yes",
+        "ts_id": "9025",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "489",
+        "number": "18",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2022-04-23",
+        "end_date": "2022-04-23",
+        "city": "Даугавпилсе",
+        "year": "2022",
+        "countable": "yes",
+        "ts_id": "7903",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "490",
+        "number": "17",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2020-10-10",
+        "end_date": "2020-10-11",
+        "city": "Саулкрасти",
+        "year": "2020",
+        "countable": "yes",
+        "ts_id": "6751",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "491",
+        "number": "16",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2019-04-20",
+        "end_date": "2019-04-20",
+        "city": "Даугавпилсе",
+        "year": "2019",
+        "countable": "yes",
+        "ts_id": "5576",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "492",
+        "number": "15",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2018-04-22",
+        "end_date": "2018-04-22",
+        "city": "Даугавпилсе",
+        "year": "2018",
+        "countable": "yes",
+        "ts_id": "4884",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "493",
+        "number": "14",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2017-04-08",
+        "end_date": "2017-04-08",
+        "city": "Даугавпилсе",
+        "year": "2017",
+        "countable": "yes",
+        "ts_id": "4252",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "494",
+        "number": "13",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2016-04-23",
+        "end_date": "2016-04-23",
+        "city": "Даугавпилсе",
+        "year": "2016",
+        "countable": "yes",
+        "ts_id": "3761",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "495",
+        "number": "12",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2015-03-28",
+        "end_date": "2015-03-28",
+        "city": "Даугавпилсе",
+        "year": "2015",
+        "countable": "yes",
+        "ts_id": "3252",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "496",
+        "number": "11",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2014-03-22",
+        "end_date": "2014-03-22",
+        "city": "Даугавпилсе",
+        "year": "2014",
+        "countable": "yes",
+        "ts_id": "2844",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "497",
+        "number": "10",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2013-04-19",
+        "end_date": "2013-04-19",
+        "city": "Даугавпилсе",
+        "year": "2013",
+        "countable": "yes",
+        "ts_id": "2360",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "498",
+        "number": "9",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2012-04-28",
+        "end_date": "2012-04-28",
+        "city": "Даугавпилсе",
+        "year": "2012",
+        "countable": "yes",
+        "ts_id": "2097",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "499",
+        "number": "8",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2011-04-30",
+        "end_date": "2011-04-30",
+        "city": "Даугавпилсе",
+        "year": "2011",
+        "countable": "yes",
+        "ts_id": "1798",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "500",
+        "number": "7",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2010-03-19",
+        "end_date": "2010-03-19",
+        "city": "Даугавпилсе",
+        "year": "2010",
+        "countable": "yes",
+        "ts_id": "605",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "501",
+        "number": "6",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2009-03-27",
+        "end_date": "2009-03-27",
+        "city": "Даугавпилсе",
+        "year": "2009",
+        "countable": "yes",
+        "ts_id": "443",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "502",
+        "number": "5",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2008-03-22",
+        "end_date": "2008-03-22",
+        "city": "Даугавпилсе",
+        "year": "2008",
+        "countable": "yes",
+        "ts_id": "321",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "503",
+        "number": "4",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2007-03-23",
+        "end_date": "2007-03-23",
+        "city": "Даугавпилсе",
+        "year": "2007",
+        "countable": "yes",
+        "ts_id": "231",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "504",
+        "number": "3",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2006-03-24",
+        "end_date": "2006-03-24",
+        "city": "Даугавпилсе",
+        "year": "2006",
+        "countable": "yes",
+        "ts_id": "173",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "505",
+        "number": "2",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2005-03-25",
+        "end_date": "2005-03-25",
+        "city": "Даугавпилсе",
+        "year": "2005",
+        "countable": "yes",
+        "ts_id": "87",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "506",
+        "number": "1",
+        "subnumber": "",
+        "game": "chgk",
+        "start_date": "2004-03-26",
+        "end_date": "2004-03-26",
+        "city": "Даугавпилсе",
+        "year": "2004",
+        "countable": "yes",
+        "ts_id": "35",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "507",
+        "number": "7",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2025-11-30",
+        "end_date": "2025-11-30",
+        "city": "Риге",
+        "year": "2025",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "510",
+        "number": "6",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2019-05-11",
+        "end_date": "2019-05-11",
+        "city": "Риге",
+        "year": "2019",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "508",
+        "number": "5",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2018-04-28",
+        "end_date": "2018-04-28",
+        "city": "Риге",
+        "year": "2018",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "511",
+        "number": "4",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2017-04-23",
+        "end_date": "2017-04-23",
+        "city": "Риге",
+        "year": "2017",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "512",
+        "number": "3",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2016-04-16",
+        "end_date": "2016-04-16",
+        "city": "Риге",
+        "year": "2016",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "509",
+        "number": "2",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2015-03-14",
+        "end_date": "2015-03-14",
+        "city": "Риге",
+        "year": "2015",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "513",
+        "number": "1",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2014-03-23",
+        "end_date": "2014-03-23",
+        "city": "Даугавпилсе",
+        "year": "2014",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      }
+    ],
+    "links": [
+      {
+        "id": "485",
+        "results": "https://rating.chgk.info/tournament/13599",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/1431",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "486",
+        "results": "https://rating.chgk.info/tournament/12019",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/1120",
+        "letopis": "",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/6464"
+      },
+      {
+        "id": "487",
+        "results": "https://rating.chgk.info/tournament/10506",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/800",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "488",
+        "results": "https://rating.chgk.info/tournament/9025",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/490",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "489",
+        "results": "https://rating.chgk.info/tournament/7903",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/283",
+        "letopis": "",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/5253"
+      },
+      {
+        "id": "490",
+        "results": "https://rating.chgk.info/tournament/6751",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/35",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "491",
+        "results": "https://rating.chgk.info/tournament/5576",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "492",
+        "results": "https://rating.chgk.info/tournament/4884",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "493",
+        "results": "https://rating.chgk.info/tournament/4252",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "494",
+        "results": "https://rating.chgk.info/tournament/3761",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "495",
+        "results": "https://rating.chgk.info/tournament/3252",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "496",
+        "results": "https://rating.chgk.info/tournament/2844",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "497",
+        "results": "https://rating.chgk.info/tournament/2360",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "498",
+        "results": "https://rating.chgk.info/tournament/2097",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "499",
+        "results": "https://rating.chgk.info/tournament/1798",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "500",
+        "results": "https://rating.chgk.info/tournament/605",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "501",
+        "results": "https://rating.chgk.info/tournament/443",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "502",
+        "results": "https://rating.chgk.info/tournament/321",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "503",
+        "results": "https://rating.chgk.info/tournament/231",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "504",
+        "results": "https://rating.chgk.info/tournament/173",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4364"
+      },
+      {
+        "id": "505",
+        "results": "https://rating.chgk.info/tournament/87",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4324"
+      },
+      {
+        "id": "506",
+        "results": "https://rating.chgk.info/tournament/35",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "http://letopis.chgk.info/200403Daugavpils.html",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "507",
+        "results": "https://docs.google.com/spreadsheets/d/1QoeeTdjlrpVGTd5TdaA2ZS_WhlJWuGH6lPtEL7jeNgc/edit?gid=792670260#gid=792670260",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "https://t.me/chgknews/1322",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "510",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "https://www.facebook.com/events/814815472227624",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://www.facebook.com/boriss.cilevics/posts/pfbid02YzNtRvgdP4Y7c4QLgU39guUyrJh7Q322E3CVoQXziCLfeQjP3APt3jiveUBvsJ4kl",
+        "questions": ""
+      },
+      {
+        "id": "511",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "https://www.facebook.com/events/1836225363298297/",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://www.facebook.com/events/1836225363298297?post_id=1839340156320151&view=permalink",
+        "questions": ""
+      },
+      {
+        "id": "509",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://www.facebook.com/boriss.cilevics/posts/pfbid02SSevRFUFSJonjeFjo4s3rUPUePHWkCSMbX4Txa6wRPKkDwZVxXV6HtxRTXkYi3Jdl",
+        "questions": ""
+      }
+    ],
+    "podium": [
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "team name": "Теория чистых ожиданий",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "team name": "Центровые",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "team name": "Теория чистых ожиданий",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "team name": "Вероломство образов",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "team name": "Центровые",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "team name": "Теория чистых ожиданий",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "team name": "Коммуникативные неудачи",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "team name": "Теория чистых ожиданий",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "team name": "Центровые",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "team name": "Коммуникативные неудачи",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "team name": "Теория чистых ожиданий",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "team name": "Центровые",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "team name": "Зима далеко!",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "team name": "Зима далеко!",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "team name": "Трамонтана",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "team name": "Жак-Ив Кустодиев",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "team name": "Non-Sense",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "team name": "Три Икса",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "team name": "Н.И.Ш.А.",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "team name": "Три Икса",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "team name": "X-promt",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "team name": "Коммуникативные неудачи",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "team name": "Н.И.Ш.А.",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "team name": "Три Икса",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "team name": "Н.И.Ш.А.",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "team name": "Глюки",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "team name": "АК-47",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "team name": "Коммуникативные неудачи",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "team name": "Total",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "team name": "Napalm",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "team name": "Глюки",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "team name": "E=mc^2",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "team name": "Глюки",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "team name": "Коммуникативные неудачи",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "team name": "Napalm",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "team name": "ГДР",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "team name": "Proline D",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "team name": "Бронепоезд из Ромашково",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "505",
+        "place": "0",
+        "team id": "356",
+        "team name": "Три Икса",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "no"
+      },
+      {
+        "id": "505",
+        "place": "1",
+        "team id": "355",
+        "team name": "TGDNSKY KOHb",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "no"
+      },
+      {
+        "id": "505",
+        "place": "2",
+        "team id": "363",
+        "team name": "Бронепоезд из Ромашково",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "no"
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "team name": "Три Икса",
+        "old name": "",
+        "team city": "Даугавпилс",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "506",
+        "place": "1",
+        "team id": "359",
+        "team name": "Napalm",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "no"
+      },
+      {
+        "id": "506",
+        "place": "2",
+        "team id": "364",
+        "team name": "Потому что Гладиолус!",
+        "old name": "",
+        "team city": "Рига",
+        "roster_complete": "no"
+      }
+    ],
+    "rosters": [
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1544",
+        "player name": "Дмитрий",
+        "player surname": "Литвинов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "0",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1986",
+        "player name": "Дмитрий",
+        "player surname": "Дорожко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1209",
+        "player name": "Андрей",
+        "player surname": "Гусев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1987",
+        "player name": "Альберт",
+        "player surname": "Нургалеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1988",
+        "player name": "Александр",
+        "player surname": "Смирнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1989",
+        "player name": "Кирилл",
+        "player surname": "Петров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1990",
+        "player name": "Ирина",
+        "player surname": "Емельянова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "1",
+        "team id": "346",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "1992",
+        "player name": "Марина",
+        "player surname": "Соловьёва-Суровова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "1993",
+        "player name": "Элина",
+        "player surname": "Ахундова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "1994",
+        "player name": "Борис",
+        "player surname": "Цилевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "1995",
+        "player name": "Кирилл",
+        "player surname": "Суровов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "1996",
+        "player name": "Дмитрий",
+        "player surname": "Скрипник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "1997",
+        "player name": "Евгений",
+        "player surname": "Капитульский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "485",
+        "place": "2",
+        "team id": "347",
+        "player id": "752",
+        "player name": "Юрий",
+        "player surname": "Бершидский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1986",
+        "player name": "Дмитрий",
+        "player surname": "Дорожко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1209",
+        "player name": "Андрей",
+        "player surname": "Гусев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1987",
+        "player name": "Альберт",
+        "player surname": "Нургалеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1988",
+        "player name": "Александр",
+        "player surname": "Смирнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1989",
+        "player name": "Кирилл",
+        "player surname": "Петров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1990",
+        "player name": "Ирина",
+        "player surname": "Емельянова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "0",
+        "team id": "346",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "player id": "1998",
+        "player name": "Виктория",
+        "player surname": "Сярги",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "player id": "937",
+        "player name": "Наталия",
+        "player surname": "Руберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "1",
+        "team id": "348",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "486",
+        "place": "2",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "1993",
+        "player name": "Элина",
+        "player surname": "Ахундова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "2003",
+        "player name": "Владимир",
+        "player surname": "Редько",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "1994",
+        "player name": "Борис",
+        "player surname": "Цилевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "1995",
+        "player name": "Кирилл",
+        "player surname": "Суровов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "1996",
+        "player name": "Дмитрий",
+        "player surname": "Скрипник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "1997",
+        "player name": "Евгений",
+        "player surname": "Капитульский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "0",
+        "team id": "347",
+        "player id": "752",
+        "player name": "Юрий",
+        "player surname": "Бершидский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1986",
+        "player name": "Дмитрий",
+        "player surname": "Дорожко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1209",
+        "player name": "Андрей",
+        "player surname": "Гусев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1987",
+        "player name": "Альберт",
+        "player surname": "Нургалеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1988",
+        "player name": "Александр",
+        "player surname": "Смирнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1989",
+        "player name": "Кирилл",
+        "player surname": "Петров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1990",
+        "player name": "Ирина",
+        "player surname": "Емельянова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "1",
+        "team id": "346",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "487",
+        "place": "2",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "player id": "2004",
+        "player name": "Наталия",
+        "player surname": "Крупенина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "player id": "2005",
+        "player name": "Антон",
+        "player surname": "Ботев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "player id": "2006",
+        "player name": "Александр",
+        "player surname": "Кумашов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "player id": "2007",
+        "player name": "Анастасия",
+        "player surname": "Крюкова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "player id": "2008",
+        "player name": "Сергей",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "0",
+        "team id": "349",
+        "player id": "2009",
+        "player name": "Эрика",
+        "player surname": "Апине",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "player id": "1986",
+        "player name": "Дмитрий",
+        "player surname": "Дорожко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "player id": "2010",
+        "player name": "Илана",
+        "player surname": "Германенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "player id": "1209",
+        "player name": "Андрей",
+        "player surname": "Гусев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "player id": "2011",
+        "player name": "Всеволод",
+        "player surname": "Головин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "player id": "2012",
+        "player name": "Вадим",
+        "player surname": "Германенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "1",
+        "team id": "346",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "488",
+        "place": "2",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "player id": "1993",
+        "player name": "Элина",
+        "player surname": "Ахундова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "player id": "2003",
+        "player name": "Владимир",
+        "player surname": "Редько",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "player id": "1994",
+        "player name": "Борис",
+        "player surname": "Цилевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "player id": "1995",
+        "player name": "Кирилл",
+        "player surname": "Суровов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "player id": "1996",
+        "player name": "Дмитрий",
+        "player surname": "Скрипник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "1",
+        "team id": "347",
+        "player id": "1997",
+        "player name": "Евгений",
+        "player surname": "Капитульский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "player id": "2004",
+        "player name": "Наталия",
+        "player surname": "Крупенина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "player id": "2005",
+        "player name": "Антон",
+        "player surname": "Ботев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "player id": "2006",
+        "player name": "Александр",
+        "player surname": "Кумашов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "player id": "2007",
+        "player name": "Анастасия",
+        "player surname": "Крюкова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "player id": "2008",
+        "player name": "Сергей",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "489",
+        "place": "2",
+        "team id": "349",
+        "player id": "2009",
+        "player name": "Эрика",
+        "player surname": "Апине",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "0",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "player id": "1986",
+        "player name": "Дмитрий",
+        "player surname": "Дорожко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "player id": "2010",
+        "player name": "Илана",
+        "player surname": "Германенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "player id": "1209",
+        "player name": "Андрей",
+        "player surname": "Гусев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "player id": "1989",
+        "player name": "Кирилл",
+        "player surname": "Петров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "player id": "2011",
+        "player name": "Всеволод",
+        "player surname": "Головин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "1",
+        "team id": "346",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "player id": "1993",
+        "player name": "Элина",
+        "player surname": "Ахундова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "player id": "2003",
+        "player name": "Владимир",
+        "player surname": "Редько",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "player id": "1994",
+        "player name": "Борис",
+        "player surname": "Цилевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "player id": "1995",
+        "player name": "Кирилл",
+        "player surname": "Суровов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "player id": "1996",
+        "player name": "Дмитрий",
+        "player surname": "Скрипник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "490",
+        "place": "2",
+        "team id": "347",
+        "player id": "1997",
+        "player name": "Евгений",
+        "player surname": "Капитульский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "player id": "937",
+        "player name": "Наталия",
+        "player surname": "Руберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "0",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "2014",
+        "player name": "Сергей",
+        "player surname": "Снегирёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "1",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "player id": "2015",
+        "player name": "Владислав",
+        "player surname": "Иванов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "player id": "2016",
+        "player name": "Максим",
+        "player surname": "Садовский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "player id": "2017",
+        "player name": "Александр",
+        "player surname": "Петровский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "player id": "2018",
+        "player name": "Андрис",
+        "player surname": "Казюкевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "player id": "2019",
+        "player name": "Эвита",
+        "player surname": "Бадина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "491",
+        "place": "2",
+        "team id": "351",
+        "player id": "2020",
+        "player name": "Жан",
+        "player surname": "Бадин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "2014",
+        "player name": "Сергей",
+        "player surname": "Снегирёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "0",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "player id": "2021",
+        "player name": "Владимир",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "player id": "2015",
+        "player name": "Владислав",
+        "player surname": "Иванов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "player id": "2017",
+        "player name": "Александр",
+        "player surname": "Петровский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "player id": "2018",
+        "player name": "Андрис",
+        "player surname": "Казюкевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "player id": "2019",
+        "player name": "Эвита",
+        "player surname": "Бадина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "1",
+        "team id": "351",
+        "player id": "2020",
+        "player name": "Жан",
+        "player surname": "Бадин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "player id": "2022",
+        "player name": "Андрей",
+        "player surname": "Архипов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "492",
+        "place": "2",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "2023",
+        "player name": "Дмитрий",
+        "player surname": "Пресс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "0",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "player id": "1998",
+        "player name": "Виктория",
+        "player surname": "Сярги",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "player id": "2024",
+        "player name": "Андрей",
+        "player surname": "Шумаков",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "player id": "333",
+        "player name": "Булат",
+        "player surname": "Фаттахов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "player id": "1240",
+        "player name": "Виктор",
+        "player surname": "Матросов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "player id": "2025",
+        "player name": "Руслан",
+        "player surname": "Батдалов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "1",
+        "team id": "352",
+        "player id": "1123",
+        "player name": "Екатерина",
+        "player surname": "Андрющенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "player id": "2026",
+        "player name": "Иван",
+        "player surname": "Снетков",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "player id": "2027",
+        "player name": "Александра",
+        "player surname": "Ляучук",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "player id": "2028",
+        "player name": "Евгений",
+        "player surname": "Ляучук",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "player id": "2029",
+        "player name": "Михаил",
+        "player surname": "Губин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "player id": "2030",
+        "player name": "Лариса",
+        "player surname": "Василенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "493",
+        "place": "2",
+        "team id": "353",
+        "player id": "2031",
+        "player name": "Александр",
+        "player surname": "Беляев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "player id": "2008",
+        "player name": "Сергей",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "0",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "player id": "2032",
+        "player name": "Алла",
+        "player surname": "Чекушина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "player id": "2033",
+        "player name": "Вячеслав",
+        "player surname": "Чекушин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "player id": "333",
+        "player name": "Булат",
+        "player surname": "Фаттахов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "player id": "2034",
+        "player name": "Сергей",
+        "player surname": "Руберт",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "player id": "2035",
+        "player name": "Евгений",
+        "player surname": "Рабинович",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "1",
+        "team id": "354",
+        "player id": "2036",
+        "player name": "Владислав",
+        "player surname": "Плисс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "player id": "2022",
+        "player name": "Андрей",
+        "player surname": "Архипов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "494",
+        "place": "2",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "player id": "2037",
+        "player name": "Олег",
+        "player surname": "Скрипник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "0",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "player id": "2038",
+        "player name": "Марина",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "player id": "1989",
+        "player name": "Кирилл",
+        "player surname": "Петров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "player id": "2039",
+        "player name": "Дмитрий",
+        "player surname": "Озернов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "1",
+        "team id": "355",
+        "player id": "2040",
+        "player name": "Дмитрий",
+        "player surname": "Воронов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "player id": "2022",
+        "player name": "Андрей",
+        "player surname": "Архипов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "495",
+        "place": "2",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "player id": "2021",
+        "player name": "Владимир",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "player id": "2041",
+        "player name": "Владимир",
+        "player surname": "Соловьёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "player id": "2042",
+        "player name": "Артём",
+        "player surname": "Липин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "player id": "2043",
+        "player name": "Наталья",
+        "player surname": "Кожанова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "player id": "2044",
+        "player name": "Игорь",
+        "player surname": "Бурочкин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "0",
+        "team id": "356",
+        "player id": "2045",
+        "player name": "Александр",
+        "player surname": "Барбакадзе",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "2046",
+        "player name": "Валентин",
+        "player surname": "Веселов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "2047",
+        "player name": "Александр",
+        "player surname": "Мясников",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "1",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "player id": "2048",
+        "player name": "Артём",
+        "player surname": "Ничипуров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "player id": "2038",
+        "player name": "Марина",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "player id": "2049",
+        "player name": "Эдгар",
+        "player surname": "Плявиньш",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "player id": "2039",
+        "player name": "Дмитрий",
+        "player surname": "Озернов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "355",
+        "player id": "2040",
+        "player name": "Дмитрий",
+        "player surname": "Воронов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "player id": "1987",
+        "player name": "Альберт",
+        "player surname": "Нургалеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "player id": "1988",
+        "player name": "Александр",
+        "player surname": "Смирнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "player id": "2050",
+        "player name": "Ольга",
+        "player surname": "Лауберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "player id": "2051",
+        "player name": "Анастасия",
+        "player surname": "Дорофеева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "player id": "1990",
+        "player name": "Ирина",
+        "player surname": "Емельянова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "496",
+        "place": "2",
+        "team id": "357",
+        "player id": "2052",
+        "player name": "Егор",
+        "player surname": "Воронин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2053",
+        "player name": "Денис",
+        "player surname": "Дмитриев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2021",
+        "player name": "Владимир",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2054",
+        "player name": "Дмитрий",
+        "player surname": "Кузнецов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2041",
+        "player name": "Владимир",
+        "player surname": "Соловьёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2043",
+        "player name": "Наталья",
+        "player surname": "Кожанова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2055",
+        "player name": "Екатерина",
+        "player surname": "Падерина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "0",
+        "team id": "356",
+        "player id": "2045",
+        "player name": "Александр",
+        "player surname": "Барбакадзе",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "player id": "2022",
+        "player name": "Андрей",
+        "player surname": "Архипов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "1",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "player id": "2046",
+        "player name": "Валентин",
+        "player surname": "Веселов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "player id": "2047",
+        "player name": "Александр",
+        "player surname": "Мясников",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "player id": "1983",
+        "player name": "Евгений",
+        "player surname": "Горелик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "345",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "player id": "2056",
+        "player name": "Евгений",
+        "player surname": "Равдин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "player id": "2057",
+        "player name": "Андрей",
+        "player surname": "Пятницкий",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "player id": "2058",
+        "player name": "Рихард",
+        "player surname": "Пфейфле",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "player id": "2023",
+        "player name": "Дмитрий",
+        "player surname": "Пресс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "player id": "2059",
+        "player name": "Всеволод",
+        "player surname": "Захаров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "497",
+        "place": "2",
+        "team id": "349",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "player id": "2022",
+        "player name": "Андрей",
+        "player surname": "Архипов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "player id": "937",
+        "player name": "Наталия",
+        "player surname": "Руберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "0",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "player id": "1987",
+        "player name": "Альберт",
+        "player surname": "Нургалеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "player id": "1988",
+        "player name": "Александр",
+        "player surname": "Смирнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "player id": "1237",
+        "player name": "Ирина",
+        "player surname": "Нургалеева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "player id": "2050",
+        "player name": "Ольга",
+        "player surname": "Лауберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "player id": "1990",
+        "player name": "Ирина",
+        "player surname": "Емельянова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "1",
+        "team id": "357",
+        "player id": "2052",
+        "player name": "Егор",
+        "player surname": "Воронин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "2048",
+        "player name": "Артём",
+        "player surname": "Ничипуров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "2038",
+        "player name": "Марина",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "2060",
+        "player name": "Дмитрий",
+        "player surname": "Сивицкий",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "1982",
+        "player name": "Александр",
+        "player surname": "Ручковский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "2036",
+        "player name": "Владислав",
+        "player surname": "Плисс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "2039",
+        "player name": "Дмитрий",
+        "player surname": "Озернов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "498",
+        "place": "2",
+        "team id": "355",
+        "player id": "2040",
+        "player name": "Дмитрий",
+        "player surname": "Воронов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2061",
+        "player name": "Олег",
+        "player surname": "Айриянц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2062",
+        "player name": "Оксана",
+        "player surname": "Шимане",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2063",
+        "player name": "Валерий",
+        "player surname": "Шиман",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2041",
+        "player name": "Владимир",
+        "player surname": "Соловьёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2043",
+        "player name": "Наталья",
+        "player surname": "Кожанова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2044",
+        "player name": "Игорь",
+        "player surname": "Бурочкин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "0",
+        "team id": "356",
+        "player id": "2045",
+        "player name": "Александр",
+        "player surname": "Барбакадзе",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "player id": "2048",
+        "player name": "Артём",
+        "player surname": "Ничипуров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "player id": "2038",
+        "player name": "Марина",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "player id": "2036",
+        "player name": "Владислав",
+        "player surname": "Плисс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "player id": "2039",
+        "player name": "Дмитрий",
+        "player surname": "Озернов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "player id": "2040",
+        "player name": "Дмитрий",
+        "player surname": "Воронов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "1",
+        "team id": "355",
+        "player id": "2064",
+        "player name": "Павел",
+        "player surname": "Березовский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "player id": "1987",
+        "player name": "Альберт",
+        "player surname": "Нургалеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "player id": "1988",
+        "player name": "Александр",
+        "player surname": "Смирнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "player id": "2065",
+        "player name": "Елизавета",
+        "player surname": "Перец",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "player id": "2051",
+        "player name": "Анастасия",
+        "player surname": "Дорофеева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "player id": "1990",
+        "player name": "Ирина",
+        "player surname": "Емельянова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "499",
+        "place": "2",
+        "team id": "357",
+        "player id": "2066",
+        "player name": "Николай",
+        "player surname": "Авдеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "player id": "1236",
+        "player name": "Илона",
+        "player surname": "Тинтс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "player id": "2067",
+        "player name": "Андрей",
+        "player surname": "Сигнаевский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "player id": "1237",
+        "player name": "Ирина",
+        "player surname": "Нургалеева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "player id": "1238",
+        "player name": "Дмитрий",
+        "player surname": "Мунда",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "player id": "2068",
+        "player name": "Василий",
+        "player surname": "Кравцев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "0",
+        "team id": "193",
+        "player id": "2069",
+        "player name": "Алексей",
+        "player surname": "Дайнеко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "player id": "1981",
+        "player name": "Виолетта",
+        "player surname": "Слесаренко-Крайнова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "player id": "2057",
+        "player name": "Андрей",
+        "player surname": "Пятницкий",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "player id": "2050",
+        "player name": "Ольга",
+        "player surname": "Лауберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "player id": "2052",
+        "player name": "Егор",
+        "player surname": "Воронин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "1",
+        "team id": "358",
+        "player id": "1984",
+        "player name": "Александр",
+        "player surname": "Варрик",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2056",
+        "player name": "Евгений",
+        "player surname": "Равдин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2023",
+        "player name": "Дмитрий",
+        "player surname": "Пресс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2070",
+        "player name": "Райтис",
+        "player surname": "Нугуманов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2007",
+        "player name": "Анастасия",
+        "player surname": "Крюкова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2059",
+        "player name": "Всеволод",
+        "player surname": "Захаров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2071",
+        "player name": "Алиса",
+        "player surname": "Доннере",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "2072",
+        "player name": "Алексей",
+        "player surname": "Данилов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "500",
+        "place": "2",
+        "team id": "349",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2073",
+        "player name": "Надежда",
+        "player surname": "Чернова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2038",
+        "player name": "Марина",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2074",
+        "player name": "Александрс",
+        "player surname": "Рудницкис",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2036",
+        "player name": "Владислав",
+        "player surname": "Плисс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2039",
+        "player name": "Дмитрий",
+        "player surname": "Озернов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2075",
+        "player name": "Ольга",
+        "player surname": "Госман",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "355",
+        "player id": "2040",
+        "player name": "Дмитрий",
+        "player surname": "Воронов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "player id": "2076",
+        "player name": "Светлана",
+        "player surname": "Цветкова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "player id": "937",
+        "player name": "Наталия",
+        "player surname": "Руберте",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "player id": "2013",
+        "player name": "Константин",
+        "player surname": "Ошмян",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "0",
+        "team id": "350",
+        "player id": "2002",
+        "player name": "Вадим",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "player id": "2077",
+        "player name": "Владас",
+        "player surname": "Шукевичус",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "player id": "2078",
+        "player name": "Константин",
+        "player surname": "Чекушин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "player id": "2014",
+        "player name": "Сергей",
+        "player surname": "Снегирёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "player id": "2079",
+        "player name": "Сергей",
+        "player surname": "Слободской",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "player id": "2080",
+        "player name": "Александр",
+        "player surname": "Ржавин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "501",
+        "place": "2",
+        "team id": "359",
+        "player id": "2081",
+        "player name": "Наталья",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2073",
+        "player name": "Надежда",
+        "player surname": "Чернова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2038",
+        "player name": "Марина",
+        "player surname": "Снегирёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2074",
+        "player name": "Александрс",
+        "player surname": "Рудницкис",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2036",
+        "player name": "Владислав",
+        "player surname": "Плисс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2039",
+        "player name": "Дмитрий",
+        "player surname": "Озернов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2075",
+        "player name": "Ольга",
+        "player surname": "Госман",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "0",
+        "team id": "355",
+        "player id": "2040",
+        "player name": "Дмитрий",
+        "player surname": "Воронов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "1236",
+        "player name": "Илона",
+        "player surname": "Тинтс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "2067",
+        "player name": "Андрей",
+        "player surname": "Сигнаевский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "2082",
+        "player name": "Елена",
+        "player surname": "Селецкая",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "1237",
+        "player name": "Ирина",
+        "player surname": "Нургалеева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "1238",
+        "player name": "Дмитрий",
+        "player surname": "Мунда",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "2068",
+        "player name": "Василий",
+        "player surname": "Кравцев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "2069",
+        "player name": "Алексей",
+        "player surname": "Дайнеко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "1",
+        "team id": "193",
+        "player id": "2083",
+        "player name": "Ольга",
+        "player surname": "Апсите",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "1199",
+        "player name": "Анна",
+        "player surname": "Прищепа",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "1134",
+        "player name": "Вадим",
+        "player surname": "Молдавский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "1239",
+        "player name": "Ольга",
+        "player surname": "Матросова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "1240",
+        "player name": "Виктор",
+        "player surname": "Матросов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "2084",
+        "player name": "Михаил",
+        "player surname": "Литвинский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "2085",
+        "player name": "Владимир",
+        "player surname": "Литвинский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "502",
+        "place": "2",
+        "team id": "360",
+        "player id": "2086",
+        "player name": "Илья",
+        "player surname": "Герман",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "player id": "1236",
+        "player name": "Илона",
+        "player surname": "Тинтс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "player id": "2082",
+        "player name": "Елена",
+        "player surname": "Селецкая",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "player id": "1237",
+        "player name": "Ирина",
+        "player surname": "Нургалеева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "player id": "1238",
+        "player name": "Дмитрий",
+        "player surname": "Мунда",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "player id": "2068",
+        "player name": "Василий",
+        "player surname": "Кравцев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "0",
+        "team id": "193",
+        "player id": "2069",
+        "player name": "Алексей",
+        "player surname": "Дайнеко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "player id": "2023",
+        "player name": "Дмитрий",
+        "player surname": "Пресс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "player id": "2087",
+        "player name": "Рената",
+        "player surname": "Каливод",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "player id": "2072",
+        "player name": "Алексей",
+        "player surname": "Данилов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "player id": "2088",
+        "player name": "Михаил",
+        "player surname": "Губенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "player id": "2089",
+        "player name": "Алексей",
+        "player surname": "Грязных",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "1",
+        "team id": "349",
+        "player id": "1991",
+        "player name": "Анастасия",
+        "player surname": "Амалина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "player id": "2077",
+        "player name": "Владас",
+        "player surname": "Шукевичус",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "player id": "2078",
+        "player name": "Константин",
+        "player surname": "Чекушин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "player id": "2014",
+        "player name": "Сергей",
+        "player surname": "Снегирёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "player id": "2079",
+        "player name": "Сергей",
+        "player surname": "Слободской",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "player id": "2090",
+        "player name": "Виталий",
+        "player surname": "Кейран",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "503",
+        "place": "2",
+        "team id": "359",
+        "player id": "2091",
+        "player name": "Елена",
+        "player surname": "Кейране",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2092",
+        "player name": "Лидия",
+        "player surname": "Юрченко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2093",
+        "player name": "Светлана",
+        "player surname": "Горячёва",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2094",
+        "player name": "Николай",
+        "player surname": "Горячёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2095",
+        "player name": "Владимир",
+        "player surname": "Ватмахтер",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2096",
+        "player name": "Татьяна",
+        "player surname": "Васильева",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2097",
+        "player name": "Игорь",
+        "player surname": "Васильев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "0",
+        "team id": "361",
+        "player id": "2098",
+        "player name": "Сергей",
+        "player surname": "Богаткевич",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2099",
+        "player name": "Дмитрий",
+        "player surname": "Фролов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2100",
+        "player name": "Александр",
+        "player surname": "Тимофеев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2101",
+        "player name": "Максим",
+        "player surname": "Островский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2102",
+        "player name": "Галина",
+        "player surname": "Мажная",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2103",
+        "player name": "Никита",
+        "player surname": "Лопуха",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2104",
+        "player name": "Виктор",
+        "player surname": "Литинский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2105",
+        "player name": "Эльвира",
+        "player surname": "Герасимова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "1",
+        "team id": "362",
+        "player id": "2106",
+        "player name": "Константин",
+        "player surname": "Гачечиладзе",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "2074",
+        "player name": "Александрс",
+        "player surname": "Рудницкис",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "2107",
+        "player name": "Евгений",
+        "player surname": "Поваляев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "2047",
+        "player name": "Александр",
+        "player surname": "Мясников",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "2072",
+        "player name": "Алексей",
+        "player surname": "Данилов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "2055",
+        "player name": "Екатерина",
+        "player surname": "Падерина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "1985",
+        "player name": "Айварс",
+        "player surname": "Анчупанс",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "504",
+        "place": "2",
+        "team id": "363",
+        "player id": "2108",
+        "player name": "Денис",
+        "player surname": "Аленин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "player id": "2045",
+        "player name": "Александр",
+        "player surname": "Барбакадзе",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "player id": "2041",
+        "player name": "Владимир",
+        "player surname": "Соловьёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "player id": "2043",
+        "player name": "Наталья",
+        "player surname": "Кожанова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "player id": "2044",
+        "player name": "Игорь",
+        "player surname": "Бурочкин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "player id": "2110",
+        "player name": "Оксана",
+        "player surname": "Кирничанская",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "0",
+        "team id": "356",
+        "player id": "2063",
+        "player name": "Валерий",
+        "player surname": "Шиман",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "1",
+        "team id": "359",
+        "player id": "2078",
+        "player name": "Константин",
+        "player surname": "Чекушин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "506",
+        "place": "2",
+        "team id": "364",
+        "player id": "2109",
+        "player name": "Елена",
+        "player surname": "Дебрер",
+        "old_name": "",
+        "old_surname": ""
+      }
+    ],
+    "individuals": [
+      {
+        "id": "507",
+        "place": "0",
+        "player id": "1544",
+        "player name": "Дмитрий",
+        "player surname": "Литвинов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "507",
+        "place": "1",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "507",
+        "place": "2",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "510",
+        "place": "0",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "510",
+        "place": "1",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "510",
+        "place": "2",
+        "player id": "2074",
+        "player name": "Александрс",
+        "player surname": "Рудницкис",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "508",
+        "place": "0",
+        "player id": "1980",
+        "player name": "Максим",
+        "player surname": "Крайнов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "508",
+        "place": "1",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "508",
+        "place": "2",
+        "player id": "2025",
+        "player name": "Руслан",
+        "player surname": "Батдалов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "511",
+        "place": "0",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "511",
+        "place": "1",
+        "player id": "2074",
+        "player name": "Александрс",
+        "player surname": "Рудницкис",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "511",
+        "place": "2",
+        "player id": "1209",
+        "player name": "Андрей",
+        "player surname": "Гусев",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "509",
+        "place": "0",
+        "player id": "2000",
+        "player name": "Алексей",
+        "player surname": "Капустин",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "509",
+        "place": "1",
+        "player id": "2072",
+        "player name": "Алексей",
+        "player surname": "Данилов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "509",
+        "place": "2",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "513",
+        "place": "0",
+        "player id": "1999",
+        "player name": "Юрий",
+        "player surname": "Шатц",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "513",
+        "place": "1",
+        "player id": "2072",
+        "player name": "Алексей",
+        "player surname": "Данилов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "513",
+        "place": "2",
+        "player id": "2001",
+        "player name": "Марина",
+        "player surname": "Ермак",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      }
+    ],
+    "languages": [
+      {
+        "id": "485",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "486",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "487",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "488",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "489",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "490",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "491",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "492",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "493",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "494",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "495",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "496",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "497",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "498",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "499",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "500",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "501",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "502",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "503",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "504",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "505",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "506",
+        "language": "ru",
+        "name": "Русский"
+      }
+    ],
+    "names": [],
+    "sources": {
+      "description": "",
+      "items": [
+        {
+          "id": 508,
+          "year": 2018,
+          "link": "https://www.znatoki.lv/forum/viewtopic.php?p=37569#p37569",
+          "link_name": "Сообщение с форума рижскогоклуба",
+          "comment": "тройка призёров"
+        },
+        {
+          "id": 510,
+          "year": 2019,
+          "link": "https://www.znatoki.lv/forum/viewtopic.php?t=2641",
+          "link_name": "Сообщение с форума рижскогоклуба",
+          "comment": "даты чемпионата"
+        },
+        {
+          "id": 510,
+          "year": 2019,
+          "link": "https://www.facebook.com/boriss.cilevics/posts/pfbid02YzNtRvgdP4Y7c4QLgU39guUyrJh7Q322E3CVoQXziCLfeQjP3APt3jiveUBvsJ4kl",
+          "link_name": "пост в Фейсбуке Бориса Цилевича",
+          "comment": "призёры чемпионата и фотографии"
+        },
+        {
+          "id": 511,
+          "year": 2017,
+          "link": "https://www.znatoki.lv/forum/viewtopic.php?t=1891",
+          "link_name": "Сообщение с форума рижскогоклуба",
+          "comment": "даты чемпионата"
+        },
+        {
+          "id": 512,
+          "year": 2016,
+          "link": "https://www.znatoki.lv/forum/viewtopic.php?t=1505",
+          "link_name": "Сообщение с форума рижскогоклуба",
+          "comment": "даты чемпионата"
+        },
+        {
+          "id": 513,
+          "year": 2014,
+          "link": "https://www.znatoki.lv/forum/viewtopic.php?p=9299#p9299",
+          "link_name": "Сообщение с форума рижскогоклуба",
+          "comment": "призёры чемпионата"
+        }
+      ]
+    },
+    "videos": [],
+    "teams": [
+      {
+        "id": "193",
+        "name": "Глюки",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "935",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "345",
+        "name": "X-promt",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "4032",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "346",
+        "name": "Теория чистых ожиданий",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "54476",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "347",
+        "name": "Центровые",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "4174",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "348",
+        "name": "Вероломство образов",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "104402",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "349",
+        "name": "Коммуникативные неудачи",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "4789",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "350",
+        "name": "Total",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "5975",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "351",
+        "name": "Зима далеко!",
+        "non_russian_name": "",
+        "city": "Даугавпилс",
+        "ts_id": "6432",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "352",
+        "name": "Трамонтана",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "54558",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "353",
+        "name": "Жак-Ив Кустодиев",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "5142",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "354",
+        "name": "Non-Sense",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "5517",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "355",
+        "name": "TGDNSKY KOHb",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "3424",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "356",
+        "name": "Три Икса",
+        "non_russian_name": "",
+        "city": "Даугавпилс",
+        "ts_id": "2040",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "357",
+        "name": "Н.И.Ш.А.",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "5521",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "358",
+        "name": "АК-47",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "4173",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "359",
+        "name": "Napalm",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "1424",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "360",
+        "name": "E=mc^2",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "3164",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "361",
+        "name": "ГДР",
+        "non_russian_name": "",
+        "city": "Даугавпилс",
+        "ts_id": "1765",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "362",
+        "name": "Proline D",
+        "non_russian_name": "",
+        "city": "Даугавпилс",
+        "ts_id": "315",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "363",
+        "name": "Бронепоезд из Ромашково",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "3425",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "364",
+        "name": "Потому что Гладиолус!",
+        "non_russian_name": "",
+        "city": "Рига",
+        "ts_id": "1425",
+        "uz_id": "",
+        "ua_id": ""
+      }
+    ],
+    "players": [
+      {
+        "id": "333",
+        "name": "Булат",
+        "surname": "Фаттахов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "32919",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "752",
+        "name": "Юрий",
+        "surname": "Бершидский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "3270",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "937",
+        "name": "Наталия",
+        "surname": "Руберте",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "27246",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1123",
+        "name": "Екатерина",
+        "surname": "Андрющенко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "1145",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1134",
+        "name": "Вадим",
+        "surname": "Молдавский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "21428",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1192",
+        "name": "Виталий",
+        "surname": "Бреев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "66403",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1199",
+        "name": "Анна",
+        "surname": "Прищепа",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "26037",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1209",
+        "name": "Андрей",
+        "surname": "Гусев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "45151",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1236",
+        "name": "Илона",
+        "surname": "Тинтс",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "31682",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1237",
+        "name": "Ирина",
+        "surname": "Нургалеева",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "23459",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1238",
+        "name": "Дмитрий",
+        "surname": "Мунда",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "21807",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1239",
+        "name": "Ольга",
+        "surname": "Матросова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "20278",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1240",
+        "name": "Виктор",
+        "surname": "Матросов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "20271",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1544",
+        "name": "Дмитрий",
+        "surname": "Литвинов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18490",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1980",
+        "name": "Максим",
+        "surname": "Крайнов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "39152",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1981",
+        "name": "Виолетта",
+        "surname": "Слесаренко-Крайнова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29487",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1982",
+        "name": "Александр",
+        "surname": "Ручковский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "27436",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1983",
+        "name": "Евгений",
+        "surname": "Горелик",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "7737",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1984",
+        "name": "Александр",
+        "surname": "Варрик",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "5007",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1985",
+        "name": "Айварс",
+        "surname": "Анчупанс",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "1352",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1986",
+        "name": "Дмитрий",
+        "surname": "Дорожко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "66401",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1987",
+        "name": "Альберт",
+        "surname": "Нургалеев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "39879",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1988",
+        "name": "Александр",
+        "surname": "Смирнов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29578",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1989",
+        "name": "Кирилл",
+        "surname": "Петров",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "24684",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1990",
+        "name": "Ирина",
+        "surname": "Емельянова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "10387",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1991",
+        "name": "Анастасия",
+        "surname": "Амалина",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "958",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1992",
+        "name": "Марина",
+        "surname": "Соловьёва-Суровова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "205362",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1993",
+        "name": "Элина",
+        "surname": "Ахундова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "93424",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1994",
+        "name": "Борис",
+        "surname": "Цилевич",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "34417",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1995",
+        "name": "Кирилл",
+        "surname": "Суровов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "30772",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1996",
+        "name": "Дмитрий",
+        "surname": "Скрипник",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29425",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1997",
+        "name": "Евгений",
+        "surname": "Капитульский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "13345",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1998",
+        "name": "Виктория",
+        "surname": "Сярги",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "90464",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "1999",
+        "name": "Юрий",
+        "surname": "Шатц",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "35718",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2000",
+        "name": "Алексей",
+        "surname": "Капустин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "13372",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2001",
+        "name": "Марина",
+        "surname": "Ермак",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "10474",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2002",
+        "name": "Вадим",
+        "surname": "Ермак",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "10473",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2003",
+        "name": "Владимир",
+        "surname": "Редько",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "52183",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2004",
+        "name": "Наталия",
+        "surname": "Крупенина",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "162306",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2005",
+        "name": "Антон",
+        "surname": "Ботев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "97748",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2006",
+        "name": "Александр",
+        "surname": "Кумашов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "38440",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2007",
+        "name": "Анастасия",
+        "surname": "Крюкова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "16703",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2008",
+        "name": "Сергей",
+        "surname": "Горбунов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "7669",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2009",
+        "name": "Эрика",
+        "surname": "Апине",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "1369",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2010",
+        "name": "Илана",
+        "surname": "Германенко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "54537",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2011",
+        "name": "Всеволод",
+        "surname": "Головин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "7362",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2012",
+        "name": "Вадим",
+        "surname": "Германенко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6843",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2013",
+        "name": "Константин",
+        "surname": "Ошмян",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "23804",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2014",
+        "name": "Сергей",
+        "surname": "Снегирёв",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29784",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2015",
+        "name": "Владислав",
+        "surname": "Иванов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "46257",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2016",
+        "name": "Максим",
+        "surname": "Садовский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "27860",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2017",
+        "name": "Александр",
+        "surname": "Петровский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "24744",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2018",
+        "name": "Андрис",
+        "surname": "Казюкевич",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "13001",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2019",
+        "name": "Эвита",
+        "surname": "Бадина",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "2066",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2020",
+        "name": "Жан",
+        "surname": "Бадин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "2065",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2021",
+        "name": "Владимир",
+        "surname": "Горбунов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "83875",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2022",
+        "name": "Андрей",
+        "surname": "Архипов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "42700",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2023",
+        "name": "Дмитрий",
+        "surname": "Пресс",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "25975",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2024",
+        "name": "Андрей",
+        "surname": "Шумаков",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "36673",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2025",
+        "name": "Руслан",
+        "surname": "Батдалов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "2642",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2026",
+        "name": "Иван",
+        "surname": "Снетков",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29791",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2027",
+        "name": "Александра",
+        "surname": "Ляучук",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "24414",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2028",
+        "name": "Евгений",
+        "surname": "Ляучук",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18122",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2029",
+        "name": "Михаил",
+        "surname": "Губин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8377",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2030",
+        "name": "Лариса",
+        "surname": "Василенко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "5049",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2031",
+        "name": "Александр",
+        "surname": "Беляев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "3085",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2032",
+        "name": "Алла",
+        "surname": "Чекушина",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "34684",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2033",
+        "name": "Вячеслав",
+        "surname": "Чекушин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "34682",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2034",
+        "name": "Сергей",
+        "surname": "Руберт",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "27245",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2035",
+        "name": "Евгений",
+        "surname": "Рабинович",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "26477",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2036",
+        "name": "Владислав",
+        "surname": "Плисс",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "25110",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2037",
+        "name": "Олег",
+        "surname": "Скрипник",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "69515",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2038",
+        "name": "Марина",
+        "surname": "Снегирёва",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29786",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2039",
+        "name": "Дмитрий",
+        "surname": "Озернов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "23326",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2040",
+        "name": "Дмитрий",
+        "surname": "Воронов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6098",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2041",
+        "name": "Владимир",
+        "surname": "Соловьёв",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "30014",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2042",
+        "name": "Артём",
+        "surname": "Липин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18416",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2043",
+        "name": "Наталья",
+        "surname": "Кожанова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "14849",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2044",
+        "name": "Игорь",
+        "surname": "Бурочкин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "4582",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2045",
+        "name": "Александр",
+        "surname": "Барбакадзе",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "2466",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2046",
+        "name": "Валентин",
+        "surname": "Веселов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "65921",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2047",
+        "name": "Александр",
+        "surname": "Мясников",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "22057",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2048",
+        "name": "Артём",
+        "surname": "Ничипуров",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "62943",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2049",
+        "name": "Эдгар",
+        "surname": "Плявиньш",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "25150",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2050",
+        "name": "Ольга",
+        "surname": "Лауберте",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "17955",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2051",
+        "name": "Анастасия",
+        "surname": "Дорофеева",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "16373",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2052",
+        "name": "Егор",
+        "surname": "Воронин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6076",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2053",
+        "name": "Денис",
+        "surname": "Дмитриев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "87348",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2054",
+        "name": "Дмитрий",
+        "surname": "Кузнецов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "82389",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2055",
+        "name": "Екатерина",
+        "surname": "Падерина",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6779",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2056",
+        "name": "Евгений",
+        "surname": "Равдин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "26494",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2057",
+        "name": "Андрей",
+        "surname": "Пятницкий",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "26458",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2058",
+        "name": "Рихард",
+        "surname": "Пфейфле",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "26382",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2059",
+        "name": "Всеволод",
+        "surname": "Захаров",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "11491",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2060",
+        "name": "Дмитрий",
+        "surname": "Сивицкий",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "28954",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2061",
+        "name": "Олег",
+        "surname": "Айриянц",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "54366",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2062",
+        "name": "Оксана",
+        "surname": "Шимане",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "36178",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2063",
+        "name": "Валерий",
+        "surname": "Шиман",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "36176",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2064",
+        "name": "Павел",
+        "surname": "Березовский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "3213",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2065",
+        "name": "Елизавета",
+        "surname": "Перец",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "24509",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2066",
+        "name": "Николай",
+        "surname": "Авдеев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "231",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2067",
+        "name": "Андрей",
+        "surname": "Сигнаевский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "28978",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2068",
+        "name": "Василий",
+        "surname": "Кравцев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "16247",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2069",
+        "name": "Алексей",
+        "surname": "Дайнеко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8761",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2070",
+        "name": "Райтис",
+        "surname": "Нугуманов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "22617",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2071",
+        "name": "Алиса",
+        "surname": "Доннере",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "9618",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2072",
+        "name": "Алексей",
+        "surname": "Данилов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8808",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2073",
+        "name": "Надежда",
+        "surname": "Чернова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "33138",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2074",
+        "name": "Александрс",
+        "surname": "Рудницкис",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "27324",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2075",
+        "name": "Ольга",
+        "surname": "Госман",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "7887",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2076",
+        "name": "Светлана",
+        "surname": "Цветкова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "34356",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2077",
+        "name": "Владас",
+        "surname": "Шукевичус",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "36624",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2078",
+        "name": "Константин",
+        "surname": "Чекушин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "34683",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2079",
+        "name": "Сергей",
+        "surname": "Слободской",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "29509",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2080",
+        "name": "Александр",
+        "surname": "Ржавин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "26883",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2081",
+        "name": "Наталья",
+        "surname": "Снегирёва",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "3538",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2082",
+        "name": "Елена",
+        "surname": "Селецкая",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "28579",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2083",
+        "name": "Ольга",
+        "surname": "Апсите",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "1381",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2084",
+        "name": "Михаил",
+        "surname": "Литвинский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18505",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2085",
+        "name": "Владимир",
+        "surname": "Литвинский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18504",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2086",
+        "name": "Илья",
+        "surname": "Герман",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6945",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2087",
+        "name": "Рената",
+        "surname": "Каливод",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "13088",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2088",
+        "name": "Михаил",
+        "surname": "Губенко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8368",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2089",
+        "name": "Алексей",
+        "surname": "Грязных",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8326",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2090",
+        "name": "Виталий",
+        "surname": "Кейран",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "13937",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2091",
+        "name": "Елена",
+        "surname": "Кейране",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "13936",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2092",
+        "name": "Лидия",
+        "surname": "Юрченко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "37103",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2093",
+        "name": "Светлана",
+        "surname": "Горячёва",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "7882",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2094",
+        "name": "Николай",
+        "surname": "Горячёв",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "7878",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2095",
+        "name": "Владимир",
+        "surname": "Ватмахтер",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "5209",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2096",
+        "name": "Татьяна",
+        "surname": "Васильева",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "5157",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2097",
+        "name": "Игорь",
+        "surname": "Васильев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "5101",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2098",
+        "name": "Сергей",
+        "surname": "Богаткевич",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "3574",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2099",
+        "name": "Дмитрий",
+        "surname": "Фролов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "33506",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2100",
+        "name": "Александр",
+        "surname": "Тимофеев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "31619",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2101",
+        "name": "Максим",
+        "surname": "Островский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "23749",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2102",
+        "name": "Галина",
+        "surname": "Мажная",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "19181",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2103",
+        "name": "Никита",
+        "surname": "Лопуха",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18740",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2104",
+        "name": "Виктор",
+        "surname": "Литинский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "18508",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2105",
+        "name": "Эльвира",
+        "surname": "Герасимова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6921",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2106",
+        "name": "Константин",
+        "surname": "Гачечиладзе",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "6759",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2107",
+        "name": "Евгений",
+        "surname": "Поваляев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "25172",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2108",
+        "name": "Денис",
+        "surname": "Аленин",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "811",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2109",
+        "name": "Елена",
+        "surname": "Дебрер",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "8929",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2110",
+        "name": "Оксана",
+        "surname": "Кирничанская",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "350375",
+        "uz_id": "",
+        "ua_id": ""
+      }
+    ],
+    "errors": {
+      "description": "",
+      "items": [
+        {
+          "id": 501,
+          "description": "неизвестен состав обладателей второго места.",
+          "critical": "yes"
+        },
+        {
+          "id": 505,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 506,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 512,
+          "description": "неизвестны победитель и обладатели второго и третьего мест.",
+          "critical": "yes"
+        }
+      ]
+    }
+  },
   "moldova": {
     "metadata": {
       "country": "moldova",
