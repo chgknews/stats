@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-04",
   "events": [
     {
       "date": "5 декабря",
@@ -132,6 +132,23 @@
       "name_html": "<a href=\"https://www.facebook.com/khoranard/posts/pfbid0nTfRGDHGHumJXzkJYKCzfsxB7zbpbEAsTTP3EHXDWvczq53HCFhorx1ZUuchE6etl?__cft__[0]=AZgCJDsJGYQoyG-sne7gNyShzn6TazB43aDPD1W08rkTuqp2MXG-22TV0neWyNIqJZIJMaqssb6WtH0aUPDWm_EBpNadVVdRrTUT2-VkaridLWrhNZRHxwihg_oIxmTTRrjG0MT8zIGNnFVBxDTqGJ7dp_LdBmiFWtVOAPU1TR0lcwonFY5D&amp;__tn__=%2CO%2CP-R\">Всеармянский фестиваль</a> (на армянском языке)",
       "geography": [
         "caucasus"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
+    },
+    {
+      "date": "20 декабря",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "place": "Жодино",
+      "name": "[Мемориал Дмитрия Павловца](https://t.me/memorial_dp/37)",
+      "place_html": "Жодино",
+      "name_html": "<a href=\"https://t.me/memorial_dp/37\">Мемориал Дмитрия Павловца</a>",
+      "geography": [
+        "russia_belarus"
       ],
       "age": [],
       "game": [
@@ -287,6 +304,23 @@
       "name": "[Олимпийский кубок Беларуси](https://rating.chgk.info/tournament/14182) (даты могут измениться)",
       "place_html": "Минск",
       "name_html": "<a href=\"https://rating.chgk.info/tournament/14182\">Олимпийский кубок Беларуси</a> (даты могут измениться)",
+      "geography": [
+        "russia_belarus"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
+    },
+    {
+      "date": "31 января 2027 года",
+      "date_start": "2027-01-31",
+      "date_end": "2027-01-31",
+      "place": "Баку",
+      "name": "[Олимпийский кубок Азербайджана](https://rating.chgk.info/tournaments/14599)",
+      "place_html": "Баку",
+      "name_html": "<a href=\"https://rating.chgk.info/tournaments/14599\">Олимпийский кубок Азербайджана</a>",
       "geography": [
         "russia_belarus"
       ],
