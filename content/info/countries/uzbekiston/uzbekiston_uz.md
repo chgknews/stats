@@ -120,7 +120,7 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr>
-<td>Jobir Ahmedov («Команда Джобира Ахмедова»)</td>
+<td>Jobir Ahmedov («Команда Жобира Ахмедова»)</td>
 <td>Ташкент</td>
 <td>1</td>
 <td>3</td>
@@ -269,22 +269,297 @@ else wrapTabs();
 
 <table>
 <thead>
-<tr><th>Игрок</th><th>I</th><th>II</th><th>III</th><th>∑</th></tr>
+<tr><th rowspan="2">Игрок</th><th colspan="4" style="text-align:center">Все медали</th><th colspan="3" style="text-align:center">«Заковат»</th><th colspan="3" style="text-align:center">ЭК</th><th colspan="3" style="text-align:center">ССИ</th></tr>
+<tr><th>I</th><th>II</th><th>III</th><th>∑</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th></tr>
 </thead>
 <tbody>
 <tr>
 <td><a href="https://rating.chgk.info/player/199137">Умархон Шариф</a></td>
 <td>1</td>
+<td>3</td>
+<td>1</td>
+<td>5</td>
+<td>0</td>
+<td>1</td>
 <td>1</td>
 <td>0</td>
-<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/160062">Абдулазиз Султонов</a></td>
 <td>1</td>
+<td>2</td>
+<td>1</td>
+<td>4</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/198387">Авазхон Нумонов</a></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Фирдавс Бозоров</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/236592">Азиз Ханназаров</a></td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Боходир Аноров</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/300488">Искандар Сулаймонов</a></td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/282156">Сардорбек Абдусодиков</a></td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/263223">Назокат Абдусайитова</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/160063">Отажон Искандаров</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/75099">Сардор Ахмедов</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/1826">Жобир Ахмедов</a></td>
+<td>1</td>
 <td>0</td>
 <td>1</td>
 <td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/319043">Лазизбек Азимов</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/263217">Рушана Раджабова</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/263218">Хушнуд Худайбердиев</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/336028">Шахзод Джабборов</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/10626">Аброрходжа Есходжаев</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/278684">Баходир Исроилов</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td>Навруз Худжаев</td>
@@ -292,6 +567,223 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/232718">Уктам Уринтаев</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/239233">Бунёд Хамраев</a></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Абдувохид Абдуллаев</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/282158">Абдурозик Хусанов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/209142">Азамат Кобилов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/254085">Акмаль Буриев</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/311390">Диёрбек Махмуджонов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/26702">Хайотилла Рахманов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/192525">Аббос Салайдинов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/319040">Ахрор Босимов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/282499">Жавохир Баходиров</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/303522">Жамшид Адилов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/240201">Мадина Искандарова (Мирзарахматова)</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/26661">Саидакром Расулев</a></td>
@@ -299,27 +791,31 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td>Сардорбек Абдусодиков</td>
+<td><a href="https://rating.chgk.info/player/310803">Сарвар Аминов</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
-</tr>
-<tr>
-<td>Авазхон Нумонов</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/236592">Азиз Ханназаров</a></td>
 <td>0</td>
-<td>1</td>
 <td>0</td>
-<td>1</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td>Миршод Очилов</td>
@@ -327,34 +823,47 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/75099">Сардор Ахмедов</a></td>
+<td><a href="https://rating.chgk.info/player/254406">Мухаммад Али Валиханов</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
-<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td>Боходир Аноров</td>
+<td><a href="https://rating.chgk.info/player/338026">Убайдуллох Кучкорбоев</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>1</td>
-</tr>
-<tr>
-<td>Искандар Сулаймонов</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
-</tr>
-<tr>
-<td>Фирдавс Бозоров</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
-<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 </tbody>
 </table>
@@ -373,8 +882,12 @@ else wrapTabs();
 **IV чемпионат Узбекистана по эрудит-квартету** прошёл 29 ноября 2026 года в Ташкенте. <a id="ek_2026"></a>
 
 Победитель: **Espero (Ташкент)**
-
-*Состав команды Espero (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+- Сардор Ахмедов
+- Жамшид Адилов
+- Мадина Мирзарахматова
+- Жавохир Баходиров
+- Сарвар Аминов
+- Ахрор Босимов
 
 Второе место заняла команда Magnum (Ташкент), третье — Benom (Ташкент).
 
@@ -387,10 +900,16 @@ else wrapTabs();
 **III чемпионат Узбекистана по эрудит-квартету** прошёл 16 ноября 2025 года в Ташкенте. <a id="ek_2025"></a>
 
 Победитель: **Benom (Ташкент)**
-
-*Состав команды Benom (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+- Авазхон Нумонов
+- Уктам Уринтаев
+- Фирдавс Бозоров
+- Баходир Исроилов
+- Аброрходжа Есходжаев
+- Аббос Салайдинов
 
 Второе место заняла команда Sodiq school (Ташкент), третье — Metaverse (Ташкент).
+
+Полные результаты можно найти [в этой гуглтаблице](https://docs.google.com/spreadsheets/d/1IenwDMh_Apu5FJaTS_5Fi6RS78m3CNq8gUqvHAwLhEQ/edit?gid=849886385#gid=849886385). Больше информации о турнире — [в этом телеграм-канале](https://t.me/zakovat/18854) и [здесь](https://t.me/chgknews/1307).
 
 *[К оглавлению](#ek_contents)*
 
@@ -402,7 +921,7 @@ else wrapTabs();
 
 *Состав команды Metaverse (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
-Второе место заняла команда Jobir Ahmedov («Команда Джобира Ахмедова») (Ташкент), третье — Benom (Ташкент).
+Второе место заняла команда Jobir Ahmedov («Команда Жобира Ахмедова») (Ташкент), третье — Benom (Ташкент).
 
 *[К оглавлению](#ek_contents)*
 
@@ -414,7 +933,7 @@ else wrapTabs();
 
 *Состав команды Magnum (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
-Второе место заняла команда Jobir Ahmedov («Команда Джобира Ахмедова») (Ташкент), третье — Maestro (Ташкент).
+Второе место заняла команда Jobir Ahmedov («Команда Жобира Ахмедова») (Ташкент), третье — Maestro (Ташкент).
 
 *[К оглавлению](#ek_contents)*
 
@@ -456,7 +975,7 @@ else wrapTabs();
 
 **III чемпионат Узбекистана по спортивной «Своей игре»** прошёл 9 августа 2024 года в Ташкенте. <a id="ssi_2024"></a>
 
-Победитель: **Сардорбек Абдусодиков**
+Победитель: **[Сардорбек Абдусодиков](https://rating.chgk.info/player/282156)**
 
 Второе место занял [Умархон Шариф](https://rating.chgk.info/player/199137), третье — [Абдулазиз Султонов](https://rating.chgk.info/player/160062).
 
@@ -468,7 +987,7 @@ else wrapTabs();
 
 Победитель: **Навруз Худжаев**
 
-Второе место занял Авазхон Нумонов, третье — Искандар Сулаймонов.
+Второе место занял [Авазхон Нумонов](https://rating.chgk.info/player/198387), третье — [Искандар Сулаймонов](https://rating.chgk.info/player/300488).
 
 *[К оглавлению](#ssi_contents)*
 
@@ -501,10 +1020,15 @@ else wrapTabs();
 **V чемпионат Узбекистана по «Заковату»** прошёл 29 ноября 2026 года в Ташкенте. <a id="zakovat_2026"></a>
 
 Победитель: **Metaverse (Ташкент)**
+- Акмаль Буриев
+- Отажон Искандаров
+- Диёрбек Махмуджонов
+- Сардорбек Абдусодиков
+- Абдурозик Хусанов
+- Назокат Абдусайитова
+- Лазизбек Азимов
 
-*Состав команды Metaverse (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
-
-Второе место заняла команда Magnum (Ташкент), третье — Jobir Ahmedov («Команда Джобира Ахмедова») (Ташкент).
+Второе место заняла команда Magnum (Ташкент), третье — Jobir Ahmedov («Команда Жобира Ахмедова») (Ташкент).
 
 Полные результаты можно найти [на сайте turnirlar.uz](https://turnirlar.uz/tournament/2352#tur/1), вопросы турнира можно почитать [здесь](https://turnirlar.uz/savollar/paket/7801). Больше информации о турнире — [в этом телеграм-канале](https://t.me/zakovat/21926) и [здесь](https://t.me/chgknews/1640).
 
@@ -514,11 +1038,18 @@ else wrapTabs();
 
 **IV чемпионат Узбекистана по «Заковату»** прошёл 15 ноября 2025 года в Ташкенте. <a id="zakovat_2025"></a>
 
-Победитель: **Jobir Ahmedov («Команда Джобира Ахмедова») (Ташкент)**
-
-*Состав команды Jobir Ahmedov («Команда Джобира Ахмедова») (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+Победитель: **Jobir Ahmedov («Команда Жобира Ахмедова») (Ташкент)**
+- Шахзод Джабборов
+- Рушана Раджабова
+- Хушнуд Худайбердиев
+- Жобир Ахмедов
+- Хайотилла Рахманов
+- Абдувохид Абдуллаев
+- Азамат Кобилов
 
 Второе место заняла команда Metaverse (Ташкент), третье — Magnum (Ташкент).
+
+Полные результаты можно найти [в этой гуглтаблице](https://docs.google.com/spreadsheets/d/1vPS9NR1q2u-t9Y3HMMoeL2C0fWNwkYDyJfZLH5b3AGU/edit?gid=689914267#gid=689914267), вопросы турнира можно почитать [здесь](https://turnirlar.uz/savollar/paket/7800). Больше информации о турнире — [в этом телеграм-канале](https://t.me/zakovat/18843) и [здесь](https://t.me/chgknews/1307).
 
 *[К оглавлению](#zakovat_contents)*
 
@@ -530,7 +1061,7 @@ else wrapTabs();
 
 *Состав команды Espero (Ташкент) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
-Второе место заняла команда Jobir Ahmedov («Команда Джобира Ахмедова») (Ташкент), третье — Idrok (Ташкент).
+Второе место заняла команда Jobir Ahmedov («Команда Жобира Ахмедова») (Ташкент), третье — Idrok (Ташкент).
 
 *[К оглавлению](#zakovat_contents)*
 
@@ -572,8 +1103,6 @@ else wrapTabs();
 <tr><th>Год</th><th>Турнир</th><th>Чего не хватает</th></tr>
 </thead>
 <tbody>
-<tr><td>2026</td><td>V чемпионат Узбекистана по «Заковат»</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
-<tr><td>2026</td><td>IV чемпионат Узбекистана по ЭК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2025</td><td>IV чемпионат Узбекистана по «Заковат»</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2025</td><td>III чемпионат Узбекистана по ЭК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2024</td><td>III чемпионат Узбекистана по «Заковат»</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>

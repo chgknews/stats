@@ -392,7 +392,7 @@ else wrapTabs();
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/10474">Марина Ермак</a></td>
+<td><a href="https://rating.chgk.info/player/10473">Вадим Ермак</a></td>
 <td>3</td>
 <td>2</td>
 <td>4</td>
@@ -418,7 +418,7 @@ else wrapTabs();
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/10473">Вадим Ермак</a></td>
+<td><a href="https://rating.chgk.info/player/10474">Марина Ермак</a></td>
 <td>3</td>
 <td>2</td>
 <td>3</td>
@@ -2715,7 +2715,7 @@ else wrapTabs();
 
 Победитель: **[Юрий Шатц](https://rating.chgk.info/player/35718)**
 
-Второе место занял [Алексей Данилов](https://rating.chgk.info/player/8808), третье — [Марина Ермак](https://rating.chgk.info/player/10474).
+Второе место занял [Алексей Данилов](https://rating.chgk.info/player/8808), третье — [Вадим Ермак](https://rating.chgk.info/player/10473).
 
 *[К оглавлению](#ssi_contents)*
 
