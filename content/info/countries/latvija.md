@@ -392,6 +392,19 @@ else wrapTabs();
 <td>0</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/66403">Виталий Бреев</a></td>
+<td>5</td>
+<td>2</td>
+<td>2</td>
+<td>9</td>
+<td>5</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/10473">Вадим Ермак</a></td>
 <td>3</td>
 <td>2</td>
@@ -403,19 +416,6 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/66403">Виталий Бреев</a></td>
-<td>5</td>
-<td>2</td>
-<td>1</td>
-<td>8</td>
-<td>5</td>
-<td>2</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/10474">Марина Ермак</a></td>
@@ -808,6 +808,19 @@ else wrapTabs();
 <td>0</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/18490">Дмитрий Литвинов</a></td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/8761">Алексей Дайнеко</a></td>
 <td>2</td>
 <td>1</td>
@@ -1012,19 +1025,6 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/18490">Дмитрий Литвинов</a></td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 </tr>
@@ -1819,6 +1819,19 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/102045">Артурс Анпилоговс</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
 <td>0</td>
 </tr>
 <tr>
@@ -2636,6 +2649,7 @@ else wrapTabs();
 
 <a id="game-ssi"></a><a id="ssi_contents" name="ssi_contents"></a>
 
+- [VIII чемпионат Латвии по ССИ (2026)](#ssi_2026)
 - [VII чемпионат Латвии по ССИ (2025)](#ssi_2025)
 - [VI чемпионат Латвии по ССИ (2019)](#ssi_2019)
 - [V чемпионат Латвии по ССИ (2018)](#ssi_2018)
@@ -2644,6 +2658,20 @@ else wrapTabs();
 - [II чемпионат Латвии по ССИ (2015)](#ssi_2015)
 - [I чемпионат Латвии по ССИ (2014)](#ssi_2014)
 
+
+**VIII чемпионат Латвии по спортивной «Своей игре»** пройдёт 6 декабря 2026 года в Риге. <a id="ssi_2026"></a>
+
+Победитель: **[Дмитрий Литвинов](https://rating.chgk.info/player/18490)**
+
+Второе место занял [Артурс Анпилоговс](https://rating.chgk.info/player/102045), третье — [Виталий Бреев](https://rating.chgk.info/player/66403).
+
+Полные результаты можно найти [в этой гуглтаблице](https://docs.google.com/spreadsheets/d/1oBtO96-F3VyvXtzBPbRyFtyJN6rYpyEBJ5mc4ts7UBE/edit?gid=792670260#gid=792670260). Фотографии с турнира можно посмотреть по [этой ссылке](https://t.me/intellect_riga/1653?comment=8022).
+
+Больше информации о турнире — [в анонсе](https://t.me/intellect_riga/1637) и [в этом телеграм-канале](https://t.me/intellect_riga/1653).
+
+*[К оглавлению](#ssi_contents)*
+
+---
 
 **VII чемпионат Латвии по спортивной «Своей игре»** прошёл 30 ноября 2025 года в Риге. <a id="ssi_2025"></a>
 
@@ -2734,7 +2762,6 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr><td>2016</td><td>III чемпионат Латвии по ССИ</td><td>неизвестны победитель и обладатели второго и третьего мест.</td></tr>
-<tr><td>2009</td><td><a href="https://rating.chgk.info/tournament/443">VI чемпионат Латвии по ЧГК</a></td><td>неизвестен состав обладателей второго места.</td></tr>
 <tr><td>2005</td><td><a href="https://rating.chgk.info/tournament/87">II чемпионат Латвии по ЧГК</a></td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2004</td><td><a href="https://rating.chgk.info/tournament/35">I чемпионат Латвии по ЧГК</a></td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 </tbody>
@@ -2752,11 +2779,12 @@ else wrapTabs();
 <tr><th>Турнир</th><th>Год</th><th>Источники</th></tr>
 </thead>
 <tbody>
-<tr><td>VI чемпионат Латвии по ССИ</td><td>2019</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?t=2641">Сообщение с форума рижскогоклуба</a> (даты чемпионата), <a href="https://www.facebook.com/boriss.cilevics/posts/pfbid02YzNtRvgdP4Y7c4QLgU39guUyrJh7Q322E3CVoQXziCLfeQjP3APt3jiveUBvsJ4kl">пост в Фейсбуке Бориса Цилевича</a> (призёры чемпионата и фотографии)</td></tr>
-<tr><td>V чемпионат Латвии по ССИ</td><td>2018</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?p=37569#p37569">Сообщение с форума рижскогоклуба</a> (тройка призёров)</td></tr>
-<tr><td>IV чемпионат Латвии по ССИ</td><td>2017</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?t=1891">Сообщение с форума рижскогоклуба</a> (даты чемпионата)</td></tr>
-<tr><td>III чемпионат Латвии по ССИ</td><td>2016</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?t=1505">Сообщение с форума рижскогоклуба</a> (даты чемпионата)</td></tr>
-<tr><td>I чемпионат Латвии по ССИ</td><td>2014</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?p=9299#p9299">Сообщение с форума рижскогоклуба</a> (призёры чемпионата)</td></tr>
+<tr><td>VI чемпионат Латвии по ССИ</td><td>2019</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?t=2641">Сообщение с форума рижского клуба</a> (даты чемпионата), <a href="https://www.facebook.com/boriss.cilevics/posts/pfbid02YzNtRvgdP4Y7c4QLgU39guUyrJh7Q322E3CVoQXziCLfeQjP3APt3jiveUBvsJ4kl">пост в Фейсбуке Бориса Цилевича</a> (призёры чемпионата и фотографии)</td></tr>
+<tr><td>V чемпионат Латвии по ССИ</td><td>2018</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?p=37569#p37569">Сообщение с форума рижского клуба</a> (тройка призёров)</td></tr>
+<tr><td>IV чемпионат Латвии по ССИ</td><td>2017</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?t=1891">Сообщение с форума рижского клуба</a> (даты чемпионата)</td></tr>
+<tr><td>III чемпионат Латвии по ССИ</td><td>2016</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?t=1505">Сообщение с форума рижского клуба</a> (даты чемпионата)</td></tr>
+<tr><td>I чемпионат Латвии по ССИ</td><td>2014</td><td><a href="https://www.znatoki.lv/forum/viewtopic.php?p=9299#p9299">Сообщение с форума рижского клуба</a> (призёры чемпионата)</td></tr>
+<tr><td>VI чемпионат Латвии по ЧГК</td><td>2009</td><td><a href="https://www.znatoki.lv/portal/statistics/statistics-chl/statistics-chl-2009/">сайт рижского клуба</a> (делёж 1–2 мест)</td></tr>
 </tbody>
 </table>
 

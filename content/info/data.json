@@ -65887,10 +65887,10 @@
       },
       "intro": "Чемпионаты Латвии проводятся с 2004 года.",
       "age": "adult",
-      "generated_at": "2026-12-06T00:19:04.915817",
+      "generated_at": "2026-12-06T21:50:05.716994",
       "team_count": 21,
-      "player_count": 145,
-      "tournament_count": 29
+      "player_count": 146,
+      "tournament_count": 30
     },
     "tournaments": [
       {
@@ -66219,6 +66219,21 @@
         "year": "2004",
         "countable": "yes",
         "ts_id": "35",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "514",
+        "number": "8",
+        "subnumber": "",
+        "game": "ssi",
+        "start_date": "2026-12-06",
+        "end_date": "2026-12-06",
+        "city": "Риге",
+        "year": "2026",
+        "countable": "yes",
+        "ts_id": "",
         "uz_id": "",
         "ua_id": "",
         "comment": ""
@@ -66636,6 +66651,20 @@
         "recap": "",
         "letopis": "http://letopis.chgk.info/200403Daugavpils.html",
         "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "514",
+        "results": "https://docs.google.com/spreadsheets/d/1oBtO96-F3VyvXtzBPbRyFtyJN6rYpyEBJ5mc4ts7UBE/edit?gid=792670260#gid=792670260",
+        "announce": "https://t.me/intellect_riga/1637",
+        "site": "",
+        "tg": "https://t.me/intellect_riga/1653",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://t.me/intellect_riga/1653?comment=8022",
         "questions": ""
       },
       {
@@ -71413,6 +71442,36 @@
     ],
     "individuals": [
       {
+        "id": "514",
+        "place": "0",
+        "player id": "1544",
+        "player name": "Дмитрий",
+        "player surname": "Литвинов",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "514",
+        "place": "1",
+        "player id": "2137",
+        "player name": "Артурс",
+        "player surname": "Анпилоговс",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
+        "id": "514",
+        "place": "2",
+        "player id": "1192",
+        "player name": "Виталий",
+        "player surname": "Бреев",
+        "old_name": "",
+        "old_surname": "",
+        "sex": "male"
+      },
+      {
         "id": "507",
         "place": "0",
         "player id": "1544",
@@ -71713,14 +71772,14 @@
           "id": 508,
           "year": 2018,
           "link": "https://www.znatoki.lv/forum/viewtopic.php?p=37569#p37569",
-          "link_name": "Сообщение с форума рижскогоклуба",
+          "link_name": "Сообщение с форума рижского клуба",
           "comment": "тройка призёров"
         },
         {
           "id": 510,
           "year": 2019,
           "link": "https://www.znatoki.lv/forum/viewtopic.php?t=2641",
-          "link_name": "Сообщение с форума рижскогоклуба",
+          "link_name": "Сообщение с форума рижского клуба",
           "comment": "даты чемпионата"
         },
         {
@@ -71734,22 +71793,29 @@
           "id": 511,
           "year": 2017,
           "link": "https://www.znatoki.lv/forum/viewtopic.php?t=1891",
-          "link_name": "Сообщение с форума рижскогоклуба",
+          "link_name": "Сообщение с форума рижского клуба",
           "comment": "даты чемпионата"
         },
         {
           "id": 512,
           "year": 2016,
           "link": "https://www.znatoki.lv/forum/viewtopic.php?t=1505",
-          "link_name": "Сообщение с форума рижскогоклуба",
+          "link_name": "Сообщение с форума рижского клуба",
           "comment": "даты чемпионата"
         },
         {
           "id": 513,
           "year": 2014,
           "link": "https://www.znatoki.lv/forum/viewtopic.php?p=9299#p9299",
-          "link_name": "Сообщение с форума рижскогоклуба",
+          "link_name": "Сообщение с форума рижского клуба",
           "comment": "призёры чемпионата"
+        },
+        {
+          "id": 501,
+          "year": 2009,
+          "link": "https://www.znatoki.lv/portal/statistics/statistics-chl/statistics-chl-2009/",
+          "link_name": "сайт рижского клуба",
+          "comment": "делёж 1–2 мест"
         }
       ]
     },
@@ -73395,6 +73461,16 @@
         "ts_id": "350375",
         "uz_id": "",
         "ua_id": ""
+      },
+      {
+        "id": "2137",
+        "name": "Артурс",
+        "surname": "Анпилоговс",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "102045",
+        "uz_id": "",
+        "ua_id": ""
       }
     ],
     "errors": {
@@ -73403,7 +73479,7 @@
         {
           "id": 501,
           "description": "неизвестен состав обладателей второго места.",
-          "critical": "yes"
+          "critical": "no"
         },
         {
           "id": 505,
