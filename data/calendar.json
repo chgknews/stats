@@ -1,74 +1,6 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "events": [
-    {
-      "date": "5 декабря",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-05",
-      "place": "Пермь",
-      "name": "[Чемпионат Перми и Пермского края](https://rating.chgk.info/tournament/14187)",
-      "place_html": "Пермь",
-      "name_html": "<a href=\"https://rating.chgk.info/tournament/14187\">Чемпионат Перми и Пермского края</a>",
-      "geography": [
-        "russia_belarus"
-      ],
-      "age": [],
-      "game": [
-        "kvrm"
-      ],
-      "champ": false
-    },
-    {
-      "date": "5–6 декабря",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-06",
-      "place": "Брест",
-      "name": "[Беловежская зима](https://t.me/chgknews/1594)",
-      "place_html": "Брест",
-      "name_html": "<a href=\"https://t.me/chgknews/1594\">Беловежская зима</a>",
-      "geography": [
-        "russia_belarus"
-      ],
-      "age": [],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
-    {
-      "date": "6 декабря",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "place": "[площадки](https://rating.chgk.info/tournaments/14230/requests)",
-      "name": "[Friendship Games](https://rating.chgk.info/tournaments/14230) (строгий синхрон)",
-      "place_html": "<a href=\"https://rating.chgk.info/tournaments/14230/requests\">площадки</a>",
-      "name_html": "<a href=\"https://rating.chgk.info/tournaments/14230\">Friendship Games</a> (строгий синхрон)",
-      "geography": [
-        "synch"
-      ],
-      "age": [],
-      "game": [
-        "kvrm"
-      ],
-      "champ": false
-    },
-    {
-      "date": "6 декабря",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "place": "Рига",
-      "name": "[Чемпионат Латвии по ССИ](https://t.me/intellect_riga/1637)",
-      "place_html": "Рига",
-      "name_html": "<a href=\"https://t.me/intellect_riga/1637\">Чемпионат Латвии по ССИ</a>",
-      "geography": [
-        "europe"
-      ],
-      "age": [],
-      "game": [
-        "ssi"
-      ],
-      "champ": true
-    },
     {
       "date": "12 декабря",
       "date_start": "2026-12-12",
@@ -102,6 +34,23 @@
       ],
       "game": [
         "ssi"
+      ],
+      "champ": false
+    },
+    {
+      "date": "13 декабря",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "place": "Баку",
+      "name": "[Чемпионат Азербайджана](https://www.facebook.com/Xazarigk/posts/pfbid051JNQ3GgjwLJnmXoNXutbn4bZv6MdRcueZL9GXsqxzEPivKw9GLbDEaaVztPtiNvl)",
+      "place_html": "Баку",
+      "name_html": "<a href=\"https://www.facebook.com/Xazarigk/posts/pfbid051JNQ3GgjwLJnmXoNXutbn4bZv6MdRcueZL9GXsqxzEPivKw9GLbDEaaVztPtiNvl\">Чемпионат Азербайджана</a>",
+      "geography": [
+        "caucasus"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
       ],
       "champ": false
     },
@@ -322,7 +271,7 @@
       "place_html": "Баку",
       "name_html": "<a href=\"https://rating.chgk.info/tournaments/14599\">Олимпийский кубок Азербайджана</a>",
       "geography": [
-        "russia_belarus"
+        "caucasus"
       ],
       "age": [],
       "game": [
