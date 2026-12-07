@@ -306,6 +306,118 @@
         "letopis": "",
         "photos": "",
         "questions": "https://turnirlar.uz/savollar/paket/7800"
+      },
+      {
+        "id": "474",
+        "results": "https://t.me/zakovat/14833",
+        "announce": "https://t.me/zakovat/14670",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://drive.google.com/drive/folders/1g1b59wpC5knY0qby3PS_aDzflgbm3iqZ?usp=sharing",
+        "questions": ""
+      },
+      {
+        "id": "470",
+        "results": "",
+        "announce": "https://t.me/zakovat/14670",
+        "site": "",
+        "tg": "https://t.me/zakovat/14822",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://drive.google.com/drive/folders/11vZqpYZd82vRlE7DcdzLf3-PcJrvFVu6?usp=sharing",
+        "questions": ""
+      },
+      {
+        "id": "465",
+        "results": "",
+        "announce": "https://t.me/zakovat/14670",
+        "site": "",
+        "tg": "https://t.me/zakovat/14826",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://drive.google.com/drive/folders/1GWDxgv-M0V9DF3D5xmd75MJUXRKTNiy3?usp=sharing",
+        "questions": ""
+      },
+      {
+        "id": "464",
+        "results": "https://t.me/zakovat/13215",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/13243",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://t.me/zakovat/13305",
+        "questions": "https://zakovatklubi.uz/open-question/questions/641"
+      },
+      {
+        "id": "473",
+        "results": "https://t.me/zakovat/13284",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/13285",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://t.me/zakovat/13305",
+        "questions": ""
+      },
+      {
+        "id": "469",
+        "results": "https://t.me/zakovat/13272",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://t.me/zakovat/13305",
+        "questions": ""
+      },
+      {
+        "id": "468",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/8135",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "https://t.me/zakovat/8257",
+        "questions": ""
+      },
+      {
+        "id": "463",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "https://t.me/zakovat/8187",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
       }
     ],
     "podium": [
@@ -1278,7 +1390,7 @@
         "non_russian_name": "",
         "city": "Ташкент",
         "ts_id": "",
-        "uz_id": "",
+        "uz_id": "4719",
         "ua_id": ""
       },
       {
@@ -1287,7 +1399,7 @@
         "non_russian_name": "Jobir Ahmedov",
         "city": "Ташкент",
         "ts_id": "",
-        "uz_id": "",
+        "uz_id": "3",
         "ua_id": ""
       },
       {
@@ -1305,7 +1417,7 @@
         "non_russian_name": "",
         "city": "Ташкент",
         "ts_id": "",
-        "uz_id": "",
+        "uz_id": "2411",
         "ua_id": ""
       },
       {
@@ -1314,7 +1426,7 @@
         "non_russian_name": "",
         "city": "Ташкент",
         "ts_id": "",
-        "uz_id": "",
+        "uz_id": "21501",
         "ua_id": ""
       },
       {
@@ -1757,9 +1869,9 @@
       },
       "intro": "Статистика по чемпионатам страны на азербайджанском языке ещё собирается. Если у вас есть информация о ней, напишите, пожалуйста, по адресу <chgknews.info@gmail.com>.",
       "age": "adult",
-      "generated_at": "2026-12-01T18:22:14.852163",
+      "generated_at": "2026-12-08T00:20:34.514492",
       "team_count": 11,
-      "player_count": 54,
+      "player_count": 58,
       "tournament_count": 8
     },
     "tournaments": [
@@ -1910,7 +2022,7 @@
         "lj": "",
         "recap": "https://t.me/chgknews/943",
         "letopis": "",
-        "photos": "",
+        "photos": "https://www.facebook.com/groups/NHN.AC/posts/2855842777917172",
         "questions": "https://3sual.az/packages/1727"
       },
       {
@@ -1952,7 +2064,7 @@
         "lj": "",
         "recap": "",
         "letopis": "http://letopis.chgk.info/201403Baku.html",
-        "photos": "",
+        "photos": "https://www.facebook.com/media/set/?vanity=Xazarigk&set=a.727279683979433",
         "questions": "https://3sual.az/packages/27"
       },
       {
@@ -2123,7 +2235,7 @@
         "team name": "Land of Fire",
         "old name": "",
         "team city": "Баку",
-        "roster_complete": "no"
+        "roster_complete": "yes"
       },
       {
         "id": "482",
@@ -2541,6 +2653,156 @@
         "old_surname": ""
       },
       {
+        "id": "482",
+        "place": "0",
+        "team id": "342",
+        "player id": "58",
+        "player name": "Джавид",
+        "player surname": "Бадалбейли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "0",
+        "team id": "342",
+        "player id": "1973",
+        "player name": "Русиф",
+        "player surname": "Гусейнов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "0",
+        "team id": "342",
+        "player id": "10",
+        "player name": "Мурад",
+        "player surname": "Мурадов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "0",
+        "team id": "342",
+        "player id": "1954",
+        "player name": "Ашраф",
+        "player surname": "Пашабейли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "1969",
+        "player name": "Сабухи",
+        "player surname": "Гёюшев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "1970",
+        "player name": "Бабек",
+        "player surname": "Гасымзаде",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "1979",
+        "player name": "Сеймур",
+        "player surname": "Теймуров",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "2138",
+        "player name": "Орхан",
+        "player surname": "Аббасов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "2139",
+        "player name": "Хикмет",
+        "player surname": "Алиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "2140",
+        "player name": "Асим",
+        "player surname": "Ибрагимли",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "1",
+        "team id": "344",
+        "player id": "2141",
+        "player name": "Вюгар",
+        "player surname": "Мамедов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "2",
+        "team id": "337",
+        "player id": "1958",
+        "player name": "Ульви",
+        "player surname": "Мехралиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "2",
+        "team id": "337",
+        "player id": "1977",
+        "player name": "Эльшан",
+        "player surname": "Кулиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "2",
+        "team id": "337",
+        "player id": "1971",
+        "player name": "Азер",
+        "player surname": "Абасалиев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "482",
+        "place": "2",
+        "team id": "337",
+        "player id": "1975",
+        "player name": "Эльвин",
+        "player surname": "Ибрагимов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
         "id": "480",
         "place": "0",
         "team id": "342",
@@ -2927,6 +3189,20 @@
           "link": "https://www.financetime.az/news/news-view.php?id=7567",
           "link_name": "Новость на сайте FInance.Az",
           "comment": "Тройка призёров"
+        },
+        {
+          "id": 482,
+          "year": 2014,
+          "link": "https://www.facebook.com/photo/?fbid=727286333978768&set=a.727279683979433",
+          "link_name": "фото из официального альбома",
+          "comment": "состав победителей"
+        },
+        {
+          "id": 482,
+          "year": 2014,
+          "link": "https://www.facebook.com/photo/?fbid=727285500645518&set=a.727279683979433",
+          "link_name": "фото из официального альбома",
+          "comment": "состав бронзовых призёров"
         }
       ]
     },
@@ -3477,9 +3753,9 @@
         "id": "1970",
         "name": "Бабек",
         "surname": "Гасымзаде",
-        "non_russian_name": "",
-        "non_russian_surname": "",
-        "ts_id": "83692",
+        "non_russian_name": "Babək",
+        "non_russian_surname": "Qasımzadə",
+        "ts_id": "48631",
         "uz_id": "",
         "ua_id": ""
       },
@@ -3570,6 +3846,46 @@
         "non_russian_name": "",
         "non_russian_surname": "",
         "ts_id": "31396",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2138",
+        "name": "Орхан",
+        "surname": "Аббасов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "30",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2139",
+        "name": "Хикмет",
+        "surname": "Алиев",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "83710",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2140",
+        "name": "Асим",
+        "surname": "Ибрагимли",
+        "non_russian_name": "Asim",
+        "non_russian_surname": "Ibrahimli",
+        "ts_id": "48584",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2141",
+        "name": "Вюгар",
+        "surname": "Мамедов",
+        "non_russian_name": "Vüqar",
+        "non_russian_surname": "Məmmədov",
+        "ts_id": "48634",
         "uz_id": "",
         "ua_id": ""
       }
@@ -73488,7 +73804,7 @@
         },
         {
           "id": 506,
-          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "description": "неизвестны составы обладателей второго и третьего мест.",
           "critical": "yes"
         },
         {
