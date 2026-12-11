@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "events": [
     {
       "date": "12 декабря",
@@ -223,6 +223,25 @@
         "synch"
       ],
       "age": [],
+      "game": [
+        "kvrm"
+      ],
+      "champ": false
+    },
+    {
+      "date": "30–31 января 2027 года",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-31",
+      "place": "Москва",
+      "name": "[Вышкафест](https://t.me/vyshkafest/269)",
+      "place_html": "Москва",
+      "name_html": "<a href=\"https://t.me/vyshkafest/269\">Вышкафест</a>",
+      "geography": [
+        "russia_belarus"
+      ],
+      "age": [
+        "student"
+      ],
       "game": [
         "kvrm"
       ],
