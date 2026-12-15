@@ -1,59 +1,6 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-15",
   "events": [
-    {
-      "date": "12 декабря",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "place": "Тель-Авив",
-      "name": "[Кубок Тель-Авива](https://www.facebook.com/groups/309438939151833/?multi_permalinks=29176906555311687&hoisted_section_header_type=recently_seen&__cft__[0]=AZj2dih_4jkzNroyvBxp0JJr-9F7QDvghw18issLCDucvCWRoe7WPWLPuH4LL0nxbTh4JgRg9S2iFvwcQzI3gum62BGCmPo_ImOY9EKJsPibkJhlh9VBC7lzzRDg7MxK8JnT7PSu05Fh52hxHFBSC_40kQN9Ly1XJcNWN3aPr88ou6OuotnYTYw8OIJ5GkuYgEeM&__tn__=%2CO%2CP-R)",
-      "place_html": "Тель-Авив",
-      "name_html": "<a href=\"https://www.facebook.com/groups/309438939151833/?multi_permalinks=29176906555311687&amp;hoisted_section_header_type=recently_seen&amp;__cft__[0]=AZj2dih_4jkzNroyvBxp0JJr-9F7QDvghw18issLCDucvCWRoe7WPWLPuH4LL0nxbTh4JgRg9S2iFvwcQzI3gum62BGCmPo_ImOY9EKJsPibkJhlh9VBC7lzzRDg7MxK8JnT7PSu05Fh52hxHFBSC_40kQN9Ly1XJcNWN3aPr88ou6OuotnYTYw8OIJ5GkuYgEeM&amp;__tn__=%2CO%2CP-R\">Кубок Тель-Авива</a>",
-      "geography": [
-        "near_east"
-      ],
-      "age": [],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
-    {
-      "date": "12–13 декабря",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-13",
-      "place": "Минск",
-      "name": "[ТрЭК](https://t.me/tr_ek18/117) (школьные чемпионаты Беларуси по ЭК и «Тройке»)",
-      "place_html": "Минск",
-      "name_html": "<a href=\"https://t.me/tr_ek18/117\">ТрЭК</a> (школьные чемпионаты Беларуси по ЭК и «Тройке»)",
-      "geography": [
-        "russia_belarus"
-      ],
-      "age": [
-        "school"
-      ],
-      "game": [
-        "ssi"
-      ],
-      "champ": false
-    },
-    {
-      "date": "13 декабря",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "place": "Баку",
-      "name": "[Чемпионат Азербайджана](https://www.facebook.com/Xazarigk/posts/pfbid051JNQ3GgjwLJnmXoNXutbn4bZv6MdRcueZL9GXsqxzEPivKw9GLbDEaaVztPtiNvl) (на азербайджанском)",
-      "place_html": "Баку",
-      "name_html": "<a href=\"https://www.facebook.com/Xazarigk/posts/pfbid051JNQ3GgjwLJnmXoNXutbn4bZv6MdRcueZL9GXsqxzEPivKw9GLbDEaaVztPtiNvl\">Чемпионат Азербайджана</a> (на азербайджанском)",
-      "geography": [
-        "caucasus"
-      ],
-      "age": [],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
     {
       "date": "20 декабря",
       "date_start": "2026-12-20",
@@ -783,9 +730,9 @@
       "date_start": "2027-07-03",
       "date_end": "2027-07-04",
       "place": "Будва",
-      "name": "[Кубок Адриатики](https://t.me/adriatic_opencup/887)",
+      "name": "[Кубок Адриатики](https://t.me/chgknews/1655)",
       "place_html": "Будва",
-      "name_html": "<a href=\"https://t.me/adriatic_opencup/887\">Кубок Адриатики</a>",
+      "name_html": "<a href=\"https://t.me/chgknews/1655\">Кубок Адриатики</a>",
       "geography": [
         "europe"
       ],
