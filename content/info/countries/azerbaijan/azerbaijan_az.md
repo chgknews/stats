@@ -130,9 +130,17 @@ else wrapTabs();
 <td><a href="https://rating.chgk.info/teams/6515">Vendetta</a></td>
 <td>Баку</td>
 <td>2</td>
-<td>3</td>
+<td>4</td>
 <td>1</td>
-<td>6</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/100369">JM</a></td>
+<td>Баку</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/299">Команда Гусейнова</a></td>
@@ -159,14 +167,6 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/teams/100369">Jägermeister</a></td>
-<td>Баку</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
 <td><a href="https://rating.chgk.info/teams/28531">Land of Fire</a></td>
 <td>Баку</td>
 <td>0</td>
@@ -184,6 +184,14 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/45190">Berserk</a></td>
+<td>Баку</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>New folder (1)</td>
 <td>Баку</td>
 <td>0</td>
 <td>0</td>
@@ -222,9 +230,16 @@ else wrapTabs();
 <tr>
 <td><a href="https://rating.chgk.info/player/89873">Ашраф Пашабейли</a></td>
 <td>3</td>
+<td>1</td>
 <td>0</td>
-<td>0</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/48671">Тогрул Гурбанов</a></td>
 <td>3</td>
+<td>1</td>
+<td>0</td>
+<td>4</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/2054">Джавид Бадалбейли</a></td>
@@ -241,21 +256,21 @@ else wrapTabs();
 <td>3</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/48671">Тогрул Гурбанов</a></td>
-<td>3</td>
-<td>0</td>
-<td>0</td>
-<td>3</td>
-</tr>
-<tr>
 <td><a href="https://rating.chgk.info/player/20760">Ульви Мехралиев</a></td>
 <td>2</td>
+<td>2</td>
 <td>1</td>
-<td>1</td>
-<td>4</td>
+<td>5</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/27998">Джамиль Салманов</a></td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/83509">Эльшан Гулиев</a></td>
 <td>2</td>
 <td>1</td>
 <td>0</td>
@@ -276,18 +291,11 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/83509">Эльшан Гулиев</a></td>
-<td>2</td>
-<td>0</td>
-<td>0</td>
-<td>2</td>
-</tr>
-<tr>
 <td><a href="https://rating.chgk.info/player/16">Азер Абасалиев</a></td>
 <td>1</td>
+<td>2</td>
 <td>1</td>
-<td>1</td>
-<td>3</td>
+<td>4</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/475">Джамиля Азизова</a></td>
@@ -298,6 +306,13 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/323">Заур Агаев</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/39926">Малик Рамазанзаде</a></td>
 <td>1</td>
 <td>1</td>
 <td>0</td>
@@ -332,6 +347,27 @@ else wrapTabs();
 <td>2</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/9265">Орхан Джафаров</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/30830">Эльмидар Сулейманов</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/86689">Алибала Дуньямалиев</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/33672">Илькин Халилов</a></td>
 <td>1</td>
 <td>0</td>
@@ -346,14 +382,14 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/39926">Малик Рамазанзаде</a></td>
+<td><a href="https://rating.chgk.info/player/58646">Миргейдар Гамзаев</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/9265">Орхан Джафаров</a></td>
+<td><a href="https://rating.chgk.info/player/310711">Нурлан Абдурахманов</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -361,6 +397,13 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/23537">Роман Оркодашвили</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/310713">Садиг Юсифи</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -381,7 +424,7 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/30830">Эльмидар Сулейманов</a></td>
+<td><a href="https://rating.chgk.info/player/47536">Эльнур Гасымзаде</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -389,6 +432,13 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/12731">Эмиль Исмаилов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/134658">Эмиль Юсублу</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -570,6 +620,20 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/302585">Гасан Аббаслы</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/19703">Джавид Мамедов</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/32886">Джахангир Фараджуллаев</a></td>
 <td>0</td>
 <td>0</td>
@@ -584,6 +648,20 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
+<td><a href="https://rating.chgk.info/player/66638">Мурад Ахундов</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/101568">Нариман Велиев</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
 <td><a href="https://rating.chgk.info/player/8604">Ниджат Гусейнов</a></td>
 <td>0</td>
 <td>0</td>
@@ -592,6 +670,13 @@ else wrapTabs();
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/305488">Рахиб Исмаилов</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/36925">Фуад Эминов</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -633,6 +718,7 @@ else wrapTabs();
 
 <a id="game-chgk"></a><a id="contents" name="contents"></a>
 
+- [IX чемпионат Азербайджан по спортивному ЧГК (2026)](#chgk_2026)
 - [VIII чемпионат Азербайджан по спортивному ЧГК (2025)](#chgk_2025)
 - [VII чемпионат Азербайджан по спортивному ЧГК (2024)](#chgk_2024)
 - [VI чемпионат Азербайджан по спортивному ЧГК (2017)](#chgk_2017)
@@ -642,6 +728,24 @@ else wrapTabs();
 - [II чемпионат Азербайджан по спортивному ЧГК (2010)](#chgk_2010)
 - [I чемпионат Азербайджан по спортивному ЧГК (2008)](#chgk_2008)
 
+
+**IX чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 13 декабря 2026 года в Баку. <a id="chgk_2026"></a>
+
+Победитель: **[JM (Баку)](https://rating.chgk.info/teams/100369)**
+- Эльнур Гасымзаде
+- Садиг Юсифи
+- Алибала Дуньямалиев
+- Эмиль Юсублу
+- Миргейдар Гамзаев
+- Нурлан Абдурахманов
+
+Второе место заняла команда [Vendetta](https://rating.chgk.info/teams/6515) (Баку), третье — New folder (1) (Баку).
+
+Полные результаты можно найти [в этой гуглтаблице](https://docs.google.com/spreadsheets/d/1Ab9B4lCU8jjvRN7rhcDvNg4zhwqw9DyRrNiMiikxxLM/edit?gid=2045113030#gid=2045113030).
+
+*[К оглавлению](#contents)*
+
+---
 
 **VIII чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 14 декабря 2025 года в Баку. <a id="chgk_2025"></a>
 
@@ -654,9 +758,9 @@ else wrapTabs();
 - Аббас Ахундов
 - Азер Абасалиев
 
-Второе место заняла команда [Jägermeister](https://rating.chgk.info/teams/100369) (Баку), третье — [Berserk](https://rating.chgk.info/teams/45190) (Баку).
+Второе место заняла команда [JM](https://rating.chgk.info/teams/100369) (Баку), третье — [Berserk](https://rating.chgk.info/teams/45190) (Баку).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/12783). Больше информации о турнире — [в Facebook](https://www.facebook.com/groups/NHN.AC) и [здесь](https://t.me/chgknews/1332).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/12783), вопросы турнира можно почитать [здесь](https://3sual.az/packages/2917). Больше информации о турнире — [в Facebook](https://www.facebook.com/groups/NHN.AC) и [здесь](https://t.me/chgknews/1332).
 
 *[К оглавлению](#contents)*
 
@@ -731,7 +835,7 @@ else wrapTabs();
 
 ---
 
-**III чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 21 декабря 2012 года в Баку. <a id="chgk_2012"></a>
+**III чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 22 декабря 2012 года в Баку. <a id="chgk_2012"></a>
 
 Победитель: **[«Дипломат» (Баку)](https://rating.chgk.info/teams/8379)**
 - Илькин Халилов
@@ -761,7 +865,7 @@ else wrapTabs();
 
 Второе место заняла команда [«Слон в удаве»](https://rating.chgk.info/teams/6075) (Баку), третье — [«Огуз»](https://rating.chgk.info/teams/487) (Баку).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/659), вопросы турнира можно почитать [здесь](https://3sual.az/packages/21).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/659).
 
 *[К оглавлению](#contents)*
 
@@ -769,7 +873,9 @@ else wrapTabs();
 
 **I чемпионат Азербайджан по спортивному «Что? Где? Когда?»** прошёл 25 октября 2008 года в Баку. 
 
-Результаты пока не учтены в статистике. <a id="chgk_2008"></a> Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200810Baku.html).
+Результаты пока не учтены в статистике. <a id="chgk_2008"></a>
+
+Вопросы турнира можно почитать [здесь](https://3sual.az/packages/596). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200810Baku.html).
 
 *[К оглавлению](#contents)*
 
