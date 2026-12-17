@@ -49,13 +49,21 @@ class TournamentProcessor:
         try:
             date_start = info["dateStart"]
             date_end = info["dateEnd"]
-            city_id = info["idtown"]
-            city_name = inflect_town(get_city_tournament(city_id))
             tournament_date = get_tournament_date(date_start, date_end)
             year = transform_date(date_end).year
         except KeyError as exc:
             print(f"Missing data in tournament {tournament_id}: {exc}")
             return None, None
+
+        city_id = info.get("idtown")
+        if city_id:
+            city_name = inflect_town(get_city_tournament(city_id))
+        else:
+            print(
+                f"Tournament {tournament_id} has no idtown; "
+                "city left empty."
+            )
+            city_name = ""
 
         results = TournamentAPI.get_tournament_results(tournament_id)
         country_contributors = [
