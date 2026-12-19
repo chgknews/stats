@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-19",
   "events": [
     {
       "date": "20 декабря",
@@ -282,6 +282,23 @@
       "champ": false
     },
     {
+      "date": "13 февраля 2027 года",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-13",
+      "place": "онлайн",
+      "name": "[Зимний Major ЛУК](https://t.me/LigaUK/1011) (дата может измениться)",
+      "place_html": "онлайн",
+      "name_html": "<a href=\"https://t.me/LigaUK/1011\">Зимний Major ЛУК</a> (дата может измениться)",
+      "geography": [
+        "ukraine"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
+    },
+    {
       "date": "19–21 февраля 2027 года",
       "date_start": "2027-02-19",
       "date_end": "2027-02-21",
@@ -355,6 +372,23 @@
         "kvrm"
       ],
       "champ": false
+    },
+    {
+      "date": "27 февраля 2027 года",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "place": "Ташкент",
+      "name": "[Чемпионат Узбекистана по ССИ](https://t.me/iivtiivt/447)",
+      "place_html": "Ташкент",
+      "name_html": "<a href=\"https://t.me/iivtiivt/447\">Чемпионат Узбекистана по ССИ</a>",
+      "geography": [
+        "asia"
+      ],
+      "age": [],
+      "game": [
+        "ssi"
+      ],
+      "champ": true
     },
     {
       "date": "27–28 февраля 2027 года",
