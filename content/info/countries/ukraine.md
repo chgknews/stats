@@ -6,7 +6,7 @@ bookToC: false
 
 # Украина
 
-Чемпионаты Украины проводятся с 1996 года. Статистика ещё в процессе сбора.
+Чемпионаты Украины проводятся с 1995 года. Статистика ещё в процессе сбора.
 
 <style>
 .country-tab-bar{display:flex;flex-wrap:wrap;gap:.25rem .15rem;margin:1.25rem 0 1rem;border-bottom:1px solid color-mix(in srgb,currentColor 35%,transparent)}
@@ -107,7 +107,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 else wrapTabs();
 })();
 </script>
-<nav class="country-tab-bar" role="tablist"><button type="button" role="tab" class="is-active" data-tab="teams" aria-selected="true">Команды</button><button type="button" role="tab" data-tab="players" aria-selected="false">Игроки</button><button type="button" role="tab" data-tab="game-chgk" aria-selected="false">Турниры по ЧГК</button><button type="button" role="tab" data-tab="game-brain" aria-selected="false">Турниры по БР</button><button type="button" role="tab" data-tab="game-ssi" aria-selected="false">Турниры по ССИ</button><button type="button" role="tab" data-tab="missing-data" aria-selected="false">Проблемы</button><button type="button" role="tab" data-tab="sources" aria-selected="false">Источники и благодарности</button></nav>
+<nav class="country-tab-bar" role="tablist"><button type="button" role="tab" class="is-active" data-tab="teams" aria-selected="true">Команды</button><button type="button" role="tab" data-tab="players" aria-selected="false">Игроки</button><button type="button" role="tab" data-tab="game-chgk" aria-selected="false">Турниры по ЧГК</button><button type="button" role="tab" data-tab="game-brain" aria-selected="false">Турниры по БР</button><button type="button" role="tab" data-tab="game-ek" aria-selected="false">Турниры по ЭК</button><button type="button" role="tab" data-tab="game-ssi" aria-selected="false">Турниры по ССИ</button><button type="button" role="tab" data-tab="missing-data" aria-selected="false">Проблемы</button><button type="button" role="tab" data-tab="sources" aria-selected="false">Источники и благодарности</button></nav>
 <div class="country-tab-hide-until-ready"></div>
 <div class="country-tab-start" data-tab="teams"></div>
 
@@ -115,75 +115,107 @@ else wrapTabs();
 
 <table>
 <thead>
-<tr><th rowspan="2">Команда</th><th rowspan="2">Город</th><th colspan="4" style="text-align:center">Все медали</th><th colspan="3" style="text-align:center">ЧГК</th><th colspan="3" style="text-align:center">БР</th></tr>
-<tr><th>I</th><th>II</th><th>III</th><th>∑</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th></tr>
+<tr><th rowspan="2">Команда</th><th rowspan="2">Город</th><th colspan="4" style="text-align:center">Все медали</th><th colspan="3" style="text-align:center">ЧГК</th><th colspan="3" style="text-align:center">БР</th><th colspan="3" style="text-align:center">ЭК</th></tr>
+<tr><th>I</th><th>II</th><th>III</th><th>∑</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th></tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://rating.chgk.info/teams/540">Стирол</a></td>
-<td>Горловка</td>
+<td><a href="https://rating.chgk.info/teams/210">Команда Данько (От Винта — Братья по фазе)</a></td>
+<td>Харьков</td>
+<td>9</td>
 <td>3</td>
+<td>3</td>
+<td>15</td>
 <td>2</td>
 <td>1</td>
-<td>6</td>
+<td>1</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/540">Стирол</a></td>
+<td>Горловка</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>11</td>
 <td>3</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/200">Судоходство (ОНУ им. Мечникова / ОГУ)</a></td>
+<td>Одесса</td>
+<td>2</td>
+<td>3</td>
+<td>2</td>
+<td>7</td>
+<td>1</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/316">Мінус один («Минус один»)</a></td>
 <td>Киев</td>
+<td>5</td>
+<td>1</td>
+<td>0</td>
+<td>6</td>
 <td>4</td>
 <td>1</td>
 <td>0</td>
-<td>5</td>
-<td>4</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/teams/210">От Винта - Братья по фазе</a></td>
-<td>Харьков</td>
-<td>3</td>
-<td>2</td>
-<td>0</td>
-<td>5</td>
-<td>2</td>
 <td>1</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/teams/200">ОНУ им. Мечникова (ОГУ)</a></td>
-<td>Одесса</td>
-<td>2</td>
-<td>1</td>
-<td>2</td>
-<td>5</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/28673">Команда Мороховского</a></td>
 <td>Одесса</td>
-<td>1</td>
+<td>2</td>
 <td>3</td>
 <td>1</td>
+<td>6</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/26956">Приматы (StarSoft — Приматы)</a></td>
+<td>Днепр</td>
+<td>0</td>
+<td>3</td>
+<td>2</td>
 <td>5</td>
+<td>0</td>
+<td>2</td>
 <td>1</td>
-<td>3</td>
+<td>0</td>
+<td>1</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -202,20 +234,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/teams/26956">Приматы</a></td>
-<td>Днепр</td>
-<td>0</td>
-<td>2</td>
-<td>2</td>
-<td>4</td>
-<td>0</td>
-<td>2</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/27448">Keisecker</a></td>
@@ -226,6 +247,9 @@ else wrapTabs();
 <td>3</td>
 <td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -244,6 +268,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/29247">Порт Южный</a></td>
@@ -255,6 +282,94 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/29640">Сливки</a></td>
+<td>Харьков</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/1955">Феникс</a></td>
+<td>Одесса</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/2205">ХИИТ — 2000</a></td>
+<td>Харьков</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/26955">Сливки — Форс-Мажор</a></td>
+<td>Харьков</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/383">Клинков — Золотая амфора (Тёмная лошадка — Золотая амфора)</a></td>
+<td>Киев</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -272,6 +387,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/192">Гамбринус</a></td>
@@ -283,6 +401,60 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Мегабобры</td>
+<td>Киев</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/761">Объектив</a></td>
+<td>Харьков</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/29830">Футбол</a></td>
+<td>Киев</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -300,6 +472,9 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/26969">Проект Геркулес</a></td>
@@ -314,6 +489,9 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/54613">Зненацька</a></td>
@@ -324,6 +502,9 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -342,6 +523,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/teams/255">Барвикс</a></td>
@@ -356,24 +540,81 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/teams/29640">Сливки</a></td>
-<td>Харьков</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/teams/26955">Сливки - Форс-Мажор</a></td>
-<td>Харьков</td>
+<td>БСЭ</td>
+<td>Днепропетровск</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Коминферн</td>
+<td>Кременчуг</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Одесса</td>
+<td>Одесса</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/4777">Южный Парк</a></td>
+<td>Одесса</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/26958">Бандерлоги</a></td>
+<td>Запорожье</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -381,6 +622,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -398,14 +642,105 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/teams/2205">ХИИТ - 2000</a></td>
+<td>302-бис</td>
+<td>Днепропетровск</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/1075">P.S.</a></td>
+<td>Днепропетровск</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/4199">А-Капелла</a></td>
+<td>Николаев</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Имени Тео Уолкотта</td>
+<td>Киев</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/1470">От Винта — Zodiak</a></td>
 <td>Харьков</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/teams/483">От Винта — Композит</a></td>
+<td>Харьков</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -426,6 +761,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 </tbody>
 </table>
@@ -437,10 +775,124 @@ else wrapTabs();
 
 <table>
 <thead>
-<tr><th rowspan="2">Игрок</th><th colspan="4" style="text-align:center">Все медали</th><th colspan="3" style="text-align:center">ЧГК</th><th colspan="3" style="text-align:center">ССИ</th></tr>
-<tr><th>I</th><th>II</th><th>III</th><th>∑</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th></tr>
+<tr><th rowspan="2">Игрок</th><th colspan="4" style="text-align:center">Все медали</th><th colspan="3" style="text-align:center">ЧГК</th><th colspan="3" style="text-align:center">БР</th><th colspan="3" style="text-align:center">ЭК</th><th colspan="3" style="text-align:center">ССИ</th></tr>
+<tr><th>I</th><th>II</th><th>III</th><th>∑</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th><th>I</th><th>II</th><th>III</th></tr>
 </thead>
 <tbody>
+<tr>
+<td><a href="https://rating.chgk.info/player/5195">Анатолий Вассерман</a></td>
+<td>8</td>
+<td>5</td>
+<td>0</td>
+<td>13</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>5</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8852">Вадим Данько</a></td>
+<td>7</td>
+<td>2</td>
+<td>3</td>
+<td>12</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/10136">Максим Евланов</a></td>
+<td>6</td>
+<td>2</td>
+<td>4</td>
+<td>12</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/26016">Владислав Пристинский</a></td>
+<td>8</td>
+<td>2</td>
+<td>1</td>
+<td>11</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/2763">Дмитрий Башук</a></td>
+<td>6</td>
+<td>2</td>
+<td>3</td>
+<td>11</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/22566">Ольга Неумывакина</a></td>
+<td>6</td>
+<td>2</td>
+<td>2</td>
+<td>10</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/19990">Антон Мартыненко</a></td>
 <td>5</td>
@@ -450,21 +902,128 @@ else wrapTabs();
 <td>1</td>
 <td>2</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>4</td>
 <td>2</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/5195">Анатолий Вассерман</a></td>
-<td>5</td>
+<td><a href="https://rating.chgk.info/player/18490">Дмитрий Литвинов</a></td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>8</td>
+<td>0</td>
+<td>2</td>
 <td>1</td>
 <td>0</td>
-<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
 <td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/24852">Владимир Печерога</a></td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/18053">Борис Левин</a></td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>7</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/21176">Денис Михалёв</a></td>
+<td>2</td>
+<td>1</td>
+<td>4</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/30260">Евгений Спектор</a></td>
+<td>4</td>
+<td>2</td>
+<td>0</td>
+<td>6</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/7420">Эдуард Голуб</a></td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>6</td>
 <td>1</td>
 <td>0</td>
 <td>3</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
 <td>0</td>
 </tr>
 <tr>
@@ -475,6 +1034,12 @@ else wrapTabs();
 <td>5</td>
 <td>4</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -492,15 +1057,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/30260">Евгений Спектор</a></td>
-<td>4</td>
-<td>1</td>
 <td>0</td>
-<td>5</td>
-<td>4</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -515,48 +1073,205 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>1</td>
 <td>0</td>
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/18490">Дмитрий Литвинов</a></td>
+<td><a href="https://rating.chgk.info/player/10319">Александр Елисаветский</a></td>
 <td>1</td>
 <td>3</td>
 <td>1</td>
 <td>5</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>2</td>
+<td>0</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/7420">Эдуард Голуб</a></td>
-<td>1</td>
+<td><a href="https://rating.chgk.info/player/25691">Денис Попов</a></td>
 <td>1</td>
 <td>2</td>
-<td>4</td>
-<td>1</td>
-<td>0</td>
 <td>2</td>
+<td>5</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/16799">Александр Кудрявцев</a></td>
 <td>1</td>
 <td>0</td>
-<td>3</td>
 <td>4</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/36398">Евгений Шляхов</a></td>
+<td>0</td>
+<td>2</td>
+<td>3</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
-<td>3</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/18809">Татьяна Луговская</a></td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/9834">Ольга Дубинская</a></td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/20065">Виталий Маруда</a></td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/23436">Лариса Ольховская</a></td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/15096">Константин Колесник</a></td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/33197">Алексей Филановский</a></td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>4</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/35077">Александр Чижов</a></td>
@@ -567,6 +1282,12 @@ else wrapTabs();
 <td>0</td>
 <td>3</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -581,21 +1302,52 @@ else wrapTabs();
 <td>2</td>
 <td>1</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>1</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/36398">Евгений Шляхов</a></td>
+<td><a href="https://rating.chgk.info/player/14347">Александр Клейн</a></td>
 <td>0</td>
 <td>2</td>
 <td>2</td>
 <td>4</td>
 <td>0</td>
 <td>0</td>
+<td>1</td>
 <td>0</td>
 <td>0</td>
-<td>2</td>
-<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/23944">Алексей Паевский</a></td>
+<td>0</td>
+<td>1</td>
+<td>3</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/19992">Андрей Мартыненко</a></td>
@@ -606,6 +1358,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>1</td>
 <td>2</td>
@@ -622,15 +1380,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/26016">Владислав Пристинский</a></td>
-<td>2</td>
-<td>1</td>
 <td>0</td>
-<td>3</td>
-<td>2</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -648,6 +1399,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/21137">Кирилл Михайлов</a></td>
@@ -657,6 +1414,12 @@ else wrapTabs();
 <td>3</td>
 <td>2</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -674,44 +1437,68 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/9834">Ольга Дубинская</a></td>
-<td>2</td>
-<td>1</td>
 <td>0</td>
-<td>3</td>
-<td>2</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/18809">Татьяна Луговская</a></td>
+<td><a href="https://rating.chgk.info/player/33389">Александр Фомин</a></td>
 <td>2</td>
-<td>1</td>
 <td>0</td>
-<td>3</td>
-<td>2</td>
 <td>1</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/24852">Владимир Печерога</a></td>
+<td><a href="https://rating.chgk.info/player/16161">Елена Кочемировская</a></td>
 <td>2</td>
-<td>1</td>
 <td>0</td>
+<td>1</td>
 <td>3</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
-<td>2</td>
 <td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/11936">Сергей Зубков</a></td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 </tr>
 <tr>
@@ -722,6 +1509,12 @@ else wrapTabs();
 <td>3</td>
 <td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -739,6 +1532,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/30678">Дмитрий Стрильчук</a></td>
@@ -748,6 +1547,12 @@ else wrapTabs();
 <td>3</td>
 <td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -765,6 +1570,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/3278">Олег Беседин</a></td>
@@ -774,6 +1585,12 @@ else wrapTabs();
 <td>3</td>
 <td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -791,6 +1608,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/7478">Павел Гольдин</a></td>
@@ -801,6 +1624,12 @@ else wrapTabs();
 <td>1</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -817,19 +1646,31 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/10136">Максим Евланов</a></td>
+<td><a href="https://rating.chgk.info/player/33357">Игорь Флору</a></td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
 <td>3</td>
+<td>0</td>
 <td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/5224">Тарас Вахрив</a></td>
@@ -837,6 +1678,12 @@ else wrapTabs();
 <td>1</td>
 <td>1</td>
 <td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -856,6 +1703,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/21952">Павел Муха</a></td>
@@ -869,16 +1722,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/33197">Алексей Филановский</a></td>
 <td>0</td>
-<td>2</td>
-<td>1</td>
-<td>3</td>
 <td>0</td>
-<td>2</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -895,6 +1741,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/30030">Олег Соловьёв</a></td>
@@ -907,6 +1759,31 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/5246">Юрий Вашкулат</a></td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
 <td>0</td>
 </tr>
 <tr>
@@ -921,6 +1798,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/79185">Владимир Шевчук</a></td>
@@ -929,6 +1812,31 @@ else wrapTabs();
 <td>0</td>
 <td>2</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/9995">Евгений Духопельников</a></td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -947,6 +1855,31 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/34364">Андрей Цвигун</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/37528">Ася Жаглевская-Баранова</a></td>
@@ -960,9 +1893,15 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/18053">Борис Левин</a></td>
+<td><a href="https://rating.chgk.info/player/28165">Вячеслав Санников</a></td>
 <td>1</td>
 <td>1</td>
 <td>0</td>
@@ -973,41 +1912,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/8852">Вадим Данько</a></td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/20065">Виталий Маруда</a></td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/2763">Дмитрий Башук</a></td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1025,6 +1931,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/49174">Илья Сименко</a></td>
@@ -1038,15 +1950,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/23436">Лариса Ольховская</a></td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1064,15 +1969,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/22566">Ольга Неумывакина</a></td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>2</td>
-<td>1</td>
-<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1090,6 +1988,202 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/9997">Евгения Духопельникова</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/13252">Елена Каминская</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/14910">Роман Козелов</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/1743">Татьяна Аудерская</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/10182">Антон Еганов</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/29110">Алексей Сильвестров</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/34039">Антон Ходоренко</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/13577">Владислав Карнацевич</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/17127">Дмитрий Кукленко</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/11228">Ольга Зайденварг</a></td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/8850">Андрей Данченко</a></td>
@@ -1097,6 +2191,12 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1116,9 +2216,53 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/15096">Константин Колесник</a></td>
+<td><a href="https://rating.chgk.info/player/3767">Валерий Болган</a></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/37617">Александр Камин</a></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/1936">Галина Бабенко</a></td>
 <td>0</td>
 <td>2</td>
 <td>0</td>
@@ -1128,6 +2272,69 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/31846">Даниил Ткачуковский</a></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/23331">Ольга Озолина</a></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/7295">Юлия Цыбульник</a></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 </tr>
 <tr>
@@ -1139,6 +2346,12 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1155,6 +2368,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/130038">Дмитрий Антоненко</a></td>
@@ -1165,6 +2384,12 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1181,6 +2406,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/7496">Катерина Коциевская</a></td>
@@ -1191,6 +2422,31 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/28263">Денис Сарканич</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1205,18 +2461,163 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>1</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/21176">Денис Михалёв</a></td>
+<td><a href="https://rating.chgk.info/player/13496">Александр Карачунский</a></td>
 <td>0</td>
-<td>0</td>
+<td>1</td>
+<td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/20843">Александр Милюков</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
 <td>2</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/24546">Александр Перский</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/28238">Виктор Саранча</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/29561">Ирина Буковцева</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/25541">Людмила Полякова</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/26574">Сергей Разумов</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/36025">Яна Шепетухина</a></td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1227,6 +2628,69 @@ else wrapTabs();
 <td>0</td>
 <td>2</td>
 <td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/22896">Алексей Новаков</a></td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8240">Андрей Грищук</a></td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/26026">Сергей Приходченко</a></td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>2</td>
@@ -1246,6 +2710,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/2077">Алексей Баев</a></td>
@@ -1259,14 +2729,7 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/34364">Андрей Цвигун</a></td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1274,12 +2737,56 @@ else wrapTabs();
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/10182">Антон Еганов</a></td>
+<td><a href="https://rating.chgk.info/player/2089">Алексей Баженов</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/30425">Андрей Стаханов</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/23574">Анна Орлова</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1298,14 +2805,45 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/28165">Вячеслав Санников</a></td>
+<td><a href="https://rating.chgk.info/player/32585">Владимир Улахович</a></td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/15095">Дарья Колесник</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1324,6 +2862,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/34827">Леонид Черненко</a></td>
@@ -1332,6 +2876,12 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1350,6 +2900,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/46459">Михаил Осадчий</a></td>
@@ -1358,6 +2914,31 @@ else wrapTabs();
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/10448">Павел Ерёмин</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1376,6 +2957,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/49162">Татьяна Богатырёва</a></td>
@@ -1383,6 +2970,50 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/21037">Вадим Мирошниченко</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/7014">Дмитрий Гиленко</a></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -1402,6 +3033,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/36568">Андрей Штефан</a></td>
@@ -1415,15 +3052,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/3767">Валерий Болган</a></td>
 <td>0</td>
-<td>1</td>
 <td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1441,6 +3071,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/73105">Елена Болган</a></td>
@@ -1454,15 +3090,8 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/33357">Игорь Флору</a></td>
 <td>0</td>
-<td>1</td>
 <td>0</td>
-<td>1</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1480,6 +3109,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/110308">Сергей Липовец</a></td>
@@ -1489,6 +3124,12 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1506,6 +3147,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/36497">Сергей Шоргин</a></td>
@@ -1515,6 +3162,12 @@ else wrapTabs();
 <td>1</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1532,9 +3185,72 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/37617">Александр Камин</a></td>
+<td><a href="https://rating.chgk.info/player/6586">Армен Гамбарян</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/15674">Владимир Корн</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/17557">Денис Кухаренко</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/25515">Денис Поляков</a></td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
@@ -1544,6 +3260,183 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/25004">Дмитрий Пискун</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/14348">Елена Клейн</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/16499">Людмила Матвиенко</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/29032">Максим Сидоров</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/30511">Марина Степанова</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/37804">Олег Тарасенко</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8953">Сергей Дегтярь</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/28549">Сергей Сезин</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/18998">Ярослав Лысенко</a></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 </tr>
 <tr>
@@ -1558,16 +3451,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/14347">Александр Клейн</a></td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1584,9 +3470,15 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/33389">Александр Фомин</a></td>
+<td><a href="https://rating.chgk.info/player/15952">Александра Косолапова</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -1594,6 +3486,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1610,6 +3508,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/44650">Алексей Востриков</a></td>
@@ -1623,29 +3527,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/23944">Алексей Паевский</a></td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/29110">Алексей Сильвестров</a></td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1662,16 +3546,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/34039">Антон Ходоренко</a></td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1688,22 +3565,15 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/13577">Владислав Карнацевич</a></td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/25691">Денис Попов</a></td>
+<td><a href="https://rating.chgk.info/player/932">Григорий Алхазов</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -1711,12 +3581,18 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/28263">Денис Сарканич</a></td>
+<td><a href="https://rating.chgk.info/player/36369">Григорий Шлайфер</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -1724,6 +3600,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1740,16 +3622,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/17127">Дмитрий Кукленко</a></td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1766,6 +3641,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/10503">Евгений Ермалович</a></td>
@@ -1779,16 +3660,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/16161">Елена Кочемировская</a></td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1805,6 +3679,31 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/16146">Максим Коцюруба</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/109352">Никита Тищенко</a></td>
@@ -1818,16 +3717,9 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
-</tr>
-<tr>
-<td><a href="https://rating.chgk.info/player/11228">Ольга Зайденварг</a></td>
 <td>0</td>
 <td>0</td>
-<td>1</td>
-<td>1</td>
 <td>0</td>
-<td>0</td>
-<td>1</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1844,9 +3736,15 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/11936">Сергей Зубков</a></td>
+<td><a href="https://rating.chgk.info/player/7666">Сергей Горбунов</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -1854,6 +3752,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1870,6 +3774,12 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/52202">Юлия Москалёва</a></td>
@@ -1883,13 +3793,82 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
-<td>Алексей Новаков</td>
+<td>А. Калько</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/1160">Александр Аникин</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/7317">Александр Голиков</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/22476">Александр Немировский</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -1898,7 +3877,83 @@ else wrapTabs();
 <td>1</td>
 </tr>
 <tr>
-<td><a href="https://rating.chgk.info/player/8240">Андрей Грищук</a></td>
+<td><a href="https://rating.chgk.info/player/36639">Александр Шульга</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/1136">Алексей Андрусенко</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/4261">Борис Брукман</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/19676">Борис Маляревич</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/36034">Вадим Шергин</a></td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
@@ -1909,6 +3964,31 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/21224">Евгений Михелёв</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 <tr>
 <td><a href="https://rating.chgk.info/player/155200">Игорь Цвяк</a></td>
@@ -1921,7 +4001,127 @@ else wrapTabs();
 <td>0</td>
 <td>0</td>
 <td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 <td>1</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/25005">Инна Пискун</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/11178">Марина Загребельная</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/26934">Михаил Рогачёв</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/22892">Ольга Новак</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/6938">Павел Гербер</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="https://rating.chgk.info/player/8854">Татьяна Данько</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 </tbody>
 </table>
@@ -1937,6 +4137,7 @@ else wrapTabs();
 - [XXV чемпионат Украины по спортивному ЧГК (2019)](#chgk_2019)
 - [XXIV чемпионат Украины по спортивному ЧГК (2018)](#chgk_2018)
 - [XXIII чемпионат Украины по спортивному ЧГК (2017)](#chgk_2017)
+- [XIII чемпионат Украины по спортивному ЧГК (2007)](#chgk_2007)
 - [XII чемпионат Украины по спортивному ЧГК (2006)](#chgk_2006)
 - [XI чемпионат Украины по спортивному ЧГК (2005)](#chgk_2005)
 - [X чемпионат Украины по спортивному ЧГК (2004)](#chgk_2004)
@@ -1944,8 +4145,10 @@ else wrapTabs();
 - [VIII чемпионат Украины по спортивному ЧГК (2001)](#chgk_2001)
 - [VIII Открытый чемпионат Украины по спортивному ЧГК (2000)](#chgk_2000)
 - [VI чемпионат Украины по спортивному ЧГК (1999)](#chgk_1999)
+- [V чемпионат Украины по спортивному ЧГК (1998)](#chgk_1998)
 - [IV чемпионат Украины по спортивному ЧГК (1997)](#chgk_1997)
 - [III чемпионат Украины по спортивному ЧГК (1996)](#chgk_1996)
+- [II чемпионат Украины по спортивному ЧГК (1995)](#chgk_1995)
 
 
 **XXVIII чемпионат Украины по спортивному «Что? Где? Когда?»** прошёл 26–27 сентября 2026 года в онлайне. Вопросы задавались на украинском языке. <a id="chgk_2026"></a>
@@ -2063,6 +4266,28 @@ else wrapTabs();
 
 ---
 
+**XIII чемпионат Украины по спортивному «Что? Где? Когда?»** проходил в два этапа. Первый этап проходил 9–10 декабря 2006 года в Алчевске, второй этап — 24 марта 2007 года в Одессе. <a id="chgk_2007"></a>
+
+Победитель: **[«ХИИТ — 2000» (Харьков)](https://rating.chgk.info/teams/2205)**
+- Владимир Улахович
+- Андрей Стаханов
+- Анна Орлова
+- Константин Колесник
+- Дарья Колесник
+- Павел Ерёмин
+- Евгений Духопельников
+- Алексей Баженов
+
+Второе место заняла команда [«ОНУ им. Мечникова»](https://rating.chgk.info/teams/200) (Одесса), третье — [«Бандерлоги»](https://rating.chgk.info/teams/26958) (Запорожье).
+
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/223). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200703Odessa.html).
+
+Вопросы турнира можно почитать [здесь](http://gotquestions.online/pack/4512). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200703Odessa.html). Вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/4673). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200703Odessa.html).
+
+*[К оглавлению](#chgk_contents)*
+
+---
+
 **XII чемпионат Украины по спортивному «Что? Где? Когда?»** проходил в два этапа. Первый этап проходил 10–11 декабря 2005 года в Алчевске, второй этап — 8–9 апреля 2006 года. <a id="chgk_2006"></a>
 
 Победитель: **[«ОНУ им. Мечникова» (Одесса)](https://rating.chgk.info/teams/200)**
@@ -2074,7 +4299,7 @@ else wrapTabs();
 - Константин Оверченко
 - Алексей Баев
 
-Второе место заняла [«Команда Евгении Канищевой»](https://rating.chgk.info/teams/230) (Симферополь), третье — [«Сливки - Форс-Мажор»](https://rating.chgk.info/teams/26955) (Харьков).
+Второе место заняла [«Команда Евгении Канищевой»](https://rating.chgk.info/teams/230) (Симферополь), третье — [«Сливки — Форс-Мажор»](https://rating.chgk.info/teams/26955) (Харьков).
 
 Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/167). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200512LUK.html).
 
@@ -2095,7 +4320,7 @@ else wrapTabs();
 - Павел Гольдин
 - Анатолий Вассерман
 
-Второе место заняла команда [«От Винта - Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков), третье — [«Гамбринус»](https://rating.chgk.info/teams/192) (Одесса).
+Второе место заняла команда [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков), третье — [«Гамбринус»](https://rating.chgk.info/teams/192) (Одесса).
 
 Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/73). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200411LUK.html).
 
@@ -2111,7 +4336,7 @@ else wrapTabs();
 
 *Состав [«Команда Евгении Канищевой»](https://rating.chgk.info/teams/230) (Симферополь) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
-Второе место заняла команда [«Гамбринус»](https://rating.chgk.info/teams/192) (Одесса), третье — [«ХИИТ - 2000»](https://rating.chgk.info/teams/2205) (Харьков). Чемпионат проводился на вопросах команд. Подробнее о его схеме читайте [в Летописи](http://letopis.chgk.info/200311Ukraine-invit.html).
+Второе место заняла команда [«Гамбринус»](https://rating.chgk.info/teams/192) (Одесса), третье — [«ХИИТ — 2000»](https://rating.chgk.info/teams/2205) (Харьков). Чемпионат проводился на вопросах команд. Подробнее о его схеме читайте [в Летописи](http://letopis.chgk.info/200311Ukraine-invit.html).
 
 Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournaments/20).
 
@@ -2123,9 +4348,9 @@ else wrapTabs();
 
 **IX чемпионат Украины по спортивному «Что? Где? Когда?»** прошёл 18–19 октября 2002 года в Ровно. <a id="chgk_2002"></a>
 
-Победитель: **[«От Винта - Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
 
-*Состав команды [«От Винта - Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+*Состав команды [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
 Второе место заняла команда [«ОНУ им. Мечникова»](https://rating.chgk.info/teams/200) (Одесса), третье — [«Команда Евгении Канищевой»](https://rating.chgk.info/teams/230) (Симферополь).
 
@@ -2137,7 +4362,7 @@ else wrapTabs();
 
 **VIII чемпионат Украины по спортивному «Что? Где? Когда?»** прошёл 25–27 октября 2001 года в Ялте. <a id="chgk_2001"></a>
 
-Победитель: **[«От Винта - Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
 - Лариса Ольховская
 - Ольга Неумывакина
 - Виталий Маруда
@@ -2183,7 +4408,21 @@ else wrapTabs();
 
 Второе место заняла [«Команда Мороховского»](https://rating.chgk.info/teams/28673) (Одесса), третье — [«Порт Южный»](https://rating.chgk.info/teams/29247) (Одесса).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/1062).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/1062), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/3838).
+
+*[К оглавлению](#chgk_contents)*
+
+---
+
+**V чемпионат Украины по спортивному «Что? Где? Когда?»** прошёл 10–13 сентября 1998 года в Ворзеле. <a id="chgk_1998"></a>
+
+Победитель: **[«Футбол» (Киев)](https://rating.chgk.info/teams/29830)**
+
+*Состав команды [«Футбол»](https://rating.chgk.info/teams/29830) (Киев) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+
+Второе место заняла команда [«Судоходство»](https://rating.chgk.info/teams/200) (Одесса), третье — [«Команда Данько»](https://rating.chgk.info/teams/210) (Харьков). Первое и второе места определились по рейтингу вопросов.
+
+Вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/4001). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/199809Kiev.html).
 
 *[К оглавлению](#chgk_contents)*
 
@@ -2197,7 +4436,7 @@ else wrapTabs();
 
 Второе место заняла команда [«От Винта»](https://rating.chgk.info/teams/45704) (Харьков), третье — [«Команда Мороховского»](https://rating.chgk.info/teams/28673) (Одесса).
 
-Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/1576).
+Полные результаты можно найти [на турнирном сайте](https://rating.chgk.info/tournament/1576), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/4071).
 
 *[К оглавлению](#chgk_contents)*
 
@@ -2217,16 +4456,101 @@ else wrapTabs();
 
 ---
 
+**II чемпионат Украины по спортивному «Что? Где? Когда?»** прошёл в январе 1995 года в Днепропетровске. <a id="chgk_1995"></a>
+
+Победитель: **[«Команда Мороховского» (Одесса)](https://rating.chgk.info/teams/28673)**
+
+*Состав [«Команда Мороховского»](https://rating.chgk.info/teams/28673) (Одесса) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+ Больше информации о турнире — [в Летописи](http://letopis.chgk.info/199501Dnepropetrovsk.html).
+
+*[К оглавлению](#chgk_contents)*
+
+---
+
 <div class="country-tab-end"></div>
 <div class="country-tab-start" data-tab="game-brain"></div>
 
 <a id="game-brain"></a><a id="brain_contents" name="brain_contents"></a>
 
+- [VIII чемпионат Украины по БР (2006)](#brain_2006)
+- [VII чемпионат Украины по БР (2005)](#brain_2005)
+- [VI чемпионат Украины по БР (2004)](#brain_2004)
+- [V чемпионат Украины по БР (2003)](#brain_2003)
 - [IV чемпионат Украины по БР (2002)](#brain_2002)
 - [III чемпионат Украины по БР (2001)](#brain_2001)
 - [II чемпионат Украины по БР (2000)](#brain_2000)
 - [I чемпионат Украины по БР (1999)](#brain_1999)
 
+
+**VIII чемпионат Украины по брейн-рингу** прошёл 21–22 апреля 2006 года в Днепропетровске. <a id="brain_2006"></a>
+
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+
+*Состав команды [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+
+Второе место заняла команда [StarSoft — Приматы](https://rating.chgk.info/teams/26956) (Днепропетровск), третье — [«От Винта — Композит»](https://rating.chgk.info/teams/483) (Харьков).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200604UkrBrain-official.html), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/4293). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200604UkrBrain.html).
+
+*[К оглавлению](#brain_contents)*
+
+---
+
+**VII чемпионат Украины по брейн-рингу** прошёл 8–10 апреля 2005 года в Харькове. <a id="brain_2005"></a>
+
+Победитель: **[«Сливки — Форс-Мажор» (Харьков)](https://rating.chgk.info/teams/26955)**
+- Антон Ходоренко
+- Александр Фомин
+- Алексей Сильвестров
+- Дмитрий Кукленко
+- Елена Кочемировская
+- Владислав Карнацевич
+- Ольга Зайденварг
+- Сергей Зубков
+
+Второе место заняла команда [«Тёмная лошадка — Золотая амфора»](https://rating.chgk.info/teams/383) (Киев), третье — [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200504Kharkov-res.html), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/4285). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200504Kharkov.html).
+
+*[К оглавлению](#brain_contents)*
+
+---
+
+**VI чемпионат Украины по брейн-рингу** прошёл 9–11 апреля 2004 года в Харькове. <a id="brain_2004"></a>
+
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+- Ольга Неумывакина
+- Максим Евланов
+- Вадим Данько
+- Дмитрий Башук
+- Виталий Маруда
+- Лариса Ольховская
+- Игорь Флору
+
+Второе место заняла команда [«Объектив»](https://rating.chgk.info/teams/761) (Харьков), третье — [От Винта — Zodiak](https://rating.chgk.info/teams/1470) (Харьков).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200404UkrBrain-res.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200404UkrBrain.html).
+
+*[К оглавлению](#brain_contents)*
+
+---
+
+**V чемпионат Украины по брейн-рингу** прошёл 11–13 апреля 2003 года в Харькове. <a id="brain_2003"></a>
+
+Победитель: **[«Сливки» (Харьков)](https://rating.chgk.info/teams/29640)**
+- Евгений Духопельников
+- Евгения Духопельникова
+- Елена Кочемировская
+- Сергей Зубков
+- Александр Фомин
+
+Второе место заняла команда [«Клинков — Золотая амфора»](https://rating.chgk.info/teams/383) (Киев), третье — [«Объектив»](https://rating.chgk.info/teams/761) (Харьков).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200304Kharkov-results.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200304Kharkov.html).
+
+*[К оглавлению](#brain_contents)*
+
+---
 
 **IV чемпионат Украины по брейн-рингу** прошёл 15–17 февраля 2002 года в Харькове. <a id="brain_2002"></a>
 
@@ -2234,7 +4558,7 @@ else wrapTabs();
 
 *Состав команды [«Проект Геркулес»](https://rating.chgk.info/teams/26969) (Новоукраинка) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
-Второе место заняла команда [«От Винта - Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков), третье — [«Приматы»](https://rating.chgk.info/teams/26956) (Днепропетровск). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200202UkrBrain.html).
+Второе место заняла команда [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков), третье — [«Приматы»](https://rating.chgk.info/teams/26956) (Днепропетровск). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200202UkrBrain.html).
 
 *[К оглавлению](#brain_contents)*
 
@@ -2256,9 +4580,9 @@ else wrapTabs();
 
 **II чемпионат Украины по брейн-рингу** прошёл 7–9 апреля 2000 года в Харькове. <a id="brain_2000"></a>
 
-Победитель: **[«От Винта - Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
 
-*Состав команды [«От Винта - Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
+*Состав команды [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков) неизвестен. Если вы что-то о нём знаете, напишите, пожалуйста, на <chgknews.info@gmail.com>.*
 
 Второе место заняла команда [«Барвикс»](https://rating.chgk.info/teams/255) (Днепропетровск), третье — [«Стирол»](https://rating.chgk.info/teams/540) (Горловка).
 
@@ -2281,27 +4605,176 @@ else wrapTabs();
 ---
 
 <div class="country-tab-end"></div>
+<div class="country-tab-start" data-tab="game-ek"></div>
+
+<a id="game-ek"></a><a id="ek_contents" name="ek_contents"></a>
+
+- [VII чемпионат Украины по ЭК (2009)](#ek_2009)
+- [VI чемпионат Украины по ЭК (2008)](#ek_2008)
+- [V чемпионат Украины по ЭК (2007)](#ek_2007)
+- [IV чемпионат Украины по ЭК (2006)](#ek_2006)
+- [III чемпионат Украины по ЭК (2005)](#ek_2005)
+- [II чемпионат Украины по ЭК (2004)](#ek_2004)
+- [I чемпионат Украины по ЭК (2003)](#ek_2003)
+- [Экспериментальный чемпионат Украины по эрудит-квартету (2002)](#ek_2002)
+
+
+**VII чемпионат Украины по эрудит-квартету** прошёл 30 октября–1 ноября 2009 года. Город проведения пока неизвестен. <a id="ek_2009"></a>
+
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+- Вадим Данько
+- Дмитрий Башук
+- Ольга Неумывакина
+- Максим Евланов
+
+Второе место заняла команда [«Феникс»](https://rating.chgk.info/teams/1955) (Одесса), третье — «Имени Тео Уолкотта» (Киев).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200910UkraineJeop-tablesEQ.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200910UkraineJeop.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**VI чемпионат Украины по эрудит-квартету** прошёл 31 октября–2 ноября 2008 года в Харькове. <a id="ek_2008"></a>
+
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+- Вадим Данько
+- Дмитрий Башук
+- Ольга Неумывакина
+- Максим Евланов
+
+Второе место заняла команда [«Южный Парк»](https://rating.chgk.info/teams/4777) (Одесса), третье — «Мегабобры» (Киев).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200810KharkovJeop-resEQ.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200810KharkovJeop.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**V чемпионат Украины по эрудит-квартету** прошёл 5–7 октября 2007 года в Одессе. <a id="ek_2007"></a>
+
+Победитель: **[«Феникс» (Одесса)](https://rating.chgk.info/teams/1955)**
+- Анатолий Вассерман
+- Роман Козелов
+- Татьяна Аудерская
+- Елена Каминская
+
+Второе место заняла команда «Мегабобры» (Киев), третье — «302-бис» (Днепропетровск). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200710Odessa.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**IV чемпионат Украины по эрудит-квартету** прошёл 22–24 сентября 2006 года в Харькове. <a id="ek_2006"></a>
+
+Победитель: **[«Стирол» (Горловка)](https://rating.chgk.info/teams/540)**
+- Владислав Пристинский
+- Борис Левин
+- Денис Михалёв
+- Вадим Мирошниченко
+
+Второе место заняла команда [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков), третье — [«А-Капелла»](https://rating.chgk.info/teams/4199) (Николаев).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200609Kharkov-resEQ.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200609Kharkov.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**III чемпионат Украины по эрудит-квартету** прошёл 22–24 июля 2005 года в Харькове. <a id="ek_2005"></a>
+
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+- Вадим Данько
+- Дмитрий Башук
+- Ольга Неумывакина
+- Максим Евланов
+
+Второе место заняла команда «Коминферн» (Кременчуг), третье — [«Стирол»](https://rating.chgk.info/teams/540) (Горловка).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200507Kharkov-scores.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200507Kharkov.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**II чемпионат Украины по эрудит-квартету** прошёл 13–15 августа 2004 года в Харькове. <a id="ek_2004"></a>
+
+Победитель: **[«Стирол» (Горловка)](https://rating.chgk.info/teams/540)**
+- Борис Левин
+- Денис Михалёв
+- Владислав Пристинский
+- Денис Попов
+
+Второе место заняла команда «БСЭ» (Днепропетровск), третье — [P.S.](https://rating.chgk.info/teams/1075) (Днепропетровск).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200405UkrJeop-tablesQ.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200405UkrJeop.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**I чемпионат Украины по эрудит-квартету** прошёл 1–3 августа 2003 года в Харькове. <a id="ek_2003"></a>
+
+Победитель: **[Мінус один («Минус один») (Киев)](https://rating.chgk.info/teams/316)**
+- Александр Елисаветский
+- Владимир Печерога
+- Алексей Филановский
+- Дмитрий Гиленко
+
+Второе место заняла команда [«Стирол»](https://rating.chgk.info/teams/540) (Горловка), третье — [«От Винта — Братья по фазе»](https://rating.chgk.info/teams/210) (Харьков).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200308Kharkov-QuartScores.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200308Kharkov.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+**Экспериментальный чемпионат Украины по эрудит-квартету** прошёл 17–19 мая 2002 года в Киеве. <a id="ek_2002"></a>
+
+Победитель: **[«От Винта — Братья по фазе» (Харьков)](https://rating.chgk.info/teams/210)**
+- Вадим Данько
+- Дмитрий Башук
+- Ольга Неумывакина
+- Максим Евланов
+
+Второе место заняла команда «Одесса» (Одесса), третье — [«Стирол»](https://rating.chgk.info/teams/540) (Горловка).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200205KharkovJeop-results.html), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/3843). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200205KharkovJeop.html).
+
+*[К оглавлению](#ek_contents)*
+
+---
+
+<div class="country-tab-end"></div>
 <div class="country-tab-start" data-tab="game-ssi"></div>
 
 <a id="game-ssi"></a><a id="ssi_contents" name="ssi_contents"></a>
 
-- [XXIII чемпионат Украины по ССИ (2026, на украинском языке)](#ssi_2026)
-- [XXII чемпионат Украины по ССИ (2025, на украинском языке)](#ssi_2025)
-- [XXI чемпионат Украины по ССИ (2024, на украинском языке)](#ssi_2024)
-- [XX чемпионат Украины по ССИ (2021)](#ssi_2021)
-- [XIX чемпионат Украины по ССИ (2020)](#ssi_2020)
-- [XVIII чемпионат Украины по ССИ (2019)](#ssi_2019)
-- [XVII чемпионат Украины по ССИ (2018, на украинском языке)](#ssi_2018)
-- [XVI чемпионат Украины по ССИ (2017)](#ssi_2017)
-- [XV чемпионат Украины по ССИ (2016)](#ssi_2016)
-- [XIV чемпионат Украины по ССИ (2015)](#ssi_2015)
-- [XIII чемпионат Украины по ССИ (2014)](#ssi_2014)
-- [XII чемпионат Украины по ССИ (2013)](#ssi_2013)
-- [XI чемпионат Украины по ССИ (2012)](#ssi_2012)
-- [X чемпионат Украины по ССИ (2011)](#ssi_2011)
+- [XXI чемпионат Украины по ССИ (2026, на украинском языке)](#ssi_2026)
+- [XX чемпионат Украины по ССИ (2025, на украинском языке)](#ssi_2025)
+- [XIX чемпионат Украины по ССИ (2024, на украинском языке)](#ssi_2024)
+- [XVIII чемпионат Украины по ССИ (2021)](#ssi_2021)
+- [XVII чемпионат Украины по ССИ (2019)](#ssi_2019)
+- [XVI чемпионат Украины по ССИ (2018)](#ssi_2018)
+- [XV чемпионат Украины по ССИ (2017, на украинском языке)](#ssi_2017)
+- [XIV чемпионат Украины по ССИ (2016)](#ssi_2016)
+- [XIII чемпионат Украины по ССИ (2015)](#ssi_2015)
+- [XII чемпионат Украины по ССИ (2014)](#ssi_2014)
+- [XI чемпионат Украины по ССИ (2013)](#ssi_2013)
+- [X чемпионат Украины по ССИ (2012)](#ssi_2012)
+- [IX чемпионат Украины по ССИ (2011)](#ssi_2011)
+- [VIII чемпионат Украины по ССИ (2010)](#ssi_2010)
+- [VII чемпионат Украины по ССИ (2009)](#ssi_2009)
+- [VI чемпионат Украины по ССИ (2008)](#ssi_2008)
+- [V чемпионат Украины по ССИ (2008)](#ssi_2008)
+- [IV чемпионат Украины по ССИ (2006)](#ssi_2006)
+- [III чемпионат Украины по ССИ (2005)](#ssi_2005)
+- [II чемпионат Украины по ССИ (2004)](#ssi_2004)
+- [I чемпионат Украины по ССИ (2003)](#ssi_2003)
+- [Экспериментальный чемпионат Украины по спортивной «Своей игре» (2002)](#ssi_2002)
 
 
-**XXIII чемпионат Украины по спортивной «Своей игре»** прошёл 7 мая–16 июня 2026 года в онлайне. Вопросы задавались на украинском языке. <a id="ssi_2026"></a>
+**XXI чемпионат Украины по спортивной «Своей игре»** прошёл 7 мая–16 июня 2026 года в онлайне. Вопросы задавались на украинском языке. <a id="ssi_2026"></a>
 
 Победитель: **[Антон Мартыненко](https://rating.chgk.info/player/19990)**
 
@@ -2315,7 +4788,7 @@ else wrapTabs();
 
 ---
 
-**XXII чемпионат Украины по спортивной «Своей игре»** прошёл 28 апреля–8 июня 2025 года в онлайне. Вопросы задавались на украинском языке. <a id="ssi_2025"></a>
+**XX чемпионат Украины по спортивной «Своей игре»** прошёл 28 апреля–8 июня 2025 года в онлайне. Вопросы задавались на украинском языке. <a id="ssi_2025"></a>
 
 Победитель: **[Алексей Чирков](https://rating.chgk.info/player/35124)**
 
@@ -2329,7 +4802,7 @@ else wrapTabs();
 
 ---
 
-**XXI чемпионат Украины по спортивной «Своей игре»** прошёл 6 мая–15 июня 2024 года в онлайне. Вопросы задавались на украинском языке. <a id="ssi_2024"></a>
+**XIX чемпионат Украины по спортивной «Своей игре»** прошёл 6 мая–15 июня 2024 года в онлайне. Вопросы задавались на украинском языке. <a id="ssi_2024"></a>
 
 Победитель: **[Антон Мартыненко](https://rating.chgk.info/player/19990)**
 
@@ -2341,7 +4814,7 @@ else wrapTabs();
 
 ---
 
-**XX чемпионат Украины по спортивной «Своей игре»** прошёл 4–5 декабря 2021 года в Киеве. <a id="ssi_2021"></a>
+**XVIII чемпионат Украины по спортивной «Своей игре»** прошёл 4–5 декабря 2021 года в Киеве. <a id="ssi_2021"></a>
 
 Победитель: **[Антон Мартыненко](https://rating.chgk.info/player/19990)**
 
@@ -2353,7 +4826,7 @@ else wrapTabs();
 
 ---
 
-**XIX чемпионат Украины по спортивной «Своей игре»** прошёл 13–14 октября 2019 года в Киеве. <a id="ssi_2020"></a>
+**XVII чемпионат Украины по спортивной «Своей игре»** прошёл 13–14 октября 2019 года в Киеве. <a id="ssi_2019"></a>
 
 Победитель: **[Дмитрий Литвинов](https://rating.chgk.info/player/18490)**
 
@@ -2365,7 +4838,7 @@ else wrapTabs();
 
 ---
 
-**XVIII чемпионат Украины по спортивной «Своей игре»** прошёл 13–15 октября 2018 года в Киеве. <a id="ssi_2019"></a>
+**XVI чемпионат Украины по спортивной «Своей игре»** прошёл 13–15 октября 2018 года в Киеве. <a id="ssi_2018"></a>
 
 Победитель: **[Андрей Данченко](https://rating.chgk.info/player/8850)**
 
@@ -2377,7 +4850,7 @@ else wrapTabs();
 
 ---
 
-**XVII чемпионат Украины по спортивной «Своей игре»** прошёл 14–17 октября 2017 года в Львове. Вопросы задавались на украинском языке. <a id="ssi_2018"></a>
+**XV чемпионат Украины по спортивной «Своей игре»** прошёл 14–17 октября 2017 года в Львове. Вопросы задавались на украинском языке. <a id="ssi_2017"></a>
 
 Победитель: **[Антон Мартыненко](https://rating.chgk.info/player/19990)**
 
@@ -2387,7 +4860,7 @@ else wrapTabs();
 
 ---
 
-**XVI чемпионат Украины по спортивной «Своей игре»** прошёл 14–16 октября 2016 года в Запорожье. <a id="ssi_2017"></a>
+**XIV чемпионат Украины по спортивной «Своей игре»** прошёл 14–16 октября 2016 года в Запорожье. <a id="ssi_2016"></a>
 
 Победитель: **[Тарас Вахрив](https://rating.chgk.info/player/5224)**
 
@@ -2397,7 +4870,7 @@ else wrapTabs();
 
 ---
 
-**XV чемпионат Украины по спортивной «Своей игре»** прошёл 28–29 ноября 2015 года в Николаеве. <a id="ssi_2016"></a>
+**XIII чемпионат Украины по спортивной «Своей игре»** прошёл 28–29 ноября 2015 года в Николаеве. <a id="ssi_2015"></a>
 
 Победитель: **[Владимир Печерога](https://rating.chgk.info/player/24852)**
 
@@ -2407,7 +4880,7 @@ else wrapTabs();
 
 ---
 
-**XIV чемпионат Украины по спортивной «Своей игре»** прошёл 1–2 ноября 2014 года в Николаеве. <a id="ssi_2015"></a>
+**XII чемпионат Украины по спортивной «Своей игре»** прошёл 1–2 ноября 2014 года в Николаеве. <a id="ssi_2014"></a>
 
 Победитель: **[Александр Кудрявцев](https://rating.chgk.info/player/16799)**
 
@@ -2417,7 +4890,7 @@ else wrapTabs();
 
 ---
 
-**XIII чемпионат Украины по спортивной «Своей игре»** прошёл 2–3 ноября 2013 года в Запорожье. <a id="ssi_2014"></a>
+**XI чемпионат Украины по спортивной «Своей игре»** прошёл 2–3 ноября 2013 года в Запорожье. <a id="ssi_2013"></a>
 
 Победитель: **[Владимир Печерога](https://rating.chgk.info/player/24852)**
 
@@ -2427,11 +4900,11 @@ else wrapTabs();
 
 ---
 
-**XII чемпионат Украины по спортивной «Своей игре»** прошёл 24–25 ноября 2012 года в Запорожье. <a id="ssi_2013"></a>
+**X чемпионат Украины по спортивной «Своей игре»** прошёл 24–25 ноября 2012 года в Запорожье. <a id="ssi_2012"></a>
 
 Победитель: **[Анатолий Вассерман](https://rating.chgk.info/player/5195)**
 
-Второе место занял [Владимир Печерога](https://rating.chgk.info/player/24852), третье — Алексей Новаков.
+Второе место занял [Владимир Печерога](https://rating.chgk.info/player/24852), третье — [Алексей Новаков](https://rating.chgk.info/player/22896).
 
 Полные результаты можно найти [на этой странице](https://luk.org.ua/tournaments/25/chempionat-ukrainyi-po-svoey-igre/rezultatyi). Фотографии с турнира можно посмотреть по [этой ссылке](https://luk.org.ua/tournaments/25/chempionat-ukrainyi-po-svoey-igre/gallery). Больше информации о турнире — [на сайте чемпионата](https://luk.org.ua/tournaments/25/chempionat-ukrainyi-po-svoey-igre).
 
@@ -2439,7 +4912,7 @@ else wrapTabs();
 
 ---
 
-**XI чемпионат Украины по спортивной «Своей игре»** прошёл 3–4 декабря 2011 года в Николаеве. <a id="ssi_2012"></a>
+**IX чемпионат Украины по спортивной «Своей игре»** прошёл 3–4 декабря 2011 года в Николаеве. <a id="ssi_2011"></a>
 
 Победитель: **[Анатолий Вассерман](https://rating.chgk.info/player/5195)**
 
@@ -2449,11 +4922,107 @@ else wrapTabs();
 
 ---
 
-**X чемпионат Украины по спортивной «Своей игре»** прошёл 10–12 декабря 2010 года в Харькове. <a id="ssi_2011"></a>
+**VIII чемпионат Украины по спортивной «Своей игре»** прошёл 10–12 декабря 2010 года в Харькове. <a id="ssi_2010"></a>
 
 Победитель: **[Анатолий Вассерман](https://rating.chgk.info/player/5195)**
 
 Второе место занял [Константин Колесник](https://rating.chgk.info/player/15096), третье — [Максим Евланов](https://rating.chgk.info/player/10136). Больше информации о турнире — [на сайте чемпионата](https://luk.org.ua/tournaments/64/chempionat-ukrainy-po-svoei-igre-i-erudit-kvartetu).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**VII чемпионат Украины по спортивной «Своей игре»** прошёл 30 октября–1 ноября 2009 года. Город проведения пока неизвестен. <a id="ssi_2009"></a>
+
+Победитель: **[Дмитрий Литвинов](https://rating.chgk.info/player/18490)**
+
+Второе место занял [Сергей Разумов](https://rating.chgk.info/player/26574), третье — [Дмитрий Башук](https://rating.chgk.info/player/2763).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200910UkraineJeop-tablesSI.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200910UkraineJeop.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**VI чемпионат Украины по спортивной «Своей игре»** прошёл 31 октября–2 ноября 2008 года в Харькове. <a id="ssi_2008"></a>
+
+Победитель: **[Вадим Данько](https://rating.chgk.info/player/8852)**
+
+Второе место занял [Владимир Печерога](https://rating.chgk.info/player/24852), третье — [Антон Еганов](https://rating.chgk.info/player/10182).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200810KharkovJeop-resSI.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200810KharkovJeop.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**V чемпионат Украины по спортивной «Своей игре»** прошёл 5–7 октября 2007 года в Одессе. <a id="ssi_2008"></a>
+
+Победитель: **[Владислав Пристинский](https://rating.chgk.info/player/26016)**
+
+Второе место занял [Денис Кухаренко](https://rating.chgk.info/player/17557), третье — [Максим Евланов](https://rating.chgk.info/player/10136).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200710Odessa-tablesCHUSI.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200710Odessa.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**IV чемпионат Украины по спортивной «Своей игре»** прошёл 22–24 сентября 2006 года в Харькове. <a id="ssi_2006"></a>
+
+Победитель: **[Анатолий Вассерман](https://rating.chgk.info/player/5195)**
+
+Второе место занял [Александр Камин](https://rating.chgk.info/player/37617), третье — [Виктор Саранча](https://rating.chgk.info/player/28238).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200609Kharkov-resSI.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200609Kharkov.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**III чемпионат Украины по спортивной «Своей игре»** прошёл 22–24 июля 2005 года в Харькове. <a id="ssi_2005"></a>
+
+Победитель: **[Анатолий Вассерман](https://rating.chgk.info/player/5195)**
+
+Второе место занял [Юрий Вашкулат](https://rating.chgk.info/player/5246), третье — [Дмитрий Литвинов](https://rating.chgk.info/player/18490).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200507Kharkov-scores.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200507Kharkov.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**II чемпионат Украины по спортивной «Своей игре»** прошёл 13–15 августа 2004 года в Харькове. <a id="ssi_2004"></a>
+
+Победитель: **[Владислав Пристинский](https://rating.chgk.info/player/26016)**
+
+Второе место занял [Анатолий Вассерман](https://rating.chgk.info/player/5195), третье — [Константин Колесник](https://rating.chgk.info/player/15096).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200405UkrJeop-tablesJ.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200405UkrJeop.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**I чемпионат Украины по спортивной «Своей игре»** прошёл 1–3 августа 2003 года в Харькове. <a id="ssi_2003"></a>
+
+Победитель: **[Владислав Пристинский](https://rating.chgk.info/player/26016)**
+
+Второе место занял [Александр Клейн](https://rating.chgk.info/player/14347), третье — [Алексей Паевский](https://rating.chgk.info/player/23944).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200308Kharkov-JeopScores.html). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200308Kharkov.html).
+
+*[К оглавлению](#ssi_contents)*
+
+---
+
+**Экспериментальный чемпионат Украины по спортивной «Своей игре»** прошёл 17–19 мая 2002 года в Киеве. <a id="ssi_2002"></a>
+
+Победитель: **[Владислав Пристинский](https://rating.chgk.info/player/26016)**
+
+Второе место занял [Анатолий Вассерман](https://rating.chgk.info/player/5195), третье — [Александр Немировский](https://rating.chgk.info/player/22476).
+
+Полные результаты можно найти [на этой странице](http://letopis.chgk.info/200205KharkovJeop-results.html), вопросы турнира можно почитать [здесь](https://gotquestions.online/pack/3843). Больше информации о турнире — [в Летописи](http://letopis.chgk.info/200205KharkovJeop.html).
 
 *[К оглавлению](#ssi_contents)*
 
@@ -2472,7 +5041,10 @@ else wrapTabs();
 </thead>
 <tbody>
 <tr><td>2022</td><td>XXVI чемпионат Украины по ЧГК</td><td>неизвестны составы обладателей второго и третьего мест.</td></tr>
+<tr><td>2009</td><td>VII чемпионат Украины по ССИ</td><td>неизвестно место проведения.</td></tr>
+<tr><td>2009</td><td>VII чемпионат Украины по ЭК</td><td>неизвестно место проведения.</td></tr>
 <tr><td>2006</td><td>XII чемпионат Украины по ЧГК</td><td>неизвестно место проведения.</td></tr>
+<tr><td>2006</td><td>VIII чемпионат Украины по БР</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>2004</td><td>X чемпионат Украины по ЧГК</td><td>неизвестно место проведения.</td></tr>
 <tr><td>2004</td><td>X чемпионат Украины по ЧГК</td><td>неизвестно место проведения.</td></tr>
 <tr><td>2004</td><td><a href="https://rating.chgk.info/tournaments/20">X чемпионат Украины по ЧГК</a></td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
@@ -2484,8 +5056,10 @@ else wrapTabs();
 <tr><td>2000</td><td>II чемпионат Украины по БР</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>1999</td><td><a href="https://rating.chgk.info/tournament/1062">VI чемпионат Украины по ЧГК</a></td><td>неизвестны составы обладателей второго и третьего мест.</td></tr>
 <tr><td>1999</td><td>I чемпионат Украины по БР</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
+<tr><td>1998</td><td>V чемпионат Украины по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>1997</td><td><a href="https://rating.chgk.info/tournament/1576">IV чемпионат Украины по ЧГК</a></td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
 <tr><td>1996</td><td><a href="https://rating.chgk.info/tournament/1552">III чемпионат Украины по ЧГК</a></td><td>неизвестны составы победителя и обладателей второго и третьего мест.</td></tr>
+<tr><td>1995</td><td>II чемпионат Украины по ЧГК</td><td>неизвестны составы победителя и обладателей второго и третьего мест, точная дата проведения турнира.</td></tr>
 </tbody>
 </table>
 
