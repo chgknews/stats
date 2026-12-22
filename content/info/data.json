@@ -1869,10 +1869,10 @@
       },
       "intro": "Чемпионаты Украины проводятся с 1995 года. Статистика ещё в процессе сбора.",
       "age": "adult",
-      "generated_at": "2026-12-20T20:18:15.066510",
-      "team_count": 38,
-      "player_count": 176,
-      "tournament_count": 56
+      "generated_at": "2026-12-22T23:46:57.819174",
+      "team_count": 42,
+      "player_count": 184,
+      "tournament_count": 60
     },
     "tournaments": [
       {
@@ -2051,6 +2051,96 @@
         "year": "2017",
         "countable": "yes",
         "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "556",
+        "number": "15",
+        "subnumber": "1",
+        "game": "chgk",
+        "start_date": "2008-11-29",
+        "end_date": "2008-11-30",
+        "city": "Харькове",
+        "year": "2009",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "557",
+        "number": "15",
+        "subnumber": "2",
+        "game": "chgk",
+        "start_date": "2009-02-14",
+        "end_date": "2009-02-15",
+        "city": "Одессе",
+        "year": "2009",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "555",
+        "number": "15",
+        "subnumber": "3",
+        "game": "chgk",
+        "start_date": "",
+        "end_date": "",
+        "city": "",
+        "year": "2009",
+        "countable": "yes",
+        "ts_id": "435",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "553",
+        "number": "14",
+        "subnumber": "1",
+        "game": "chgk",
+        "start_date": "2007-12-01",
+        "end_date": "2007-12-02",
+        "city": "",
+        "year": "2008",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "554",
+        "number": "14",
+        "subnumber": "2",
+        "game": "chgk",
+        "start_date": "2008-02-23",
+        "end_date": "2008-02-24",
+        "city": "Одессе",
+        "year": "2008",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "552",
+        "number": "14",
+        "subnumber": "3",
+        "game": "chgk",
+        "start_date": "",
+        "end_date": "",
+        "city": "",
+        "year": "2008",
+        "countable": "yes",
+        "ts_id": "312",
         "uz_id": "",
         "ua_id": "",
         "comment": ""
@@ -2364,6 +2454,36 @@
         "end_date": "1995-01-00",
         "city": "Днепропетровске",
         "year": "1995",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "559",
+        "number": "10",
+        "subnumber": "",
+        "game": "brain",
+        "start_date": "2008-04-18",
+        "end_date": "2008-04-20",
+        "city": "Кировограде",
+        "year": "2008",
+        "countable": "yes",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": "",
+        "comment": ""
+      },
+      {
+        "id": "558",
+        "number": "9",
+        "subnumber": "",
+        "game": "brain",
+        "start_date": "2007-04-22",
+        "end_date": "2007-04-24",
+        "city": "Сумах",
+        "year": "2007",
         "countable": "yes",
         "ts_id": "",
         "uz_id": "",
@@ -3111,6 +3231,76 @@
         "questions": ""
       },
       {
+        "id": "556",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "http://letopis.chgk.info/200811Kharkov-res.html",
+        "letopis": "http://letopis.chgk.info/200811Kharkov.html",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4308"
+      },
+      {
+        "id": "557",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "http://letopis.chgk.info/200902Odessa.html",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4307"
+      },
+      {
+        "id": "555",
+        "results": "https://rating.chgk.info/tournament/435",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
+        "id": "554",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "http://letopis.chgk.info/200802Odessa.html",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4307"
+      },
+      {
+        "id": "552",
+        "results": "https://rating.chgk.info/tournament/312",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "",
+        "letopis": "",
+        "photos": "",
+        "questions": ""
+      },
+      {
         "id": "548",
         "results": "",
         "announce": "",
@@ -3403,6 +3593,34 @@
         "letopis": "http://letopis.chgk.info/199501Dnepropetrovsk.html",
         "photos": "",
         "questions": ""
+      },
+      {
+        "id": "559",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "http://letopis.chgk.info/200804Kirovograd-official.html",
+        "letopis": "http://letopis.chgk.info/200804Kirovograd.html",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4195"
+      },
+      {
+        "id": "558",
+        "results": "",
+        "announce": "",
+        "site": "",
+        "tg": "",
+        "fb": "",
+        "vk": "",
+        "lj": "",
+        "recap": "http://letopis.chgk.info/200704Sumy-res.html",
+        "letopis": "http://letopis.chgk.info/200704Sumy.html",
+        "photos": "",
+        "questions": "https://gotquestions.online/pack/4272"
       },
       {
         "id": "551",
@@ -4101,6 +4319,60 @@
         "roster_complete": "yes"
       },
       {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "team name": "Приматы",
+        "old name": "",
+        "team city": "Днепр",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "team name": "ХИИТ - 2000",
+        "old name": "",
+        "team city": "Харьков",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "team name": "Мінус один",
+        "old name": "",
+        "team city": "Киев",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "team name": "От Винта - Братья по фазе",
+        "old name": "",
+        "team city": "Харьков",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "team name": "ОНУ им. Мечникова",
+        "old name": "",
+        "team city": "Одесса",
+        "roster_complete": "yes"
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "team name": "26958",
+        "old name": "",
+        "team city": "Днепр",
+        "roster_complete": "yes"
+      },
+      {
         "id": "547",
         "place": "0",
         "team id": "367",
@@ -4404,6 +4676,60 @@
         "team name": "Команда Мороховского",
         "old name": "",
         "team city": "Одесса",
+        "roster_complete": "no"
+      },
+      {
+        "id": "559",
+        "place": "0",
+        "team id": "391",
+        "team name": "Первая столица",
+        "old name": "",
+        "team city": "Харьков",
+        "roster_complete": "no"
+      },
+      {
+        "id": "559",
+        "place": "1",
+        "team id": "392",
+        "team name": "Мания величия",
+        "old name": "",
+        "team city": "Запорожье",
+        "roster_complete": "no"
+      },
+      {
+        "id": "559",
+        "place": "2",
+        "team id": "393",
+        "team name": "Асгард — МДГУ",
+        "old name": "",
+        "team city": "Николаев",
+        "roster_complete": "no"
+      },
+      {
+        "id": "558",
+        "place": "0",
+        "team id": "223",
+        "team name": "От Винта — Братья по фазе",
+        "old name": "",
+        "team city": "Харьков",
+        "roster_complete": "no"
+      },
+      {
+        "id": "558",
+        "place": "1",
+        "team id": "384",
+        "team name": "Тёмная лошадка — Золотая амфора",
+        "old name": "",
+        "team city": "Киев",
+        "roster_complete": "no"
+      },
+      {
+        "id": "558",
+        "place": "2",
+        "team id": "390",
+        "team name": "Yellow'ая Subмарина",
+        "old name": "",
+        "team city": "Донецк",
         "roster_complete": "no"
       },
       {
@@ -6031,6 +6357,386 @@
         "old_surname": ""
       },
       {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "1574",
+        "player name": "Евгений",
+        "player surname": "Шляхов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "1543",
+        "player name": "Алексей",
+        "player surname": "Филановский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "2202",
+        "player name": "Инна",
+        "player surname": "Пискун",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "2197",
+        "player name": "Дмитрий",
+        "player surname": "Пискун",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "2235",
+        "player name": "Мария",
+        "player surname": "Крыленко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "2200",
+        "player name": "Павел",
+        "player surname": "Гербер",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "0",
+        "team id": "246",
+        "player id": "2236",
+        "player name": "Юлия",
+        "player surname": "Виноградова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "player id": "2227",
+        "player name": "Андрей",
+        "player surname": "Стаханов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "player id": "1598",
+        "player name": "Константин",
+        "player surname": "Колесник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "player id": "2229",
+        "player name": "Дарья",
+        "player surname": "Колесник",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "player id": "2230",
+        "player name": "Павел",
+        "player surname": "Ерёмин",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "player id": "2205",
+        "player name": "Евгений",
+        "player surname": "Духопельников",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "1",
+        "team id": "367",
+        "player id": "2231",
+        "player name": "Алексей",
+        "player surname": "Баженов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "player id": "1518",
+        "player name": "Евгений",
+        "player surname": "Спектор",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "player id": "1548",
+        "player name": "Константин",
+        "player surname": "Науменко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "player id": "2237",
+        "player name": "Максим",
+        "player surname": "Масликов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "player id": "2199",
+        "player name": "Людмила",
+        "player surname": "Харченко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "player id": "725",
+        "player name": "Сергей",
+        "player surname": "Ефимов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "555",
+        "place": "2",
+        "team id": "242",
+        "player id": "1600",
+        "player name": "Антон",
+        "player surname": "Еганов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "player id": "2155",
+        "player name": "Игорь",
+        "player surname": "Флору",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "player id": "2150",
+        "player name": "Ольга",
+        "player surname": "Неумывакина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "player id": "2151",
+        "player name": "Виталий",
+        "player surname": "Маруда",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "player id": "1599",
+        "player name": "Максим",
+        "player surname": "Евланов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "player id": "2152",
+        "player name": "Вадим",
+        "player surname": "Данько",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "0",
+        "team id": "223",
+        "player id": "2153",
+        "player name": "Дмитрий",
+        "player surname": "Башук",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "2162",
+        "player name": "Александр",
+        "player surname": "Шатух",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "2163",
+        "player name": "Леонид",
+        "player surname": "Черненко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "2164",
+        "player name": "Андрей",
+        "player surname": "Цвигун",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "2165",
+        "player name": "Вячеслав",
+        "player surname": "Санников",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "1447",
+        "player name": "Владислав",
+        "player surname": "Пристинский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "2166",
+        "player name": "Константин",
+        "player surname": "Оверченко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "1",
+        "team id": "224",
+        "player id": "2167",
+        "player name": "Алексей",
+        "player surname": "Баев",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "player id": "2232",
+        "player name": "Григорий",
+        "player surname": "Шлайфер",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "player id": "2233",
+        "player name": "Максим",
+        "player surname": "Коцюруба",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "player id": "2234",
+        "player name": "Александра",
+        "player surname": "Косолапова",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "player id": "1183",
+        "player name": "Сергей",
+        "player surname": "Горбунов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "player id": "1538",
+        "player name": "Эдуард",
+        "player surname": "Голуб",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "552",
+        "place": "2",
+        "team id": "388",
+        "player id": "695",
+        "player name": "Григорий",
+        "player surname": "Алхазов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
         "id": "547",
         "place": "0",
         "team id": "367",
@@ -6967,6 +7673,106 @@
         "player id": "2152",
         "player name": "Вадим",
         "player surname": "Данько",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "0",
+        "team id": "223",
+        "player id": "2155",
+        "player name": "Игорь",
+        "player surname": "Флору",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "0",
+        "team id": "223",
+        "player id": "2152",
+        "player name": "Вадим",
+        "player surname": "Данько",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "0",
+        "team id": "223",
+        "player id": "2150",
+        "player name": "Ольга",
+        "player surname": "Неумывакина",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "0",
+        "team id": "223",
+        "player id": "1599",
+        "player name": "Максим",
+        "player surname": "Евланов",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "0",
+        "team id": "223",
+        "player id": "2153",
+        "player name": "Дмитрий",
+        "player surname": "Башук",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "1",
+        "team id": "384",
+        "player id": "2207",
+        "player name": "Галина",
+        "player surname": "Бабенко",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "1",
+        "team id": "384",
+        "player id": "2238",
+        "player name": "Юрий",
+        "player surname": "Пинский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "2",
+        "team id": "390",
+        "player id": "2239",
+        "player name": "Александр",
+        "player surname": "Вакульский",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "2",
+        "team id": "390",
+        "player id": "2240",
+        "player name": "Андрей",
+        "player surname": "Брылёв",
+        "old_name": "",
+        "old_surname": ""
+      },
+      {
+        "id": "558",
+        "place": "2",
+        "team id": "390",
+        "player id": "2241",
+        "player name": "Вячеслав",
+        "player surname": "Колосов",
         "old_name": "",
         "old_surname": ""
       },
@@ -9215,6 +10021,16 @@
         "name": "Украинский"
       },
       {
+        "id": "555",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
+        "id": "552",
+        "language": "ru",
+        "name": "Русский"
+      },
+      {
         "id": "547",
         "language": "ru",
         "name": "Русский"
@@ -9433,6 +10249,13 @@
           "link": "https://www.facebook.com/groups/1571471789754881/posts/2336588419909877/?__cft__[0]=AZgVcQLnz-ExBun4cjFXYmQDbv4uM6uJbJT3qNCBZdc13nSQzdTc57-SIXD9ZYhbrDZ35_ZqAyKSnTx20kKIG7MrjlJHi4_7oB19luYefJj_I_BgV_4v586k0hAvqWNck-_94PKtQSISPL_IpRAyISRrYCQi5LvQTRauoErEUhSSK-Ryl8EUPvfiFb4l-A&__tn__=%2CO%2CP-R",
           "link_name": "",
           "comment": ""
+        },
+        {
+          "id": 558,
+          "year": 2007,
+          "link": "http://letopis.chgk.info/200704Sumy-Ulakhovich.html",
+          "link_name": "репортаж Владимира Улаховича",
+          "comment": "состав призёров (неполный)"
         }
       ]
     },
@@ -9521,7 +10344,7 @@
       {
         "id": "242",
         "name": "Минус один",
-        "non_russian_name": "Мінус один",
+        "non_russian_name": "",
         "city": "Киев",
         "ts_id": "316",
         "uz_id": "",
@@ -9530,7 +10353,7 @@
       {
         "id": "243",
         "name": "senes",
-        "non_russian_name": "seꏢes",
+        "non_russian_name": "",
         "city": "Киев",
         "ts_id": "85771",
         "uz_id": "",
@@ -9796,6 +10619,42 @@
         "ts_id": "483",
         "uz_id": "",
         "ua_id": ""
+      },
+      {
+        "id": "390",
+        "name": "Yellow'ая Subмарина",
+        "non_russian_name": "",
+        "city": "Донецк",
+        "ts_id": "1606",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "391",
+        "name": "Первая столица",
+        "non_russian_name": "",
+        "city": "Харьков",
+        "ts_id": "1472",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "392",
+        "name": "Мания величия",
+        "non_russian_name": "",
+        "city": "Запорожье",
+        "ts_id": "204",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "393",
+        "name": "Асгард — МДГУ",
+        "non_russian_name": "",
+        "city": "Николаев",
+        "ts_id": "",
+        "uz_id": "",
+        "ua_id": ""
       }
     ],
     "players": [
@@ -9836,6 +10695,16 @@
         "non_russian_name": "",
         "non_russian_surname": "",
         "ts_id": "932",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "725",
+        "name": "Сергей",
+        "surname": "Ефимов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "10660",
         "uz_id": "",
         "ua_id": ""
       },
@@ -11558,6 +12427,76 @@
         "ts_id": "15952",
         "uz_id": "",
         "ua_id": ""
+      },
+      {
+        "id": "2235",
+        "name": "Мария",
+        "surname": "Крыленко",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "16654",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2236",
+        "name": "Юлия",
+        "surname": "Виноградова",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "5606",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2237",
+        "name": "Максим",
+        "surname": "Масликов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "20150",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2238",
+        "name": "Юрий",
+        "surname": "Пинский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "24955",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2239",
+        "name": "Александр",
+        "surname": "Вакульский",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "4879",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2240",
+        "name": "Андрей",
+        "surname": "Брылёв",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "4279",
+        "uz_id": "",
+        "ua_id": ""
+      },
+      {
+        "id": "2241",
+        "name": "Вячеслав",
+        "surname": "Колосов",
+        "non_russian_name": "",
+        "non_russian_surname": "",
+        "ts_id": "15217",
+        "uz_id": "",
+        "ua_id": ""
       }
     ],
     "errors": {
@@ -11665,6 +12604,21 @@
         },
         {
           "id": 551,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 553,
+          "description": "неизвестно место проведения.",
+          "critical": "yes"
+        },
+        {
+          "id": 558,
+          "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
+          "critical": "yes"
+        },
+        {
+          "id": 559,
           "description": "неизвестны составы победителя и обладателей второго и третьего мест.",
           "critical": "yes"
         }
