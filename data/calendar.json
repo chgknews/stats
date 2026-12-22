@@ -425,6 +425,25 @@
       "champ": false
     },
     {
+      "date": "26–28 марта 2027 года",
+      "date_start": "2027-03-26",
+      "date_end": "2027-03-28",
+      "place": "Алматы",
+      "name": "[Школьный турнир по «Заковату»](https://www.facebook.com/dauren.kaupynbaev/posts/pfbid0ELmjcLQCYiSa5fMT4aVvL8McKoUqAfJnTRWZDRiMmRVmRcrgDNJDgaeXrNTjBxdDl?__cft__[0]=AZgreqxGtq2UxWD6AH4H-XzKEZKFs1f12c3aEFo_WD9dbsZxsxprjSt6-PuX68cjHWrtXx4Nbf6OKReNXOnsOWSzgpBoHF6CrtR9hUJ7zbv5slhg2Kz0za1gDUvQnFMa60F5iXb4LBXNIacFqhOTHICTasI1JY1Y&__tn__=%2CO%2CP-R)",
+      "place_html": "Алматы",
+      "name_html": "<a href=\"https://www.facebook.com/dauren.kaupynbaev/posts/pfbid0ELmjcLQCYiSa5fMT4aVvL8McKoUqAfJnTRWZDRiMmRVmRcrgDNJDgaeXrNTjBxdDl?__cft__[0]=AZgreqxGtq2UxWD6AH4H-XzKEZKFs1f12c3aEFo_WD9dbsZxsxprjSt6-PuX68cjHWrtXx4Nbf6OKReNXOnsOWSzgpBoHF6CrtR9hUJ7zbv5slhg2Kz0za1gDUvQnFMa60F5iXb4LBXNIacFqhOTHICTasI1JY1Y&amp;__tn__=%2CO%2CP-R\">Школьный турнир по «Заковату»</a>",
+      "geography": [
+        "asia"
+      ],
+      "age": [
+        "school"
+      ],
+      "game": [
+        "zakovat"
+      ],
+      "champ": false
+    },
+    {
       "date": "27–28 марта 2027 года",
       "date_start": "2027-03-27",
       "date_end": "2027-03-28",
@@ -716,6 +735,23 @@
       "name_html": "БЛИК-31",
       "geography": [
         "russia_belarus"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
+    },
+    {
+      "date": "19–20 июня 2027 года",
+      "date_start": "2027-06-19",
+      "date_end": "2027-06-20",
+      "place": "Батуми",
+      "name": "[Кубок Золотого руна](https://t.me/chgknews/1660)",
+      "place_html": "Батуми",
+      "name_html": "<a href=\"https://t.me/chgknews/1660\">Кубок Золотого руна</a>",
+      "geography": [
+        "caucasus"
       ],
       "age": [],
       "game": [
