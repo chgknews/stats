@@ -1,76 +1,6 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-22",
   "events": [
-    {
-      "date": "20 декабря",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "place": "[площадки](https://rating.chgk.info/tournaments/14327/requests)",
-      "name": "[FAST / CUP #0](https://rating.chgk.info/tournaments/14327) (строгий синхрон)",
-      "place_html": "<a href=\"https://rating.chgk.info/tournaments/14327/requests\">площадки</a>",
-      "name_html": "<a href=\"https://rating.chgk.info/tournaments/14327\">FAST / CUP #0</a> (строгий синхрон)",
-      "geography": [
-        "synch"
-      ],
-      "age": [],
-      "game": [
-        "kvrm"
-      ],
-      "champ": false
-    },
-    {
-      "date": "20 декабря",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "place": "Гюмри",
-      "name": "[Всеармянский фестиваль](https://www.facebook.com/khoranard/posts/pfbid0nTfRGDHGHumJXzkJYKCzfsxB7zbpbEAsTTP3EHXDWvczq53HCFhorx1ZUuchE6etl?__cft__[0]=AZgCJDsJGYQoyG-sne7gNyShzn6TazB43aDPD1W08rkTuqp2MXG-22TV0neWyNIqJZIJMaqssb6WtH0aUPDWm_EBpNadVVdRrTUT2-VkaridLWrhNZRHxwihg_oIxmTTRrjG0MT8zIGNnFVBxDTqGJ7dp_LdBmiFWtVOAPU1TR0lcwonFY5D&__tn__=%2CO%2CP-R) (на армянском)",
-      "place_html": "Гюмри",
-      "name_html": "<a href=\"https://www.facebook.com/khoranard/posts/pfbid0nTfRGDHGHumJXzkJYKCzfsxB7zbpbEAsTTP3EHXDWvczq53HCFhorx1ZUuchE6etl?__cft__[0]=AZgCJDsJGYQoyG-sne7gNyShzn6TazB43aDPD1W08rkTuqp2MXG-22TV0neWyNIqJZIJMaqssb6WtH0aUPDWm_EBpNadVVdRrTUT2-VkaridLWrhNZRHxwihg_oIxmTTRrjG0MT8zIGNnFVBxDTqGJ7dp_LdBmiFWtVOAPU1TR0lcwonFY5D&amp;__tn__=%2CO%2CP-R\">Всеармянский фестиваль</a> (на армянском)",
-      "geography": [
-        "caucasus"
-      ],
-      "age": [],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
-    {
-      "date": "20 декабря",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "place": "Жодино",
-      "name": "[Мемориал Дмитрия Павловца](https://t.me/memorial_dp/37)",
-      "place_html": "Жодино",
-      "name_html": "<a href=\"https://t.me/memorial_dp/37\">Мемориал Дмитрия Павловца</a>",
-      "geography": [
-        "russia_belarus"
-      ],
-      "age": [],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
-    {
-      "date": "20 декабря",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "place": "Москва",
-      "name": "[Открытый детский чемпионат Москвы по ЧГК](https://t.me/DChM57/2)",
-      "place_html": "Москва",
-      "name_html": "<a href=\"https://t.me/DChM57/2\">Открытый детский чемпионат Москвы по ЧГК</a>",
-      "geography": [
-        "russia_belarus"
-      ],
-      "age": [
-        "school"
-      ],
-      "game": [
-        "chgk"
-      ],
-      "champ": false
-    },
     {
       "date": "3 января 2027 года",
       "date_start": "2027-01-03",
@@ -313,6 +243,23 @@
         "school",
         "student"
       ],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
+    },
+    {
+      "date": "20–21 февраля 2027 года",
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-21",
+      "place": "Рига",
+      "name": "[Кубок Ригулды](https://t.me/Chgk_lv/239) (зеркало «Дилижанских игр», название может измениться)",
+      "place_html": "Рига",
+      "name_html": "<a href=\"https://t.me/Chgk_lv/239\">Кубок Ригулды</a> (зеркало «Дилижанских игр», название может измениться)",
+      "geography": [
+        "europe"
+      ],
+      "age": [],
       "game": [
         "chgk"
       ],
@@ -605,6 +552,23 @@
       "champ": true
     },
     {
+      "date": "24–25 апреля 2027 года",
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-25",
+      "place": "Рига",
+      "name": "[Открытый чемпионат Латвии](https://t.me/Chgk_lv/239)",
+      "place_html": "Рига",
+      "name_html": "<a href=\"https://t.me/Chgk_lv/239\">Открытый чемпионат Латвии</a>",
+      "geography": [
+        "europe"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": true
+    },
+    {
       "date": "1–2 мая 2027 года",
       "date_start": "2027-05-01",
       "date_end": "2027-05-02",
@@ -631,6 +595,23 @@
       "name": "[Нехрустальная сова](https://rating.chgk.info/tournaments/14342)",
       "place_html": "Ярославль",
       "name_html": "<a href=\"https://rating.chgk.info/tournaments/14342\">Нехрустальная сова</a>",
+      "geography": [
+        "russia_belarus"
+      ],
+      "age": [],
+      "game": [
+        "kvrm"
+      ],
+      "champ": false
+    },
+    {
+      "date": "7–10 мая 2027 года",
+      "date_start": "2027-05-07",
+      "date_end": "2027-05-10",
+      "place": "Тюмень",
+      "name": "[Smena 2027](https://t.me/tmnfest/2/3214)",
+      "place_html": "Тюмень",
+      "name_html": "<a href=\"https://t.me/tmnfest/2/3214\">Smena 2027</a>",
       "geography": [
         "russia_belarus"
       ],
