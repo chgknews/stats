@@ -1,6 +1,23 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "events": [
+    {
+      "date": "2 января 2027 года",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "place": "Ташкент",
+      "name": "[Кавалькада волхвов](https://t.me/iivtiivt/451)",
+      "place_html": "Ташкент",
+      "name_html": "<a href=\"https://t.me/iivtiivt/451\">Кавалькада волхвов</a>",
+      "geography": [
+        "asia"
+      ],
+      "age": [],
+      "game": [
+        "chgk"
+      ],
+      "champ": false
+    },
     {
       "date": "3 января 2027 года",
       "date_start": "2027-01-03",
@@ -25,9 +42,9 @@
       "date_start": "2027-01-07",
       "date_end": "2027-01-08",
       "place": "Тюмень",
-      "name": "[The Not Very Grand Tournament](https://t.me/tmnfest/2/3071)",
+      "name": "[The Not Very Grand Tournament](https://t.me/chgknews/1613)",
       "place_html": "Тюмень",
-      "name_html": "<a href=\"https://t.me/tmnfest/2/3071\">The Not Very Grand Tournament</a>",
+      "name_html": "<a href=\"https://t.me/chgknews/1613\">The Not Very Grand Tournament</a>",
       "geography": [
         "russia_belarus"
       ],
